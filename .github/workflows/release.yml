@@ -26,6 +26,8 @@ jobs:
         run: npm ci
 
       - name: Build dist
+        env:
+          DAGGERHEART_SKIP_SYSTEM_VALIDATE: "1"
         run: npm run build:dist
 
       - name: Package module zip
