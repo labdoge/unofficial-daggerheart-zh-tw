@@ -1,0 +1,895 @@
+{
+  "label": "副職業",
+  "entries": {
+    "0wCctRupJAv5hTuE": {
+      "name": "成就斐然",
+      "description": "<p>從你可使用的一個領域中，額外取得一張等級不高於你的領域卡。</p>"
+    },
+    "v511C6GMShsBblah": {
+      "name": "修習者",
+      "description": "<p>當你運用經歷時，可以<strong>標記 1 點壓力</strong>來取代消耗 1 點希望。若如此做，該次擲骰的經歷調整值加倍。</p>",
+      "actions": {
+        "FOl7kaOG6DFWIpMm": {
+          "name": "標記壓力",
+          "description": "<p>當你運用經歷時，可以<strong>標記 1 點壓力</strong>來取代消耗 1 點希望。若如此做，該次擲骰的經歷調整值加倍。</p>"
+        }
+      }
+    },
+    "uByM34yQlw38yf1V": {
+      "name": "腎上腺素",
+      "description": "<p>當你處於脆弱狀態時，將你的等級加到你的傷害擲骰上。</p>",
+      "effects": {
+        "HMx9uZ54mvMiH95x": {
+          "name": "腎上腺素",
+          "description": "<p>當你處於脆弱狀態時，將你的等級加到你的傷害擲骰上。</p>"
+        }
+      }
+    },
+    "uGcs785h94RMtueH": {
+      "name": "進階訓練",
+      "description": "<p>為你的夥伴選擇兩個額外升級選項。</p>",
+      "effects": {
+        "bKOuMxhB2Jth3j2T": {
+          "name": "進階訓練",
+          "description": "<p>為你的夥伴選擇兩個額外升級選項。</p>"
+        }
+      }
+    },
+    "lwH3E0Zyf4gbVOd0": {
+      "name": "頂尖掠食者",
+      "description": "<p>在你對專注目標進行攻擊擲骰前，你可以消耗 1 點希望。若該攻擊成功，你從 GM 的恐懼池中移除 1 點恐懼。</p>",
+      "actions": {
+        "LHDsuveQznbcFUhV": {
+          "name": "消耗希望",
+          "description": "<p>在你對專注目標進行攻擊擲骰前，你可以消耗 1 點希望。若該攻擊成功，你從 GM 的恐懼池中移除 1 點恐懼。</p>"
+        }
+      }
+    },
+    "yA4MKQ1tbKFiJoDB": {
+      "name": "奧術充能",
+      "description": "<p>你可以聚集魔法能量來強化自身能力。當你承受魔法傷害時，你進入充能狀態。或者，你可以消耗 2 點希望來進入充能狀態。當你在充能狀態下成功進行一次造成魔法傷害的攻擊時，你可以清除充能，選擇使該傷害擲骰獲得 +10 加值，或使該法術迫使目標進行的反應擲骰難度獲得 +3 加值。你在下次長休時停止充能。</p>",
+      "effects": {
+        "z49V45ir45HGHOBB": {
+          "name": "充能",
+          "description": "<p>當你在充能狀態下成功進行一次造成魔法傷害的攻擊時，你可以清除充能，選擇使該傷害擲骰獲得 +10 加值，或使該法術迫使目標進行的反應擲骰難度獲得 +3 加值。你在下次長休時停止充能。</p>"
+        }
+      }
+    },
+    "fefLgx6kcYWusjBb": {
+      "name": "飛升者",
+      "description": "<p>你的致命傷害門檻獲得永久 +4 加值。</p>",
+      "effects": {
+        "7M8UsvVweRtT3E85": {
+          "name": "飛升者",
+          "description": "<p>你的致命傷害門檻獲得永久 +4 加值。</p>"
+        }
+      }
+    },
+    "qqb5acyUSl1sCpWW": {
+      "name": "戰鬥儀式",
+      "description": "<p>每次長休一次，在你嘗試極度危險的事情，或面對明顯勝過你的敵人前，描述你進行了什麼儀式或準備。當你如此做時，清除 2 點壓力並獲得 2 點希望。</p>",
+      "actions": {
+        "UdZx74Vcz6ip4Plh": {
+          "name": "準備",
+          "description": "<p>每次長休一次，在你嘗試極度危險的事情，或面對明顯勝過你的敵人前，描述你進行了什麼儀式或準備。當你如此做時，清除 2 點壓力並獲得 2 點希望。</p>"
+        }
+      }
+    },
+    "hWsKyed1vfILg0I8": {
+      "name": "戰鬥羈絆",
+      "description": "<p>當敵手在你夥伴的近接距離內攻擊你時，你對該攻擊的閃避獲得 +2 加值。</p>",
+      "effects": {
+        "IZhakv6EuG8DO4a3": {
+          "name": "戰鬥羈絆",
+          "description": "<p>當敵手在你夥伴的近接距離內攻擊你時，你對該攻擊的閃避獲得 +2 加值。</p>"
+        }
+      }
+    },
+    "Y9eGMewnFZgPvX0M": {
+      "name": "戰鬥法師",
+      "description": "<p>你將研究投注在成為戰場上不可征服的力量。你獲得一個額外 HP 格。</p>",
+      "effects": {
+        "6jjKzvBxAJTHHGoX": {
+          "name": "戰鬥法師",
+          "description": "<p>獲得一個額外 HP 格。</p>"
+        }
+      }
+    },
+    "TIUsIlTS1WkK5vr2": {
+      "name": "荒野羈絆",
+      "description": "<p>你希望與一位動物盟友建立深厚羈絆。</p>"
+    },
+    "NAFU9roaVG7f3RNJ": {
+      "name": "勇者呼喚",
+      "description": "<p>若你想運用敵人的威勢來供給自己的力量，選擇勇者呼喚。</p>"
+    },
+    "bcNe5qP3o6CKadhK": {
+      "name": "殺手呼喚",
+      "description": "<p>若你想以龐大力量擊倒敵手，選擇殺手呼喚。</p>"
+    },
+    "dArl2cxKIEGTicXU": {
+      "name": "情誼",
+      "description": "<p>你堅定不移的勇氣是盟友的集結點。你每個遊戲階段可以額外發起一次聯手擲骰。此外，當盟友與你發起聯手擲骰時，他們只需消耗 2 點希望。</p>",
+      "actions": {
+        "eBSXC0l2IrRb1F8f": {
+          "name": "情誼",
+          "description": "<p>你每個遊戲階段可以額外發起一次聯手擲骰。</p>"
+        }
+      }
+    },
+    "MBFXxIEwc0Dl4kJg": {
+      "name": "夥伴",
+      "description": "<p>你擁有一位自選的動物夥伴（由 GM 裁定）。除非你另有指示，否則牠會待在你身邊。取得遊俠夥伴角色表。當你的角色升級時，也從該角色表為你的夥伴選擇一個升級選項。</p>"
+    },
+    "oirsCnN66GOlK3Fa": {
+      "name": "召喚護盾",
+      "description": "<p>你可以維持一道魔法防護屏障。當你至少擁有 2 點希望時，將你的熟練加到你的閃避上。</p>",
+      "effects": {
+        "0i7GVOvjH6bK5AUM": {
+          "name": "召喚護盾",
+          "description": "<p>當你至少擁有 2 點希望時，將你的熟練加到你的閃避上。</p>"
+        }
+      }
+    },
+    "cXbRm744mW6UXGam": {
+      "name": "遍地人脈",
+      "description": "<p>每個遊戲階段一次，你可以短暫召來一位可疑聯絡人。選擇以下一項好處，並描述是什麼讓他們此刻前來協助你：</p><ul><li><p>他們提供 1 把金幣、一件獨特工具，或局勢需要的一件平凡物品。</p></li><li><p>在你的下一次行動擲骰中，他們的協助使你的希望骰或恐懼骰結果獲得 +3 加值。</p></li><li><p>你下次造成傷害時，他們從陰影中狙擊，將 2d8 加到你的傷害擲骰上。</p></li></ul>",
+      "actions": {
+        "GZDYjtPh0lCJ5VNq": {
+          "name": "使用特性",
+          "description": "<p>每個遊戲階段一次，你可以短暫召來一位可疑聯絡人。選擇以下一項好處，並描述是什麼讓他們此刻前來協助你：</p><ul><li><p>他們提供 1 把金幣、一件獨特工具，或局勢需要的一件平凡物品。</p></li><li><p>在你的下一次行動擲骰中，他們的協助使你的希望骰或恐懼骰結果獲得 +3 加值。</p></li><li><p>你下次造成傷害時，他們從陰影中狙擊，將 2d8 加到你的傷害擲骰上。</p></li></ul>"
+        }
+      }
+    },
+    "o5j2vjXU8NicYlXx": {
+      "name": "勇氣",
+      "description": "<p>當你擲骰並恐懼失敗時，獲得 1 點希望。</p>"
+    },
+    "frBTtNMX9Y2gkuPz": {
+      "name": "暗雲",
+      "description": "<p>進行一次 <strong>施法擲骰 (15)</strong>。成功時，在靠近距離內創造一團暫時的暗雲，覆蓋任意區域。雲中的任何人都看不見外面，雲外的任何人也看不見裡面。對於視線被這團雲阻擋的任何敵手，你視為處於匿蹤狀態。</p>",
+      "actions": {
+        "nIgBwYfAVAJ98lzb": {
+          "name": "施法：暗雲"
+        }
+      }
+    },
+    "J3A7ycmj65hlhWnI": {
+      "name": "虔誠",
+      "description": "<p>當你擲出祈禱骰時，可以額外擲一顆骰並捨棄最低結果。此外，你可以每次長休使用兩次「慈悲之觸」特性，而非一次。</p>"
+    },
+    "M5mpGoAj8LRkylrY": {
+      "name": "神聖持械者",
+      "description": "<p>若你想以傳奇武器主宰戰場，選擇神聖持械者。</p>"
+    },
+    "wg1H0hROc2acHwZh": {
+      "name": "元素起源",
+      "description": "<p>若你想引導原始魔法，呈現特定元素的形貌，選擇元素起源。</p>"
+    },
+    "dPcqKN5NeDkjB1HW": {
+      "name": "元素使",
+      "description": "<p>角色建立時，從以下元素中選擇一種：氣、土、火、雷、水。</p><p>你可以將這個元素塑造成無害效果。此外，<strong>消耗 1 點希望</strong>，描述你對此元素的控制如何幫助你即將進行的一次行動擲骰；然後使該擲骰獲得 +2 加值，或使該擲骰的傷害獲得 +3 加值。</p>",
+      "actions": {
+        "rxuFLfHP1FILDpds": {
+          "name": "擲骰加值",
+          "description": "<p><strong>消耗 1 點希望</strong>，描述你對此元素的控制如何幫助你即將進行的一次行動擲骰；該擲骰獲得 +2 加值。</p>"
+        },
+        "S7HvFD3qIR3ifJRL": {
+          "name": "傷害加值",
+          "description": "<p><strong>消耗 1 點希望</strong>，描述你對此元素的控制如何幫助你即將進行的一次行動擲骰；該擲骰的傷害獲得 +3 加值。</p>"
+        }
+      },
+      "effects": {
+        "EY87mY6ULfIt3XC8": {
+          "name": "擲骰加值",
+          "description": "<p>行動擲骰 +2。</p>"
+        },
+        "WwibpgaO6Kkks7aZ": {
+          "name": "傷害加值",
+          "description": "<p>傷害 +3。</p>"
+        }
+      }
+    },
+    "Cjtc43V3IzAmfIFG": {
+      "name": "難纏掠食者",
+      "description": "<p>當你的專注目標對你進行攻擊時，你對該攻擊的閃避獲得 +2 加值。</p>",
+      "effects": {
+        "X4llFOcAcdJLbear": {
+          "name": "難纏掠食者",
+          "description": "<p>當你的專注目標對你進行攻擊時，你對該攻擊的閃避獲得 +2 加值。</p>"
+        }
+      }
+    },
+    "4pVBN8cuKePI423V": {
+      "name": "附魔援助",
+      "description": "<p>你可以以自身精髓強化他人的魔法。當你以施法擲骰幫助盟友時，你可以擲一顆 <strong>d8</strong> 作為你的優勢骰。每次長休一次，在一名盟友借助你的幫助進行施法擲骰後，你可以交換其雙相骰的結果。</p>",
+      "actions": {
+        "n8wSqR967o0pZDLR": {
+          "name": "交換骰子結果",
+          "description": "<p>每次長休一次，在一名盟友借助你的幫助進行施法擲骰後，你可以交換其雙相骰的結果。</p>"
+        }
+      }
+    },
+    "tyGB6wRKjYdIBK1i": {
+      "name": "靈質容貌",
+      "description": "<p>你的超自然容貌令人敬畏且恐懼。飛行時，你的風度擲骰具有優勢。當你在風度擲骰上希望成功時，可以從 GM 的恐懼池移除 1 點恐懼，而非獲得希望。</p>",
+      "effects": {
+        "Ns1DcQ8wo47LhlL3": {
+          "name": "靈質容貌",
+          "description": "<p>飛行時，你的風度擲骰具有優勢。</p>"
+        }
+      }
+    },
+    "iCXtOWBKv1FdKdWz": {
+      "name": "專家訓練",
+      "description": "<p>為你的夥伴選擇一個額外升級選項。</p>",
+      "effects": {
+        "rknTONvaUDZ2Yz1W": {
+          "name": "專家訓練",
+          "description": "<p>為你的夥伴選擇一個額外升級選項。</p>"
+        }
+      }
+    },
+    "D3ffFWSXCza4WGcM": {
+      "name": "直面恐懼",
+      "description": "<p>當你在攻擊擲骰上恐懼成功時，你造成額外 <strong>1d10</strong> 魔法傷害。</p>"
+    },
+    "EY7Eo6hNGppVL3dR": {
+      "name": "轉瞬陰影",
+      "description": "<p>你的閃避獲得永久 +1 加值。你可以使用「踏影者」特性在非常遙遠距離內移動。</p>",
+      "effects": {
+        "hsEwoHkNr2qVwm2H": {
+          "name": "轉瞬陰影",
+          "description": "<p>你的閃避獲得永久 +1 加值。你可以使用「踏影者」特性在非常遙遠距離內移動。</p>"
+        }
+      }
+    },
+    "hNqLf3zEfKRzSbvq": {
+      "name": "以恐懼為燃料",
+      "description": "<p>你的「直面恐懼」特性造成的額外魔法傷害提高為 <strong>2d10</strong>。</p>"
+    },
+    "8TH6h6a36h09mf6d": {
+      "name": "無所畏懼",
+      "description": "<p>你的「直面恐懼」特性造成的額外魔法傷害提高為 <strong>3d10</strong>。</p>"
+    },
+    "xjZHD5Yo3Tu26rLm": {
+      "name": "忠誠朋友",
+      "description": "<p>每次長休一次，當一次攻擊造成的傷害會標記你夥伴最後一點壓力或你最後一個 HP，且你們彼此位於靠近距離內時，你或你的夥伴可以衝到對方身邊為對方承受該次傷害。</p>",
+      "actions": {
+        "Z82YQzYWo4eektMa": {
+          "name": "衝刺",
+          "description": "<p>每次長休一次，當一次攻擊造成的傷害會標記你夥伴最後一點壓力或你最後一個 HP，且你們彼此位於靠近距離內時，你或你的夥伴可以衝到對方身邊，改由自己承受該傷害。</p>"
+        }
+      }
+    },
+    "UNg4eyNfEQrMdD7G": {
+      "name": "操弄魔法",
+      "description": "<p>你的原初起源讓你能改動魔法本身的精髓。在你施放法術，或使用造成魔法傷害的武器進行攻擊後，你可以標記 1 點壓力來執行以下其中一項：</p><ul><li><p>使該法術或攻擊的觸及延伸一個距離級距。</p></li><li><p>使該行動擲骰結果獲得 +2 加值。</p></li><li><p>使你選擇的一顆傷害骰加倍。</p></li><li><p>命中距離內一個額外目標。</p></li></ul>",
+      "actions": {
+        "KL5l4QJjPtDiDBSv": {
+          "name": "操弄",
+          "description": "<p>你的原初起源讓你能改動魔法本身的精髓。在你施放法術，或使用造成魔法傷害的武器進行攻擊後，你可以標記 1 點壓力來執行以下其中一項：</p><ul><li><p>使該法術或攻擊的觸及延伸一個距離級距。</p></li><li><p>使該行動擲骰結果獲得 +2 加值。</p></li><li><p>使你選擇的一顆傷害骰加倍。</p></li><li><p>命中距離內一個額外目標。</p></li></ul>"
+        }
+      }
+    },
+    "dHgAnbt9m1KsQFmp": {
+      "name": "武備訓練",
+      "description": "<p>對所有與你同行的人而言，你都是鼓舞人心的戰士。你的隊伍獲得武備訓練休整行動。若要在休息時使用此行動，描述你如何指導並與隊伍訓練。你與每位選擇此休整行動的盟友獲得一顆 <strong>d6</strong> 殺手骰。擁有殺手骰的 PC 可以消耗並擲出它，將結果加到自選的一次攻擊擲骰或傷害擲骰上。</p>"
+    },
+    "TnuLBtHQGbqyzn82": {
+      "name": "自然閃避",
+      "description": "<p>你可以召來你的元素，保護自己免受傷害。當針對你的攻擊擲骰成功時，你可以<strong>標記 1 點壓力</strong>，並描述你如何使用元素保護自己。當你如此做時，擲一顆 <strong>d6</strong>，並將結果加到你對該攻擊的閃避上。</p>",
+      "actions": {
+        "amJMKDdSgJHsOsOB": {
+          "name": "閃避",
+          "description": "<p>你可以召來你的元素，保護自己免受傷害。當針對你的攻擊擲骰成功時，你可以<strong>標記 1 點壓力</strong>，並描述你如何使用元素保護自己。當你如此做時，擲一顆 <strong>d6</strong>，並將結果加到你對該攻擊的閃避上。</p>"
+        }
+      }
+    },
+    "h161OSIK24Up4qNd": {
+      "name": "夜行者",
+      "description": "<p>你希望操弄陰影，在環境中機動穿梭。</p>"
+    },
+    "uPPBOpoulUmSLlzr": {
+      "name": "前路",
+      "description": "<p>當你正在前往曾經造訪過的地方，或攜帶一件曾在該地點出現過的物品時，你可以辨認出抵達目的地最短、最直接的路徑。</p>"
+    },
+    "HzPa5U0EQhDfFTqW": {
+      "name": "完美召回",
+      "description": "<p>每次休息一次，當你召回寶庫中的一張領域卡時，可以使其召回花費降低 1。</p>",
+      "actions": {
+        "rFZj0ZsnJCc0PS3h": {
+          "name": "召回",
+          "description": "<p>每次休息一次，當你召回寶庫中的一張領域卡時，可以使其召回花費降低 1。</p>"
+        }
+      }
+    },
+    "Yij5sNyP1Ii7BAbc": {
+      "name": "眾神之力",
+      "description": "<p>飛行時，你的「光之翼」特性造成的額外傷害為 1d12，而非 1d8。</p>"
+    },
+    "YS52ZGdce605wNVT": {
+      "name": "有備而來",
+      "description": "<p>從你可使用的一個領域中，額外取得一張等級不高於你的領域卡。</p>"
+    },
+    "GLpRVxnY5E82khxH": {
+      "name": "原初起源",
+      "description": "<p>若你想以強大的方式拓展法術的多用途性，選擇原初起源。</p>"
+    },
+    "QYNGdH37fsGuxS7L": {
+      "name": "可靠後援",
+      "description": "<p>每個遊戲階段，你可以使用三次「遍地人脈」特性。當你使用該特性時，可選擇的好處列表加入以下選項：</p><ul><li><p>當你標記 1 個或更多 HP 時，他們可以衝出來保護你，使標記的 HP 減少 1。</p></li><li><p>當你在對話中進行風度擲骰時，他們會替你撐腰。你可以擲 d20 作為你的希望骰。</p></li></ul>"
+    },
+    "dcutk8RVOJ2sEkO1": {
+      "name": "迎接挑戰",
+      "description": "<p>面對不斷升高的危險，你依然警覺。當你未標記的 HP 為 2 或更少時，你可以擲 <strong>d20</strong> 作為你的希望骰。</p>"
+    },
+    "Qny2J3R35bvC0Cey": {
+      "name": "無情掠食者",
+      "description": "<p>當你進行傷害擲骰時，可以標記 1 點壓力，使你的熟練獲得 +1 加值。此外，當你對敵手造成致命傷害時，該敵手必須標記 1 點壓力。</p>",
+      "actions": {
+        "0YRLL1HC4XS3tX00": {
+          "name": "標記壓力",
+          "description": "<p>當你進行傷害擲骰時，可以標記 1 點壓力，使你的熟練獲得 +1 加值。此外，當你對敵手造成致命傷害時，該敵手必須標記 1 點壓力。</p>"
+        }
+      },
+      "effects": {
+        "8BNwCS7ueIQuvn2M": {
+          "name": "無情掠食者",
+          "description": "<p>當你進行傷害擲骰時，可以標記 1 點壓力，使你的熟練獲得 +1 加值。此外，當你對敵手造成致命傷害時，該敵手必須標記 1 點壓力。</p>"
+        }
+      }
+    },
+    "DxOAkDBfIMpXxAUD": {
+      "name": "神聖共鳴",
+      "description": "<p>當你為「靈魂武器」特性擲傷害時，若任意骰子結果相同，將每顆相同結果骰子的數值加倍。例如，若你擲出兩個 5，它們視為兩個 10。</p>"
+    },
+    "qqQlgCqhOivUFoQn": {
+      "name": "知識學派",
+      "description": "<p><em>若你想敏銳理解周遭世界，選擇知識學派。</em></p>"
+    },
+    "4y9Ph7RsCIAbkwTk": {
+      "name": "戰爭學派",
+      "description": "<p><em>若你想運用受訓魔法施展暴力，選擇戰爭學派。</em></p>"
+    },
+    "hAwTXjhyphiE3aeW": {
+      "name": "踏影者",
+      "description": "<p>你可以從陰影移動到陰影。當你移入黑暗區域，或另一個生物或物體投下的陰影時，你可以標記 1 點壓力，從所在位置消失，並在遙遠距離內另一處陰影中重新出現。當你重新出現時，你處於匿蹤狀態。</p>",
+      "actions": {
+        "g1VIG6VjYKkm11qJ": {
+          "name": "標記壓力",
+          "description": "<p>你可以從陰影移動到陰影。當你移入黑暗區域，或另一個生物或物體投下的陰影時，你可以標記 1 點壓力，從所在位置消失，並在遙遠距離內另一處陰影中重新出現。當你重新出現時，你處於匿蹤狀態。</p>"
+        }
+      },
+      "effects": {
+        "RYri0b9z5kq74U5n": {
+          "name": "踏影者：匿蹤",
+          "description": "<p>當你重新出現時，你處於匿蹤狀態。</p>"
+        }
+      }
+    },
+    "1hF5KGKQc2VKT5O8": {
+      "name": "殺手",
+      "description": "<p>你獲得一個稱為殺手骰的骰池。當你希望擲骰時，可以不獲得希望，而是將一顆 <strong>d6</strong> 放在此卡上，加入該骰池。你可以儲存數量等同於你熟練的殺手骰。當你進行攻擊擲骰或傷害擲骰時，可以消耗任意數量的這些殺手骰，擲出它們並將結果加到該擲骰上。每個遊戲階段結束時，清除此卡上所有未消耗的殺手骰，並為每顆被清除的骰獲得 1 點希望。</p>"
+    },
+    "GfOSgVJW8bS1OjNq": {
+      "name": "慈悲之觸",
+      "description": "<p>每次長休一次，觸碰一個生物，並為其清除 2 HP 或 2 點壓力。</p>",
+      "actions": {
+        "aanLNQkeO2ZTIqBl": {
+          "name": "清除 HP",
+          "description": "<p>每次長休一次，觸碰一個生物，並從其身上清除 2 HP。</p>"
+        },
+        "cWdzCQJv8RFfi2NR": {
+          "name": "清除壓力",
+          "description": "<p>每次長休一次，觸碰一個生物，並從其身上清除 2 點壓力。</p>"
+        }
+      }
+    },
+    "McoS0RxNLOg3SfSt": {
+      "name": "靈魂武器",
+      "description": "<p>當你裝備一把距離為近接或非常靠近的武器時，該武器可以從你手中飛出，攻擊靠近距離內一名敵手，然後回到你手中。你可以<strong>標記 1 點壓力</strong>，以同一次攻擊擲骰指定距離內額外一名敵手為目標。</p>",
+      "actions": {
+        "TDvWFqAxu7V33UIC": {
+          "name": "指定額外敵手",
+          "description": "<p>你可以<strong>標記 1 點壓力</strong>，以同一次攻擊擲骰指定距離內額外一名敵手為目標。</p>"
+        }
+      }
+    },
+    "rKRxFBlkbh9cDK8K": {
+      "name": "堅毅者",
+      "description": "<p>你希望承受重擊並繼續戰鬥。</p>"
+    },
+    "95QxNZwgyEm1LqdG": {
+      "name": "黑街掮客",
+      "description": "<p>你希望無論走到哪裡，都有一張可用的人脈網。</p>"
+    },
+    "1nmFmkNXY6OYyyju": {
+      "name": "混沌茁壯",
+      "description": "<p>當你攻擊成功時，可以在擲完傷害後<strong>標記 1 點壓力</strong>，迫使目標額外標記 1 HP。</p>",
+      "actions": {
+        "7Z9v7GWswIQFD5YH": {
+          "name": "標記壓力",
+          "description": "<p>當你攻擊成功時，可以在擲完傷害後<strong>標記 1 點壓力</strong>，迫使目標額外標記 1 HP。</p>"
+        }
+      }
+    },
+    "th6HZwEFnVBjUtqm": {
+      "name": "超凡",
+      "description": "<p>每次長休一次，你可以變形成你元素的物理顯化。當你如此做時，描述你的變化，並從以下好處中選擇兩項，獲得它們直到你下次休息：</p><ul><li><p>你的致命門檻獲得 +4 加值。</p></li><li><p>你選擇的一項角色屬性獲得 +1 加值。</p></li><li><p>你的熟練獲得 +1 加值。</p></li><li><p>你的閃避獲得 +2 加值。</p></li></ul>",
+      "actions": {
+        "RIbyJjEkCgqoDmyn": {
+          "name": "變形",
+          "description": "<p>每次長休一次，你可以變形成你元素的物理顯化。當你如此做時，描述你的變化，並從以下好處中選擇兩項，獲得它們直到你下次休息：</p><ul><li><p>你的致命門檻獲得 +4 加值。</p></li><li><p>你選擇的一項角色屬性獲得 +1 加值。</p></li><li><p>你的熟練獲得 +1 加值。</p></li><li><p>你的閃避獲得 +2 加值。</p></li></ul>"
+        }
+      },
+      "effects": {
+        "2LCF6lSnWFqNiPs5": {
+          "name": "閃避加值",
+          "description": "<p>你的閃避獲得 +2 加值。</p>"
+        },
+        "cTgSmxkTi89y6sbc": {
+          "name": "屬性加值",
+          "description": "<p>你選擇的一項角色屬性獲得 +1 加值。</p>"
+        },
+        "oWf3iXf4dawdbmzd": {
+          "name": "熟練加值",
+          "description": "<p>你的熟練獲得 +1 加值。</p>"
+        },
+        "zFOpzO3tBJPcZcRc": {
+          "name": "門檻加值",
+          "description": "<p>你的致命門檻獲得 +4 加值。</p>"
+        }
+      }
+    },
+    "iyIg1VLwO8C6jvFZ": {
+      "name": "消失戲法",
+      "description": "<p>你可以在任何時候<strong>標記 1 點壓力</strong>來進入匿蹤狀態。當你因為此特性而處於匿蹤狀態時，若你具有被縛狀態，會自動清除該狀態。你以這種方式保持匿蹤，直到你恐懼擲骰，或直到你下次休息。</p>",
+      "actions": {
+        "BjAECQULugmbVqXU": {
+          "name": "標記壓力",
+          "description": "<p>你可以在任何時候<strong>標記 1 點壓力</strong>來進入匿蹤狀態。當你因為此特性而處於匿蹤狀態時，若你具有被縛狀態，會自動清除該狀態。你以這種方式保持匿蹤，直到你恐懼擲骰，或直到你下次休息。</p>"
+        }
+      },
+      "effects": {
+        "czrwqq44sEr0uJ8O": {
+          "name": "消失戲法：匿蹤",
+          "description": "<p>當你因為此特性而處於匿蹤狀態時，若你具有被縛狀態，會自動清除該狀態。你以這種方式保持匿蹤，直到你恐懼擲骰，或直到你下次休息。</p>"
+        }
+      }
+    },
+    "SUo8NPBPO8aN193u": {
+      "name": "復仇者",
+      "description": "<p>你希望擊倒傷害你或你盟友的敵人。</p>"
+    },
+    "kn2t409o0FDFQieo": {
+      "name": "名家",
+      "description": "<p>你已是自身技藝的頂尖者之一，且你的才能無可限量。你每次長休可以演奏每首「天賦表演者」特性的歌曲<strong>兩次</strong>。</p>"
+    },
+    "zsUglcU4NgZ8tNgZ": {
+      "name": "尋路者",
+      "description": "<p>你希望追獵你的獵物，並以致命力量出擊。</p>"
+    },
+    "HAqtoKUTrk8Mip1n": {
+      "name": "武器專家",
+      "description": "<p>你能以危險而從容的姿態揮舞多把武器。當你攻擊成功時，可以<strong>消耗 1 點希望</strong>，將你副武器的一顆傷害骰加入傷害擲骰。此外，每次長休一次，當你擲出殺手骰時，重擲所有 1。</p>",
+      "actions": {
+        "vay9rVXJS3iksaVR": {
+          "name": "消耗希望",
+          "description": "<p>當你攻擊成功時，可以<strong>消耗 1 點希望</strong>，將你副武器的一顆傷害骰加入傷害擲骰。</p>"
+        },
+        "1bBFfxmywJpx5tfk": {
+          "name": "重擲",
+          "description": "<p>此外，每次長休一次，當你擲出殺手骰時，重擲所有 1。</p>"
+        }
+      }
+    },
+    "7KnSOazixXXSnspj": {
+      "name": "人脈廣布",
+      "description": "<p>當你抵達一座重要城鎮或環境時，你認識一個以此地為家的人。給他們一個名字，記下你認為他們能如何派上用場，並從以下列表中選擇一項事實：</p><ul><li><p>他們欠我一個人情，但會很難找到。</p></li><li><p>他們會要求某些東西作為交換。</p></li><li><p>他們總是麻煩纏身。</p></li><li><p>我們以前在一起過。說來話長。</p></li><li><p>我們當初分開得並不愉快。</p></li></ul>"
+    },
+    "y7ERWRIpJsdP9Re4": {
+      "name": "翼衛",
+      "description": "<p>若你想振翅飛翔，並從天空落下粉碎性的打擊，選擇翼衛。</p>"
+    },
+    "KkQH0tYhagIqe2MT": {
+      "name": "光之翼",
+      "description": "<p>你可以飛行。飛行時，你可以執行以下行動：</p><ul><li><p>標記 1 點壓力，抱起並攜帶另一個自願、體型約與你相同或更小的生物。</p></li><li><p>消耗 1 點希望，在一次成功攻擊中造成額外 1d8 傷害。</p></li></ul>",
+      "actions": {
+        "rg2sLCTqY2rTo861": {
+          "name": "標記壓力",
+          "description": "<p>標記 1 點壓力，抱起並攜帶另一個自願、體型約與你相同或更小的生物。</p>"
+        },
+        "1qjnoz5I7NqrWMkp": {
+          "name": "消耗希望",
+          "description": "<p>消耗 1 點希望，在一次成功攻擊中造成額外 1d8 傷害。</p>"
+        }
+      },
+      "effects": {
+        "PfCwuVbKLxhnrm9X": {
+          "name": "光之翼",
+          "description": "<p>在一次成功攻擊中造成額外 1d8 傷害。</p>"
+        }
+      }
+    },
+    "2A0HBDxGc4gEARou": {
+      "name": "才華橫溢",
+      "description": "<p>從你可使用的一個領域中，額外取得一張等級不高於你的領域卡。</p>"
+    },
+    "2JH9NaOh69yN80Gw": {
+      "name": "元素靈光",
+      "description": "<p>每次休息一次，當你正在引導時，你可以呈現與你元素相符的靈光。直到你的引導結束前，該靈光會影響靠近距離內的目標。</p><ul><li><p><strong>火</strong>：當敵手標記 1 個或更多 HP 時，也必須標記 1 點壓力。</p></li><li><p><strong>土</strong>：你的盟友力量獲得 +1 加值。</p></li><li><p><strong>水</strong>：當敵手對你造成傷害時，你可以標記 1 點壓力，將其移動到其所在位置非常靠近距離內任意地點。</p></li><li><p><strong>氣</strong>：當你或盟友受到近接距離以外的攻擊傷害時，將該傷害降低 1d8。</p></li></ul>",
+      "actions": {
+        "AdOnKhi7g6zQu2iv": {
+          "name": "火",
+          "description": "<p>當敵手標記 1 個或更多 HP 時，也必須標記 1 點壓力。</p>"
+        },
+        "xDBLH5TWidvrYF7z": {
+          "name": "土",
+          "description": "<p>你的盟友力量獲得 +1 加值。</p>"
+        },
+        "S4t5HlgxWlHwaBDw": {
+          "name": "水",
+          "description": "<p>當敵手對你造成傷害時，你可以標記 1 點壓力，將其移動到其所在位置非常靠近距離內任意地點。</p>"
+        },
+        "hAsKFFewtTqd1gg9": {
+          "name": "氣",
+          "description": "<p>當你或盟友受到近接距離以外的攻擊傷害時，將該傷害降低 1d8。</p>"
+        }
+      },
+      "effects": {
+        "H7W52ps5d3UGmaFr": {
+          "name": "元素靈光（水）"
+        },
+        "WRuijfHxmUscAa69": {
+          "name": "元素靈光（土）"
+        },
+        "WX5AMEpmUAutB9Hm": {
+          "name": "元素靈光（火）"
+        },
+        "mJBA2QTyM9SM5NVS": {
+          "name": "元素靈光（氣）"
+        }
+      }
+    },
+    "f37TTgCc0Q3Ih1A1": {
+      "name": "元素化身",
+      "description": "<p>標記 1 點壓力，引導以下其中一種元素，直到你承受致命傷害或直到你下次休息：</p><ul><li><p><strong>火</strong>：當近接距離內的敵手對你造成傷害時，該敵手承受 1d10 魔法傷害。</p></li><li><p><strong>土</strong>：你的傷害門檻獲得等同於你熟練的加值。</p></li><li><p><strong>水</strong>：當你對近接距離內的敵手造成傷害時，非常靠近距離內所有其他敵手都必須標記 1 點壓力。</p></li><li><p><strong>氣</strong>：你可以懸浮，且敏捷擲骰具有優勢。</p></li></ul>",
+      "actions": {
+        "wVGSzAnJGs5eXKqI": {
+          "name": "火",
+          "description": "<p>當近接距離內的敵手對你造成傷害時，該敵手承受 @Damage[type:magical|value:1d10]。</p>"
+        },
+        "6QXTThhnJpGDIvhJ": {
+          "name": "土",
+          "description": "<p>你的傷害門檻獲得等同於你熟練的加值。</p>"
+        },
+        "pY2EdEMoyLGYWjK5": {
+          "name": "水",
+          "description": "<p>當你對近接距離內的敵手造成傷害時，非常靠近距離內所有其他敵手都必須標記 1 點壓力。</p><p>@Template[type:emanation|range:vc]</p>"
+        },
+        "uk8EgHMxCgoWENzt": {
+          "name": "氣",
+          "description": "<p>你可以懸浮，且敏捷擲骰具有優勢。</p>"
+        }
+      },
+      "effects": {
+        "3ck6CeapLxQVjE2W": {
+          "name": "元素化身（氣）",
+          "description": "<p>你可以懸浮，且敏捷擲骰具有優勢。</p>"
+        },
+        "7xyUtUbBk5jbNnqY": {
+          "name": "元素化身（土）"
+        },
+        "ANle8tuOEZIevTWv": {
+          "name": "元素化身（火）"
+        },
+        "Jy6dpEbzkZ2eRDf5": {
+          "name": "元素化身（水）"
+        }
+      }
+    },
+    "5bmB1YcxiJVNVXDM": {
+      "name": "能詞善辯",
+      "description": "<p>你動人的言語能振奮士氣。每個遊戲階段一次，當你鼓勵一名盟友時，可以執行以下其中一項：</p><ul><li><p>允許他們找到一件需要的平凡物品或工具。</p></li><li><p>不消耗希望即可幫助盟友。</p></li><li><p>讓他們在下次休息期間獲得一次額外休整行動。</p></li></ul>",
+      "actions": {
+        "o1MWnafbLsXnvSUl": {
+          "name": "使用特性"
+        }
+      }
+    },
+    "eCoEWkWuZPMZ9C6a": {
+      "name": "史詩絕句",
+      "description": "<p>你的激勵骰提高為 d10。此外，當你幫助盟友時，可以像正在回憶錄中書寫他們英勇故事那樣敘述當下。當你如此做時，擲 d10 作為你的優勢骰。</p>",
+      "effects": {
+        "RSmscgGyuHJucF6C": {
+          "name": "激勵：d10",
+          "description": "<p>激勵骰提高為 d10。</p>"
+        }
+      }
+    },
+    "99U7YWNCxFZHCiT0": {
+      "name": "天賦表演者",
+      "description": "<p>你可以演奏三種不同歌曲，每首每次長休一次；描述你如何為他人表演，以獲得列出的好處：</p><ul><li><p><strong>舒緩之歌：</strong>你與靠近距離內所有盟友清除 1 HP。</p></li><li><p><strong>史詩之歌：</strong>使靠近距離內一個目標暫時脆弱。</p></li><li><p><strong>碎心之歌：</strong>你與靠近距離內所有盟友獲得 1 點希望。</p></li></ul>",
+      "actions": {
+        "xvs7ZKm93AlnZD3F": {
+          "name": "舒緩之歌",
+          "description": "<p>你與靠近距離內所有盟友清除 1 HP。</p>"
+        },
+        "nvfJ8rOx8baI6POZ": {
+          "name": "史詩之歌",
+          "description": "<p>使靠近距離內一個目標暫時脆弱。</p>"
+        },
+        "QTTgKnhpNE2XHz4u": {
+          "name": "碎心之歌",
+          "description": "<p>你與靠近距離內所有盟友獲得 1 點希望。</p>"
+        }
+      },
+      "effects": {
+        "FK4IdbxluRErfYor": {
+          "name": "史詩之歌",
+          "description": "<p>使靠近距離內一個目標暫時脆弱。</p>"
+        }
+      }
+    },
+    "ld8MIvk0xVJydSBz": {
+      "name": "行吟詩人",
+      "description": "<p>你希望演奏音樂來支持盟友。</p>"
+    },
+    "W9hs5kxOWeY7eA4Q": {
+      "name": "元素守護者",
+      "description": "<p>你希望體現荒野的自然元素。</p>"
+    },
+    "etaQ01yGJhBLDUqZ": {
+      "name": "自然澄明",
+      "description": "<p>每次長休一次，你可以在靠近距離內創造一處自然寧靜的空間。當你在該空間中花幾分鐘休息時，清除等同於你本能的壓力，並由你分配給自己與盟友。</p>",
+      "actions": {
+        "az7YUpxy1ysn12tO": {
+          "name": "清除壓力",
+          "description": "<p>每次長休一次，你可以在靠近距離內創造一處自然寧靜的空間。當你在該空間中花幾分鐘休息時，清除等同於你本能的壓力，並由你分配給自己與盟友。</p>"
+        }
+      }
+    },
+    "Ce0sn0kqAw3PFe0k": {
+      "name": "詩人之心",
+      "description": "<p>在你為了打動、說服或冒犯某人而進行行動擲骰後，你可以消耗 1 點希望，將 d4 加到該擲骰上。</p>",
+      "actions": {
+        "pHSfMDmfVQSgqk39": {
+          "name": "消耗希望",
+          "description": "<p>在你為了打動、說服或冒犯某人而進行行動擲骰後，你可以消耗 1 點希望，將 [[/r d4]] 加到該擲骰上。</p>"
+        }
+      }
+    },
+    "w1BwNKxbQOSizLmZ": {
+      "name": "淬鍊專長",
+      "description": "<p>當你運用經歷時，擲一顆 <strong>d6</strong>。若結果為 5 或更高，你可以不消耗希望就運用該經歷。</p>",
+      "actions": {
+        "zCTrqPtGARSZ06CU": {
+          "name": "擲 d6",
+          "description": "<p>當你運用經歷時，擲一顆 <strong>d6</strong>。若結果為 5 或更高，你可以不消耗希望就運用該經歷。</p>"
+        }
+      }
+    },
+    "ZFkCz8XV1EtMoJ1w": {
+      "name": "樂藝大師",
+      "description": "<p>你的激勵歌曲能堅定聽者的勇氣。當你給予一名盟友一顆<strong>激勵骰</strong>時，他們可以<strong>獲得 1 點希望</strong>或<strong>清除 1 點壓力</strong>。</p>"
+    },
+    "oLO3VjGkMcK1uvB9": {
+      "name": "再生觸及",
+      "description": "<p>你可以指定非常靠近距離內的生物，作為你「再生」特性的目標。</p>"
+    },
+    "866b2jjyzXP8nPRQ": {
+      "name": "無畏",
+      "description": "<p>你的傷害門檻獲得永久 +3 加值。</p>",
+      "effects": {
+        "zggFRaerHCj1e5F5": {
+          "name": "無畏",
+          "description": "<p>你的傷害門檻獲得永久 +3 加值。</p>"
+        }
+      }
+    },
+    "4qP7bNyxVHBmr4Rb": {
+      "name": "不屈不撓",
+      "description": "<p>你的傷害門檻獲得永久 +2 加值。</p>",
+      "effects": {
+        "IKb6yutns8EJZ49M": {
+          "name": "不屈不撓",
+          "description": "<p>你的傷害門檻獲得永久 +2 加值。</p>"
+        }
+      }
+    },
+    "WBiFZaYNoQNhysmN": {
+      "name": "堅定不移",
+      "description": "<p>你的傷害門檻獲得永久 +1 加值。</p>",
+      "effects": {
+        "3wexvo6La4V46aiX": {
+          "name": "堅定不移",
+          "description": "<p>你的傷害門檻獲得永久 +1 加值。</p>"
+        }
+      }
+    },
+    "xp0XMjYT85Q7E90o": {
+      "name": "復甦守護者",
+      "description": "<p>你希望使用強大魔法治癒你的隊伍。</p>"
+    },
+    "XTSODVM8st75Os8M": {
+      "name": "文字巧匠",
+      "description": "<p>你希望運用巧妙文字遊戲，並迷住群眾。</p>"
+    },
+    "7AVRNyBcd1Nffjtn": {
+      "name": "鋼鐵意志",
+      "description": "<p>當你承受物理傷害時，可以<strong>額外標記一個護甲格</strong>來降低其嚴重程度。</p>",
+      "effects": {
+        "htEDIjCEWYtznpRV": {
+          "name": "鋼鐵意志",
+          "description": "<p>當你承受物理傷害時，可以<strong>額外標記一個護甲格</strong>來降低其嚴重程度。</p>"
+        }
+      }
+    },
+    "EFUJHrkTuyv8uA9l": {
+      "name": "元素支配",
+      "description": "<p>你進一步體現你的元素。引導期間，你獲得以下好處：</p><ul><li><p><strong>火</strong>：你發動造成傷害的攻擊與法術時，熟練獲得 +1 加值。</p></li><li><p><strong>土</strong>：當你將標記 HP 時，每標記 1 HP 擲一顆 d6。每有一顆結果為 6，將你標記的 HP 數量減少 1。</p></li><li><p><strong>水</strong>：當針對你的攻擊成功時，你可以標記 1 點壓力，使攻擊者暫時脆弱。</p></li><li><p><strong>氣</strong>：你的閃避獲得 +1 加值，且你可以飛行。</p></li></ul>",
+      "actions": {
+        "ofdSzqY7IfAy5ayv": {
+          "name": "火",
+          "description": "<p>你進行造成傷害的攻擊與法術時，熟練獲得 +1 加值。</p>"
+        },
+        "knGm3snaplWYDaue": {
+          "name": "土",
+          "description": "<p>當你將標記 HP 時，每標記 1 HP 擲一顆 d6。每有一顆結果為 6，將你標記的 HP 數量減少 1。</p>"
+        },
+        "MocaqHUdyVwH0ZFu": {
+          "name": "水",
+          "description": "<p>當針對你的攻擊成功時，你可以標記 1 點壓力，使攻擊者暫時脆弱。</p>"
+        },
+        "AQMNJRmVyhJTSCfR": {
+          "name": "氣",
+          "description": "<p>你的閃避獲得 +1 加值，且你可以飛行。</p>"
+        }
+      },
+      "effects": {
+        "FoBFRSXRfGa1zkiX": {
+          "name": "元素支配（火）",
+          "description": "<p>你進行造成傷害的攻擊與法術時，熟練獲得 +1 加值。</p>"
+        },
+        "bGwFZZT4juuaIRmZ": {
+          "name": "元素支配（水）",
+          "description": "<p>當針對你的攻擊成功時，你可以標記 1 點壓力，使攻擊者暫時脆弱。</p>"
+        },
+        "edF2zvvlcGf54r2n": {
+          "name": "元素支配（氣）",
+          "description": "<p>你的閃避獲得 +1 加值，且你可以飛行。</p>"
+        },
+        "p5FoUb4JKQFP405d": {
+          "name": "元素支配（土）"
+        }
+      }
+    },
+    "hd7UeBPr86Mz21Pe": {
+      "name": "忠誠守護者",
+      "description": "<p>當靠近距離內一名盟友剩餘 2 個或更少未標記 HP，且即將承受傷害時，你可以<strong>標記 1 點壓力</strong>疾奔到其身邊，改由你承受該傷害。</p>",
+      "actions": {
+        "Dxnu3gPSTSysJnb8": {
+          "name": "標記壓力",
+          "description": "<p>當靠近距離內一名盟友剩餘 2 個或更少未標記 HP，且即將承受傷害時，你可以<strong>標記 1 點壓力</strong>疾奔到其身邊，改由你承受該傷害。</p>"
+        }
+      }
+    },
+    "G54qY96XK62hgoK9": {
+      "name": "戰友",
+      "description": "<p>當非常靠近距離內一名盟友承受傷害時，你可以標記一個護甲格，使嚴重程度降低一個門檻。</p>",
+      "actions": {
+        "D6ClOGDgu6cLanjE": {
+          "name": "標記護甲格",
+          "description": "<p>當非常靠近距離內一名盟友承受傷害時，你可以標記一個護甲格，使嚴重程度降低一個門檻。</p>"
+        }
+      }
+    },
+    "KRyrbSLVGreIOTZe": {
+      "name": "再生",
+      "description": "<p>觸碰一個生物並消耗 3 點希望。該生物清除 1d4 HP。</p>",
+      "actions": {
+        "kD2kWWj0oR7ZxyVs": {
+          "name": "治癒生物",
+          "description": "<p>觸碰一個生物並消耗 3 點希望。該生物清除 1d4 HP。</p>"
+        }
+      }
+    },
+    "PCmYTX02JLzBpgml": {
+      "name": "激昂演說",
+      "description": "<p><strong>每次長休一次</strong>，你可以發表一段真摯且鼓舞人心的演說。<strong>遙遠</strong>距離內<strong>所有盟友</strong><strong>清除 2 點壓力</strong>。</p>",
+      "actions": {
+        "WNtHiko4DRGbxKnm": {
+          "name": "對盟友演說！",
+          "description": "<p><strong>每次長休一次</strong>，你可以發表一段真摯且鼓舞人心的演說。<strong>遙遠</strong>距離內<strong>所有盟友</strong><strong>清除 2 點壓力</strong>。</p>"
+        }
+      }
+    },
+    "2F1bUFY80oce97C9": {
+      "name": "守護者庇護",
+      "description": "<p>每次長休一次，消耗 2 點希望，為靠近距離內 1d4 名盟友清除 2 HP。</p>",
+      "actions": {
+        "ozYzhQfRt5sp19di": {
+          "name": "治療",
+          "description": "<p>每次長休一次，消耗 2 點希望，為靠近距離內 [[/r 1d4]] 名盟友清除 2 HP。</p>"
+        }
+      }
+    },
+    "k7vvMJtEcxMWUUrW": {
+      "name": "報復行動",
+      "description": "<p>當敵手傷害近接距離內一名盟友時，你下次對該敵手成功攻擊的熟練獲得 +1 加值。</p>",
+      "actions": {
+        "yalzg4VRmZvakshJ": {
+          "name": "標記敵手",
+          "description": "<p>當敵手傷害近接距離內一名盟友時，你下次對該敵手成功攻擊的熟練獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "9Uo0yOYGn3vandPp": {
+          "name": "報復行動"
+        }
+      }
+    },
+    "xPWFvGvtUjIcqgJq": {
+      "name": "從容不迫",
+      "description": "<p>獲得一個額外壓力格。</p>",
+      "effects": {
+        "xbS4Lr3dWpXUCHEi": {
+          "name": "從容不迫",
+          "description": "<p>獲得一個額外壓力格。</p>"
+        }
+      }
+    },
+    "Jdktv5p1K2PfgxrT": {
+      "name": "防衛者",
+      "description": "<p>你的動物變形體現了療癒守護靈。當你處於荒野型態，且靠近距離內一名盟友標記 2 個或更多 HP 時，你可以標記 1 點壓力，使其標記的 HP 數量減少 1。</p>",
+      "actions": {
+        "9WxcZ3BuXUKfqUMz": {
+          "name": "標記壓力",
+          "description": "<p>當你處於荒野型態，且靠近距離內一名盟友標記 2 個或更多 HP 時，你可以標記 1 點壓力，使其標記的 HP 數量減少 1。</p>"
+        }
+      }
+    },
+    "DPKmipNRlSAMs2Cg": {
+      "name": "宿敵",
+      "description": "<p><strong>消耗 2 點希望</strong>，將一名敵手優先標記至你下次休息。當你對被優先標記的敵手進行攻擊時，可以交換你的希望骰與恐懼骰結果。你同一時間只能優先標記一名敵手。</p>",
+      "actions": {
+        "Rgc7kBmU3kjHKvfx": {
+          "name": "消耗希望",
+          "description": "<p><strong>消耗 2 點希望</strong>，將一名敵手優先標記至你下次休息。當你對被優先標記的敵手進行攻擊時，可以交換你的希望骰與恐懼骰結果。你同一時間只能優先標記一名敵手。</p>"
+        }
+      },
+      "effects": {
+        "JoBFHkhLbm4JyuZm": {
+          "name": "宿敵",
+          "description": "<p>當你對被優先標記的敵手進行攻擊時，可以交換你的希望骰與恐懼骰結果。你同一時間只能優先標記一名敵手。</p>"
+        }
+      }
+    },
+    "oNfA5F9cKwNR7joq": {
+      "name": "復仇",
+      "description": "<p>當近接距離內一名敵手對你攻擊成功時，你可以標記 2 點壓力，迫使攻擊者標記 1 HP。</p>",
+      "actions": {
+        "e00FXbyXZ8bHRY2t": {
+          "name": "標記壓力",
+          "description": "<p>當近接距離內一名敵手對你攻擊成功時，你可以標記 2 點壓力，迫使攻擊者標記 1 HP。</p>"
+        }
+      }
+    }
+  },
+  "folders": {
+    "Bard": "吟遊詩人",
+    "Druid": "德魯伊",
+    "Guardian": "守護者",
+    "Ranger": "遊俠",
+    "Rogue": "遊蕩者",
+    "Warrior": "戰士",
+    "Seraph": "神使",
+    "Wizard": "法師",
+    "Foundation Features": "基礎特性",
+    "Sorcerer": "術士",
+    "Specialization Features": "專精特性",
+    "Mastery Features": "精通特性",
+    "Subclass Features": "副職業特性"
+  }
+}

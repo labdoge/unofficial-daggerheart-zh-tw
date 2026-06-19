@@ -1,0 +1,452 @@
+{
+  "DAGGERHEART": {
+    "APPLICATIONS": {
+      "Attribution": {
+        "title": "來源標註"
+      },
+      "CharacterCreation": {
+        "tabs": {
+          "ancestry": "族裔",
+          "community": "出身",
+          "class": "職業",
+          "experience": "經歷",
+          "traits": "屬性",
+          "domainCards": "領域卡",
+          "equipment": "裝備",
+          "story": "故事"
+        },
+        "ancestryNamePlaceholder": "你的族裔名稱",
+        "buttonTitle": "角色設定",
+        "choice": "選擇",
+        "finishCreation": "完成角色設定",
+        "heritage": "傳承",
+        "initialExperiences": "初始經歷",
+        "mixedAncestry": "混合族裔",
+        "newExperience": "新增經歷...",
+        "selectAncestry": "選擇族裔",
+        "selectPrimaryAncestry": "選擇主要族裔",
+        "selectSecondaryAncestry": "選擇次要族裔",
+        "selectArmor": "選擇護甲",
+        "selectClass": "選擇職業",
+        "selectCommunity": "選擇出身",
+        "selectPrimaryWeapon": "選擇主武器",
+        "selectSecondaryWeapon": "選擇副武器",
+        "selectSubclass": "選擇副職業",
+        "setupSkipTitle": "跳過角色設定",
+        "setupSkipContent": "你正在手動新增內容，因此會跳過角色設定。角色設定是右上角閃爍的按鈕。確定要繼續嗎？",
+        "startingItems": "初始物品",
+        "story": "故事",
+        "storyExplanation": "選擇要複製到角色背景中的背景與連結提示。",
+        "suggestedArmor": "建議護甲",
+        "suggestedPrimaryWeapon": "建議主武器",
+        "suggestedSecondaryWeapon": "建議副武器",
+        "suggestedTraits": "建議屬性",
+        "suggestedWeapons": "建議武器",
+        "title": "{actor} - 角色設定",
+        "traitIncreases": "屬性提升"
+      },
+      "CharacterReset": {
+        "title": "重設角色",
+        "alwaysDeleteSection": "將刪除的資料",
+        "optionalDeleteSection": "可選資料",
+        "headerTitle": "選擇你想保留的資料"
+      },
+      "CombatTracker": {
+        "combatStarted": "啟用中",
+        "giveSpotlight": "給予聚焦",
+        "requestingSpotlight": "正在請求聚焦",
+        "requestSpotlight": "請求聚焦",
+        "openCountdowns": "倒數",
+        "adversaryCategories": {
+          "friendly": "友方",
+          "adversaries": "敵手"
+        }
+      },
+      "CompendiumBrowserSettings": {
+        "title": "啟用設定集",
+        "enableSource": "啟用來源",
+        "disableSource": "停用來源",
+        "worldCompendiums": "世界設定集"
+      },
+      "ContextMenu": {
+        "disableEffect": "停用效果",
+        "enableEffect": "啟用效果",
+        "equip": "裝備",
+        "sendToChat": "傳送到聊天",
+        "toLoadout": "送至配置",
+        "recall": "召回",
+        "toVault": "送至寶庫",
+        "unequip": "卸下",
+        "useItem": "使用物品"
+      },
+      "Countdown": {
+        "addCountdown": "新增倒數",
+        "loopingTypes": {
+          "noLooping": "不循環",
+          "looping": "循環",
+          "increasing": "遞增",
+          "decreasing": "遞減"
+        },
+        "FIELDS": {
+          "countdowns": {
+            "element": {
+              "name": {
+                "label": "名稱"
+              },
+              "progress": {
+                "current": {
+                  "label": "目前"
+                },
+                "looping": {
+                  "label": "循環"
+                },
+                "start": {
+                  "label": "起始"
+                },
+                "startFormula": {
+                  "label": "起始公式"
+                },
+                "type": {
+                  "label": {
+                    "label": "標籤",
+                    "hint": "用於自訂"
+                  },
+                  "value": {
+                    "label": "值"
+                  }
+                }
+              },
+              "type": {
+                "label": "推進類型"
+              }
+            }
+          }
+        },
+        "newCountdown": "新增倒數",
+        "openOwnership": "編輯玩家擁有權",
+        "removeCountdownText": "確定要移除倒數：{name} 嗎？",
+        "removeCountdownTitle": "移除倒數",
+        "title": "{type} 倒數",
+        "toggleSimple": "切換簡易檢視",
+        "types": {
+          "narrative": "敘事",
+          "encounter": "遭遇"
+        }
+      },
+      "CountdownEdit": {
+        "title": "倒數編輯",
+        "viewTitle": "倒數",
+        "editTitle": "編輯倒數",
+        "newCountdown": "新增倒數",
+        "removeCountdownTitle": "移除倒數",
+        "removeCountdownText": "確定要移除倒數：{name} 嗎？",
+        "current": "目前值",
+        "start": "起始值",
+        "startFormula": "隨機起始值公式",
+        "currentCountdownCurrent": "目前：{value}",
+        "currentCountdownStart": "起始：{value}",
+        "category": "分類",
+        "progressionType": "推進",
+        "decreasing": "遞減",
+        "looping": "循環",
+        "defaultOwnershipTooltip": "玩家的預設倒數擁有權",
+        "hideNewCountdowns": "隱藏新增倒數"
+      },
+      "CreateItemDialog": {
+        "createItem": "建立物品",
+        "browseCompendium": "瀏覽設定集"
+      },
+      "DaggerheartMenu": {
+        "title": "GM 工具",
+        "refreshFeatures": "重新整理特性",
+        "fallingAndCollision": "墜落與碰撞傷害"
+      },
+      "DeleteConfirmation": {
+        "title": "刪除 {type} - {name}",
+        "text": "確定要刪除 {name} 嗎？"
+      },
+      "DamageReduction": {
+        "maxUseableArmor": "可用護甲格",
+        "armorWithStress": "花費 1 壓力以使用一個額外標記",
+        "thresholdImmunities": "門檻免疫",
+        "stress": "壓力",
+        "stressReduction": "以壓力降低",
+        "title": "傷害減免",
+        "unncessaryStress": "你不需要花費壓力",
+        "usedMarks": "已用標記",
+        "reduceSeverity": "嚴重度降低 {nr} 階"
+      },
+      "DeathMove": {
+        "selectMove": "選擇行動",
+        "takeMove": "執行死亡行動",
+        "title": "{actor} - 死亡行動"
+      },
+      "Downtime": {
+        "longRest": {
+          "title": "長休",
+          "moves": "長休行動 ({current}/{max})",
+          "clearStress": {
+            "description": "描述你如何紓壓或重新振作，並清除所有已標記壓力。",
+            "name": "清除壓力"
+          },
+          "prepare": {
+            "description": "描述你如何為隔天的冒險做準備，然後獲得 1 希望。",
+            "name": "準備"
+          },
+          "prepareWithFriends": {
+            "description": "你與一名或多名隊伍成員一起準備，你們各自獲得 2 希望。",
+            "name": "一起準備"
+          },
+          "repairArmor": {
+            "description": "描述你如何花時間修理護甲，並清除所有護甲格。你也可以改為替盟友的護甲這麼做。",
+            "name": "修理護甲"
+          },
+          "tendToWounds": {
+            "description": "描述你如何包紮自己，並移除所有已標記生命點。你也可以改為替盟友這麼做。",
+            "name": "照料傷勢"
+          },
+          "workOnAProject": {
+            "description": "建立或繼續推進一項計畫。",
+            "name": "推進計畫"
+          }
+        },
+        "shortRest": {
+          "title": "短休",
+          "moves": "短休行動 ({current}/{max})",
+          "tendToWounds": {
+            "name": "照料傷勢",
+            "description": "描述你如何匆忙包紮自己，然後清除等同 1d4 + 你的位階數量的生命點。你可以改為替盟友這麼做。"
+          },
+          "clearStress": {
+            "name": "清除壓力",
+            "description": "描述你如何紓壓或重新振作，然後清除等同 1d4 + 你的位階數量的壓力。"
+          },
+          "repairArmor": {
+            "name": "修理護甲",
+            "description": "描述你如何快速修理護甲，然後清除等同 1d4 + 你的位階數量的護甲格。你也可以改為替盟友的護甲這麼做。"
+          },
+          "prepare": {
+            "name": "準備",
+            "description": "描述你如何為前路做準備，然後獲得 1 希望。"
+          },
+          "prepareWithFriends": {
+            "name": "一起準備",
+            "description": "你與一名或多名隊伍成員一起準備，你們各自獲得 2 希望。"
+          }
+        },
+        "refreshable": {
+          "title": "重新整理資源"
+        },
+        "takeDowntime": "進行休整"
+      },
+      "HUD": {
+        "tokenHUD": {
+          "genericEffects": "Foundry 效果",
+          "depositPartyTokens": "存入隊伍指示物",
+          "retrievePartyTokens": "取回隊伍指示物",
+          "depositCompanionTokens": "存入夥伴指示物",
+          "retrieveCompanionTokens": "取回夥伴指示物"
+        }
+      },
+      "ImageSelect": {
+        "title": "選擇圖像",
+        "selectImage": "選擇圖像"
+      },
+      "ItemTransfer": {
+        "transfer": "轉移"
+      },
+      "Levelup": {
+        "actions": {
+          "creatureComfort": {
+            "name": "貼心照料",
+            "description": "每次休息一次，當你在安靜片刻花時間給予夥伴關愛時，你可以獲得 1 希望，或你們兩者都清除 1 壓力。"
+          },
+          "armored": {
+            "name": "披甲",
+            "description": "當你的夥伴承受傷害時，你可以標記你的一個護甲格，取代標記牠的一個壓力。"
+          },
+          "bonded": {
+            "name": "羈絆",
+            "description": "當你標記最後一個生命點時，你的夥伴衝到你身邊安慰你。擲等同牠未標記壓力格數量的 d6，並標記那些壓力格。若任一骰擲出 6，你的夥伴扶你起身。清除你最後一個生命點並回到場景中。"
+          }
+        },
+        "choiceDescriptions": {
+          "attributes": "兩項未標記角色屬性獲得 +1 加值，並將它們標記。",
+          "hitPointSlots": "永久獲得 1 個生命點格。",
+          "stressSlots": "永久獲得 1 個壓力格。",
+          "experiences": "兩項經歷永久獲得 +1 加值。",
+          "domainCard": "從你可使用的領域中，選擇一張等級不高於你的額外領域卡（最高等級 {maxLevel}）",
+          "evasion": "你的閃避永久獲得 +1 加值。",
+          "proficiency": "你的熟練增加 +1。",
+          "subclass": "取得一張升級副職業卡。然後劃掉此位階的兼職選項。",
+          "multiclass": "兼職：為角色選擇一個額外職業，然後劃掉本表上一個未使用的「取得一張升級副職業卡」與另一個兼職選項。"
+        },
+        "delevel": {
+          "content": "返回上一等級選擇會移除此等級已做的所有選擇。要繼續嗎？",
+          "title": "回到上一等級"
+        },
+        "navigateLevel": "前往等級 {level}",
+        "navigateToLevelup": "返回升級",
+        "finishLevelup": "完成升級",
+        "navigateToSummary": "前往摘要",
+        "options": {
+          "trait": "兩項未標記角色屬性獲得 +1 加值，並將它們標記。",
+          "hitPoint": "永久獲得 1 個生命點格。",
+          "stress": "永久獲得 1 個壓力格。",
+          "experience": "兩項經歷永久獲得 +1 加值。",
+          "domainCard": "從你可使用的領域中，選擇一張等級不高於你的額外領域卡（最高等級 {maxLevel}）",
+          "evasion": "你的閃避永久獲得 +1 加值。",
+          "subclass": "取得一張升級副職業卡。然後劃掉此位階的兼職選項。",
+          "proficiency": "你的熟練增加 +1。",
+          "multiclass": "兼職：為角色選擇一個額外職業，然後劃掉本表上一個未使用的「取得一張升級副職業卡」與另一個兼職選項。",
+          "intelligent": "你的夥伴選擇一項夥伴經歷，永久獲得 +1 加值。",
+          "lightInTheDark": "角色獲得一個額外希望格。",
+          "creatureComfort": "每次休息一次，當你在安靜片刻花時間給予夥伴關愛時，你可以獲得 1 希望，或你們兩者都清除 1 壓力。",
+          "armored": "當你的夥伴承受傷害時，你可以標記你的一個護甲格，取代標記牠的一個壓力。",
+          "vicious": "使夥伴的傷害骰或距離提升一階（d6 到 d8、靠近到遙遠等）。",
+          "resilient": "你的夥伴獲得一個額外壓力格。",
+          "bonded": "當你標記最後一個生命點時，你的夥伴衝到你身邊安慰你。擲等同牠未標記壓力格數量的 d6，並標記那些壓力格。若任一骰擲出 6，你的夥伴扶你起身。清除你最後一個生命點並回到場景中。",
+          "aware": "你的夥伴的閃避永久獲得 +2 加值。"
+        },
+        "selections": {
+          "emptyDomainCardHint": "{domain} 等級 {level} 或以下",
+          "viciousDamage": "傷害",
+          "viciousRange": "距離"
+        },
+        "summary": {
+          "levelAchievements": "等級成就",
+          "levelAdvancements": "等級提升",
+          "proficiencyIncrease": "熟練提升：{proficiency}",
+          "hpIncrease": "生命點提升：{hitPoints}",
+          "stressIncrease": "壓力提升：{stress}",
+          "evasionIncrease": "閃避提升：{evasion}",
+          "damageThresholdMajorIncrease": "重傷：{threshold}",
+          "damageThresholdSevereIncrease": "致命：{threshold}",
+          "newExperiences": "新增經歷",
+          "experiencePlaceholder": "新增經歷...",
+          "domainCards": "領域卡",
+          "subclass": "副職業",
+          "multiclass": "兼職",
+          "traits": "已提升屬性",
+          "experienceIncreases": "經歷提升",
+          "damageThresholds": "傷害門檻",
+          "vicious": "凶狠",
+          "damageIncreased": "傷害提升：{damage}",
+          "rangeIncreased": "距離提升：{range}",
+          "simpleFeature": "特性：{feature}"
+        },
+        "takeLevelUp": "完成升級",
+        "tier2": {
+          "name": "位階 2",
+          "label": "等級 2-4",
+          "infoLabel": "在等級 2 時，獲得一項額外 +2 經歷，且熟練獲得 +1 加值。",
+          "pretext": "從下列選項中選擇兩項",
+          "posttext": "從你可使用的領域中，取得一張等級不高於你的額外領域卡。"
+        },
+        "tier3": {
+          "name": "位階 3",
+          "label": "等級 5-7",
+          "infoLabel": "在等級 5 時，取得一項額外經歷，並清除角色屬性上的所有標記。",
+          "pretext": "升級時，將其記錄在角色表上，然後從下列清單或前一位階任何未標記選項中選擇兩項。",
+          "posttext": "從你可使用的領域中，取得一張等級不高於你的額外領域卡。"
+        },
+        "tier4": {
+          "name": "位階 4",
+          "label": "等級 8-10",
+          "infoLabel": "在等級 8 時，取得一項額外經歷，並清除角色屬性上的所有標記。",
+          "pretext": "升級時，將其記錄在角色表上，然後從下列清單或前一位階任何未標記選項中選擇兩項。",
+          "posttext": "從你可使用的領域中，取得一張等級不高於你的額外領域卡。"
+        },
+        "title": "{actor} 升級",
+        "viewModeTitle": "{actor} 升級（檢視模式）"
+      },
+      "MulticlassChoice": {
+        "title": "兼職 - {actor}",
+        "explanation": "你正在將 {class} 新增為兼職",
+        "selectDomainPrompt": "選擇新領域"
+      },
+      "OwnershipSelection": {
+        "title": "擁有權選擇 - {name}",
+        "noPlayers": "沒有可指派擁有權的玩家",
+        "default": "預設擁有權"
+      },
+      "PendingReactionsDialog": {
+        "title": "發現待處理反應擲骰",
+        "unfinishedRolls": "尚有一些指示物需要進行反應擲骰。",
+        "warning": "未完成的反應擲骰會視為失敗",
+        "confirmation": "確定要繼續嗎？"
+      },
+      "ReactionRoll": {
+        "title": "反應擲骰：{trait}"
+      },
+      "ResourceDice": {
+        "title": "{name} 資源",
+        "rerollDice": "重新擲骰"
+      },
+      "RiskItAllDialog": {
+        "title": "{name} - 孤注一擲",
+        "subtitle": "清除壓力與生命點",
+        "remainingTitle": "剩餘點數",
+        "clearResource": "清除 {resource}",
+        "finalTitle": "最終角色資源"
+      },
+      "TagTeamSelect": {
+        "title": "聯手擲骰",
+        "FIELDS": {
+          "initiator": {
+            "memberId": {
+              "label": "發起角色"
+            },
+            "cost": {
+              "label": "希望花費"
+            }
+          }
+        },
+        "leaderTitle": "發起角色",
+        "membersTitle": "參與者",
+        "partyTeam": "隊伍聯手",
+        "hopeCost": "希望花費",
+        "initiatingCharacter": "發起角色",
+        "selectParticipants": "選擇兩名參與者",
+        "startTagTeamRoll": "開始聯手擲骰",
+        "openDialogForAll": "為所有人開啟對話框",
+        "rollType": "擲骰類型",
+        "makeYourRoll": "進行你的擲骰",
+        "cancelTagTeamRoll": "取消聯手擲骰",
+        "finishTagTeamRoll": "完成聯手擲骰",
+        "linkMessageHint": "從角色表進行一次擲骰，以連結到聯手擲骰",
+        "damageNotRolled": "聊天訊息尚未擲傷害",
+        "insufficientHope": "發起角色的希望不足",
+        "createTagTeam": "建立聯手擲骰",
+        "chatMessageRollTitle": "擲骰",
+        "cancelConfirmTitle": "取消聯手擲骰",
+        "cancelConfirmText": "確定要取消聯手擲骰嗎？這也會為所有其他玩家關閉它。",
+        "hints": {
+          "completeRolls": "設定並完成角色的擲骰",
+          "selectRoll": "選擇要用於聯手的擲骰值"
+        }
+      },
+      "GroupRollSelect": {
+        "cancelConfirmText": "確定要取消團體擲骰嗎？這也會為所有其他玩家關閉它。",
+        "cancelConfirmTitle": "取消團體擲骰",
+        "initializationTitle": "角色選擇",
+        "finishGroupRoll": "完成團體擲骰",
+        "leader": "領袖",
+        "leaderRoll": "領隊擲骰",
+        "members": "成員",
+        "openDialogForAll": "為所有人開啟對話框",
+        "removeRoll": "移除擲骰",
+        "resultsHint": "角色擲骰後會顯示結果",
+        "selectLeaderHint": "選擇一名角色作為領隊",
+        "selectParticipantsHint": "選擇一名角色作為領隊",
+        "startGroupRoll": "開始團體擲骰",
+        "title": "團體擲骰"
+      },
+      "TokenConfig": {
+        "actorSizeUsed": "已設定角色尺寸，會用來決定尺寸",
+        "tokenSize": "指示物尺寸",
+        "sizeCategory": "尺寸分類"
+      }
+    }
+  }
+}

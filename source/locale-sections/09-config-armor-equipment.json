@@ -1,0 +1,251 @@
+{
+  "DAGGERHEART": {
+    "CONFIG": {
+      "ArmorInteraction": {
+        "none": {
+          "label": "忽略護甲"
+        },
+        "active": {
+          "label": "護甲啟用時生效"
+        },
+        "inactive": {
+          "label": "護甲未啟用時生效"
+        }
+      },
+      "ArmorFeature": {
+        "burning": {
+          "name": "灼燒",
+          "description": "當敵手在近接距離內攻擊你時，該敵手標記 1 壓力。",
+          "actions": {
+            "burn": {
+              "name": "灼燒",
+              "description": "當敵手在近接距離內攻擊你時，該敵手標記 1 壓力。"
+            }
+          }
+        },
+        "channeling": {
+          "name": "引導",
+          "description": "施法擲骰 +1",
+          "effects": {
+            "channeling": {
+              "name": "引導",
+              "description": "施法擲骰 +1"
+            }
+          }
+        },
+        "difficult": {
+          "name": "艱難",
+          "description": "所有角色屬性與閃避 -1",
+          "effects": {
+            "difficult": {
+              "name": "艱難",
+              "description": "所有角色屬性與閃避 -1"
+            }
+          }
+        },
+        "flexible": {
+          "name": "靈活",
+          "description": "閃避 +1",
+          "effects": {
+            "flexible": {
+              "name": "靈活",
+              "description": "閃避 +1"
+            }
+          }
+        },
+        "fortified": {
+          "name": "強固",
+          "description": "當你標記一個護甲格時，將攻擊嚴重度降低兩個門檻，而非一個。",
+          "effects": {
+            "fortified": {
+              "name": "強固",
+              "description": "當你標記一個護甲格時，將攻擊嚴重度降低兩個門檻，而非一個。"
+            }
+          }
+        },
+        "gilded": {
+          "name": "鍍金",
+          "description": "風度 +1",
+          "effects": {
+            "gilded": {
+              "name": "鍍金",
+              "description": "風度 +1"
+            }
+          }
+        },
+        "heavy": {
+          "name": "沉重",
+          "description": "閃避 -1",
+          "effects": {
+            "heavy": {
+              "name": "沉重",
+              "description": "閃避 -1"
+            }
+          }
+        },
+        "hopeful": {
+          "name": "懷抱希望",
+          "description": "當你將要花費 1 希望時，可以改為標記一個護甲格。",
+          "actions": {
+            "hope": {
+              "name": "希望",
+              "description": "當你將要花費 1 希望時，可以改為標記一個護甲格。"
+            }
+          }
+        },
+        "impenetrable": {
+          "name": "堅不可摧",
+          "description": "每次短休一次，當你將要標記最後一個生命點時，可以改為標記 1 壓力。",
+          "actions": {
+            "impenetrable": {
+              "name": "堅不可摧",
+              "description": "每次短休一次，當你將要標記最後一個生命點時，可以改為標記 1 壓力。"
+            }
+          }
+        },
+        "magical": {
+          "name": "魔法",
+          "description": "你不能標記護甲格來降低物理傷害。",
+          "effects": {
+            "magical": {
+              "name": "魔法",
+              "description": "你不能標記護甲格來降低物理傷害。"
+            }
+          }
+        },
+        "painful": {
+          "name": "痛苦",
+          "description": "每當你標記一個護甲格時，必須標記 1 壓力。",
+          "actions": {
+            "pain": {
+              "name": "痛苦",
+              "description": "每當你標記一個護甲格時，必須標記 1 壓力。"
+            }
+          }
+        },
+        "physical": {
+          "name": "物理",
+          "description": "你不能標記護甲格來降低魔法傷害。",
+          "effects": {
+            "physical": {
+              "name": "物理",
+              "description": "你不能標記護甲格來降低魔法傷害。"
+            }
+          }
+        },
+        "quiet": {
+          "name": "寂靜",
+          "description": "你為無聲移動進行的擲骰獲得 +2 加值。",
+          "actions": {
+            "quiet": {
+              "name": "寂靜",
+              "description": "你為無聲移動進行的擲骰獲得 +2 加值。"
+            }
+          }
+        },
+        "reinforced": {
+          "name": "強化",
+          "description": "當你標記最後一個護甲格時，你的傷害門檻 +2，直到你清除至少 1 個護甲格為止。",
+          "actions": {
+            "reinforce": {
+              "name": "強化",
+              "description": "當你標記最後一個護甲格時，你的傷害門檻 +2，直到你清除至少 1 個護甲格為止。"
+            }
+          },
+          "effects": {
+            "reinforced": {
+              "name": "強化",
+              "description": "當你標記最後一個護甲格時，你的傷害門檻 +2，直到你清除至少 1 個護甲格為止。"
+            }
+          }
+        },
+        "resilient": {
+          "name": "韌性",
+          "description": "在你標記最後一個護甲格前，擲 1d6。若結果為 6，不標記護甲格並將嚴重度降低一個門檻。",
+          "actions": {
+            "resilient": {
+              "name": "韌性",
+              "description": "在你標記最後一個護甲格前，擲 1d6。若結果為 6，不標記護甲格並將嚴重度降低一個門檻。"
+            }
+          }
+        },
+        "sharp": {
+          "name": "銳利",
+          "description": "對近接距離內目標攻擊成功時，傷害擲骰加入 1d4。",
+          "effects": {
+            "sharp": {
+              "name": "銳利",
+              "description": "對近接距離內目標攻擊成功時，傷害擲骰加入 1d4。"
+            }
+          }
+        },
+        "shifting": {
+          "name": "移形",
+          "description": "當你成為攻擊目標時，可以標記一個護甲格，使該次對你的攻擊擲骰具有劣勢。",
+          "actions": {
+            "shift": {
+              "name": "移形",
+              "description": "當你成為攻擊目標時，可以標記一個護甲格，使該次對你的攻擊擲骰具有劣勢。"
+            }
+          }
+        },
+        "timeslowing": {
+          "name": "緩時",
+          "description": "標記一個護甲格並擲 1d4，將結果作為對抗即將到來攻擊時的閃避加值。",
+          "actions": {
+            "slowTime": {
+              "name": "緩慢時間",
+              "description": "標記一個護甲格並擲 1d4，將結果作為對抗即將到來攻擊時的閃避加值。"
+            }
+          }
+        },
+        "truthseeking": {
+          "name": "尋真",
+          "description": "當靠靠近內另一個生物說謊時，此護甲會發光。",
+          "actions": {
+            "truthseeking": {
+              "name": "尋真",
+              "description": "當靠靠近內另一個生物說謊時，此護甲會發光。"
+            }
+          }
+        },
+        "veryHeavy": {
+          "name": "非常沉重",
+          "description": "閃避 -2；敏捷 -1",
+          "effects": {
+            "veryHeavy": {
+              "name": "非常沉重",
+              "description": "閃避 -2；敏捷 -1"
+            }
+          }
+        },
+        "warded": {
+          "name": "護咒",
+          "description": "在將承受的魔法傷害套用到傷害門檻前，先以你的護甲值降低該傷害。",
+          "effects": {
+            "warded": {
+              "name": "護咒",
+              "description": "在將承受的魔法傷害套用到傷害門檻前，先以你的護甲值降低該傷害。"
+            }
+          }
+        }
+      },
+      "Burden": {
+        "oneHanded": "單手",
+        "twoHanded": "雙手"
+      },
+      "Gold": {
+        "title": "金幣",
+        "coins": "錢幣",
+        "handfuls": "一把",
+        "bags": "一袋",
+        "chests": "一箱"
+      },
+      "ItemResourceType": {
+        "simple": "簡易",
+        "diceValue": "骰值",
+        "die": "骰"
+      }
+    }
+  }
+}

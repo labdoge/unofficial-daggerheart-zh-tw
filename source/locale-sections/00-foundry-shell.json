@@ -1,0 +1,40 @@
+{
+  "TYPES": {
+    "Item": {
+      "ancestry": "族裔",
+      "community": "出身",
+      "class": "職業",
+      "subclass": "副職業",
+      "feature": "特性",
+      "domainCard": "領域卡",
+      "consumable": "消耗品",
+      "loot": "戰利品",
+      "weapon": "武器",
+      "armor": "護甲",
+      "beastform": "荒野型態"
+    },
+    "ActiveEffect": {
+      "base": "標準",
+      "beastform": "荒野型態",
+      "horde": "集群"
+    },
+    "Actor": {
+      "character": "角色",
+      "companion": "夥伴",
+      "adversary": "敵手",
+      "environment": "環境",
+      "npc": "NPC",
+      "party": "隊伍"
+    }
+  },
+  "CONTROLS": {
+    "inFront": "置前"
+  },
+  "SCENE": {
+    "TABS": {
+      "SHEET": {
+        "dh": "匕首心"
+      }
+    }
+  }
+}

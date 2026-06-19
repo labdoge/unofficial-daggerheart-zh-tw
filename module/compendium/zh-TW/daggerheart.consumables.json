@@ -1,0 +1,762 @@
+{
+  "label": "消耗品",
+  "entries": {
+    "cfVFmS8vT9dbq9s1": {
+      "name": "酸蝕膏",
+      "description": "<p>這種膏狀物會在明亮閃光中侵蝕牆壁與其他表面。</p>",
+      "actions": {
+        "FQ2Ty0pP3z6JrBr6": {
+          "name": "使用",
+          "description": "<p>這種膏狀物會在明亮閃光中侵蝕牆壁與其他表面。</p>"
+        }
+      }
+    },
+    "VlbsCjvvLNfTzNXb": {
+      "name": "護甲縫補器",
+      "description": "<p>你可以使用這個縫補器消耗任意點希望，並清除等量護甲格。</p>",
+      "actions": {
+        "htoGx8qrv8trds81": {
+          "name": "縫補",
+          "description": "<p>你可以使用這個縫補器消耗任意點希望，並清除等量護甲格。</p>"
+        }
+      }
+    },
+    "JGD3M9hBHtVAA8XP": {
+      "name": "調諧藥水",
+      "description": "<p>你的下一次本能擲骰獲得 +1 加值。</p>",
+      "actions": {
+        "aiyNOQZbVpTDagXy": {
+          "name": "飲用",
+          "description": "<p>你的下一次本能擲骰獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "I5vgALTNDVApxy9d": {
+          "name": "調諧藥水"
+        }
+      }
+    },
+    "eAXHdzA5qNPldOpn": {
+      "name": "致盲寶珠",
+      "description": "<p>你可以啟動這顆寶珠，創造一道明亮閃光。靠近距離內所有目標變為脆弱，直到他們標記 HP。</p><p>@Template[type:emanation|range:c]</p>",
+      "actions": {
+        "vk4dE0C8bjNdTwAF": {
+          "name": "啟動",
+          "description": "<p>你可以啟動這顆寶珠，創造一道明亮閃光。靠近距離內所有目標變為脆弱，直到他們標記 HP。</p><p>@Template[type:emanation|range:c]</p>"
+        }
+      },
+      "effects": {
+        "nryJhrF26hyFQUxH": {
+          "name": "致盲寶珠",
+          "description": "<p>你處於脆弱，直到你標記 HP。</p>"
+        }
+      }
+    },
+    "pDGzmczoTlKGmKgd": {
+      "name": "約爾吉之血",
+      "description": "<p>你可以飲下這份血液，從目前所在位置消失，並立即重新出現在你能看見、非常遙遠距離內的一點。</p>",
+      "actions": {
+        "6QGfkGkFqqzuVOOY": {
+          "name": "飲用",
+          "description": "<p>你可以飲下這份血液，從目前所在位置消失，並立即重新出現在你能看見、非常遙遠距離內的一點。</p>"
+        }
+      }
+    },
+    "FOPQNqXbiVO0ilYL": {
+      "name": "強健藥水",
+      "description": "<p>你的下一次力量擲骰獲得 +1 加值。</p>",
+      "actions": {
+        "YqbQKTgblItoZOm8": {
+          "name": "飲用",
+          "description": "<p>你的下一次力量擲骰獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "HVCJp9Tkhr1i4Oc1": {
+          "name": "強健藥水"
+        }
+      }
+    },
+    "PfQvqopXgvroBklL": {
+      "name": "黏合蜜",
+      "description": "<p>這種蜂蜜可以用來將兩個物件永久黏合在一起。</p>",
+      "actions": {
+        "SWrgUGHIWCXpED1b": {
+          "name": "使用",
+          "description": "<p>這種蜂蜜可以用來將兩個物件永久黏合在一起。</p>"
+        }
+      }
+    },
+    "RrIasiMCt6mqVTps": {
+      "name": "橋種",
+      "description": "<p>粗壯藤蔓會從你的位置生長到遙遠距離內你選擇的一點，讓你能沿其向上或橫向攀爬。這些藤蔓會在你下一次短休時消散。</p>",
+      "actions": {
+        "dk7fhkfA4m5lqNWB": {
+          "name": "種下",
+          "description": "<p>粗壯藤蔓會從你的位置生長到遙遠距離內你選擇的一點，讓你能沿其向上或橫向攀爬。這些藤蔓會在你下一次短休時消散。</p>"
+        }
+      }
+    },
+    "IKMVQ6VwtapwoUim": {
+      "name": "引導石",
+      "description": "<p>你可以使用這顆石頭，從寶庫中取出一個法術或魔導書，使用一次，然後將其放回寶庫。</p>",
+      "actions": {
+        "X4KtBG5Uve09hRoj": {
+          "name": "使用",
+          "description": "<p>你可以使用這顆石頭，從寶庫中取出一個法術或魔導書，使用一次，然後將其放回寶庫。</p>"
+        }
+      }
+    },
+    "CVBbFfOY75YwyQsp": {
+      "name": "魅惑藥水",
+      "description": "<p>你的下一次風度擲骰獲得 +1 加值。</p>",
+      "actions": {
+        "2trd3JYIb527LIrn": {
+          "name": "飲用",
+          "description": "<p>你的下一次風度擲骰獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "COrKb7gBin4Ro6r6": {
+          "name": "魅惑藥水"
+        }
+      }
+    },
+    "elsyP6VhHw1JjGSl": {
+      "name": "虛空法陣",
+      "description": "<p>標記 1 點壓力，創造一片延伸至遙遠距離的虛空。虛空內不能施放魔法，且虛空內的生物對魔法傷害免疫。</p>",
+      "actions": {
+        "ovR11FWCpXaFMPVx": {
+          "name": "使用",
+          "description": "<p>標記 1 點壓力，創造一片延伸至遙遠距離的虛空。虛空內不能施放魔法，且虛空內的生物對魔法傷害免疫。</p>"
+        }
+      }
+    },
+    "eeBhZSGLjuNZuJuI": {
+      "name": "控制藥水",
+      "description": "<p>你的下一次靈巧擲骰獲得 +1 加值。</p>",
+      "actions": {
+        "l5dx5uYsH0btLDJq": {
+          "name": "飲用",
+          "description": "<p>你的下一次靈巧擲骰獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "1VAQYZ1YYc9ew9UR": {
+          "name": "控制藥水"
+        }
+      }
+    },
+    "xDnJeF1grkmKck8Q": {
+      "name": "死亡茶",
+      "description": "<p>飲下這杯茶後，當你在攻擊上大成功時，立即殺死你的目標。若你在下一次長休前沒有在攻擊上大成功，你會死亡。</p>",
+      "actions": {
+        "U7da5R4pgVkEQJVj": {
+          "name": "飲用",
+          "description": "<p>飲下這杯茶後，當你在攻擊上大成功時，立即殺死你的目標。若你在下一次長休前沒有在攻擊上大成功，你會死亡。</p>"
+        }
+      },
+      "effects": {
+        "IqlpqsgurXsUEQhs": {
+          "name": "死亡茶",
+          "description": "<p>飲下這杯茶後，當你在攻擊上大成功時，立即殺死你的目標。若你在下一次長休前沒有在攻擊上大成功，你會死亡。</p>"
+        }
+      }
+    },
+    "wM18PWWW2Ami4fBG": {
+      "name": "龍花茶",
+      "description": "<p>你可以飲下這杯茶，釋放熾焰吐息攻擊。對你面前靠近距離內的所有敵手進行本能擲骰。你成功對抗的目標承受 d20 物理傷害，並使用你的熟練。</p>",
+      "actions": {
+        "rcHEz3ImUDwo6lPC": {
+          "name": "飲用",
+          "description": "<p>你可以飲下這杯茶，釋放熾焰吐息攻擊。對你面前靠近距離內的所有敵手進行本能擲骰。你成功對抗的目標承受 d20 物理傷害，並使用你的熟練。</p><p>@Template[type:emanation|range:c]</p>"
+        }
+      }
+    },
+    "eU8VpbWB2NHIL47n": {
+      "name": "滴牙毒",
+      "description": "<p>服用此毒的生物承受 8d10 直接魔法傷害。</p>",
+      "actions": {
+        "F8CUhhCuZMnXVCrw": {
+          "name": "服用",
+          "description": "<p>服用此毒的生物承受 8d10 直接魔法傷害。</p>"
+        }
+      }
+    },
+    "aWHSO2AqDufi7nL4": {
+      "name": "啟智藥水",
+      "description": "<p>你的下一次知識擲骰獲得 +1 加值。</p>",
+      "actions": {
+        "F3K719gxEwQH697e": {
+          "name": "飲用",
+          "description": "<p>你的下一次知識擲骰獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "QNzVrDW73jF1d5wE": {
+          "name": "啟智藥水"
+        }
+      }
+    },
+    "aX6NyxkNzu0LcJpt": {
+      "name": "蘇里亞盛宴",
+      "description": "<p>你可以食用這餐盛宴，清除所有 HP 與壓力，並獲得 1d4 點希望。</p>",
+      "actions": {
+        "TL1fJitAJmDzrnHT": {
+          "name": "食用",
+          "description": "<p>你可以食用這餐盛宴，清除所有 HP 與壓力，並獲得 1d4 點希望。</p>"
+        }
+      }
+    },
+    "DpxEMpwfasEBpORU": {
+      "name": "羽骨",
+      "description": "<p>你可以使用這根骨頭，控制自己的墜落速度，持續分鐘數等同於你的等級。</p>",
+      "actions": {
+        "MC0EA6TDZpEHMz11": {
+          "name": "使用",
+          "description": "<p>你可以使用這根骨頭，控制自己的墜落速度，持續分鐘數等同於你的等級。</p>"
+        }
+      },
+      "effects": {
+        "VfJIJBW96e45xQHY": {
+          "name": "羽骨",
+          "description": "<p>你可以使用這根骨頭，控制自己的墜落速度，持續分鐘數等同於你的等級。</p>"
+        }
+      }
+    },
+    "Nvbb9mze6o5D0AEg": {
+      "name": "鰓膏",
+      "description": "<p>你可以將這種藥膏塗抹在頸部，在水下呼吸，持續分鐘數等同於你的等級。</p>",
+      "actions": {
+        "57IIcyhEs2ByoENx": {
+          "name": "塗抹",
+          "description": "<p>你可以將這種藥膏塗抹在頸部，在水下呼吸，持續分鐘數等同於你的等級。</p>"
+        }
+      },
+      "effects": {
+        "5rL9CY5GO9SJcEZq": {
+          "name": "鰓膏",
+          "description": "<p>你可以將這種藥膏塗抹在頸部，在水下呼吸，持續分鐘數等同於你的等級。</p>"
+        }
+      }
+    },
+    "8WkhvSzeOmLdnoLJ": {
+      "name": "磨牙毒液",
+      "description": "<p>你可以將此毒液塗抹在一把造成物理傷害的武器上，使你下一次以該武器進行的傷害擲骰加入 d6。</p>",
+      "actions": {
+        "BuzdaD4vLsbBS2gy": {
+          "name": "塗抹",
+          "description": "<p>你可以將此毒液塗抹在一把造成物理傷害的武器上，使你下一次以該武器進行的傷害擲骰加入 d6。</p>"
+        }
+      },
+      "effects": {
+        "yx4ZkXeuXgw2KvV4": {
+          "name": "磨牙毒液",
+          "description": "<p>你使用該毒液塗抹的武器，在下一次傷害擲骰造成額外 1d6 物理傷害。</p>"
+        }
+      }
+    },
+    "fl2f3ees8RFMze9t": {
+      "name": "巨化藥水",
+      "description": "<p>你可以飲下這瓶藥水，使自己的體型變為兩倍，直到你選擇解除此形態或下次休息為止。處於此形態時，你的力量獲得 +2 加值，熟練獲得 +1 加值。</p>",
+      "actions": {
+        "A8wHvMnKnewQ2J3m": {
+          "name": "飲用",
+          "description": "<p>你可以飲下這瓶藥水，使自己的體型變為兩倍，直到你選擇解除此形態或下次休息為止。處於此形態時，你的力量獲得 +2 加值，熟練獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "YEGd74Lssj7rCmpF": {
+          "name": "巨化藥水"
+        }
+      }
+    },
+    "Aruc2NLutWuVIjP1": {
+      "name": "生命藥水",
+      "description": "<p>清除 1d4+1 HP。</p>",
+      "actions": {
+        "O5MYyHpkiEz9uf6A": {
+          "name": "飲用",
+          "description": "<p>清除 1d4+1 HP。</p>"
+        }
+      }
+    },
+    "VSwa1LpQ9PjZKsWF": {
+      "name": "霍梅特的祕密藥水",
+      "description": "<p>飲下這瓶藥水後，你下一次成功攻擊會大成功。</p>",
+      "actions": {
+        "NCcqIcPhEsUnFh7S": {
+          "name": "飲用",
+          "description": "<p>飲下這瓶藥水後，你下一次成功攻擊會大成功。</p>"
+        }
+      },
+      "effects": {
+        "QyzXAnvho7lVQQtP": {
+          "name": "霍梅特的祕密藥水",
+          "description": "<p>你的下一次成功攻擊會大成功。</p>"
+        }
+      }
+    },
+    "EhaQCPJ8oiqpRIwB": {
+      "name": "希望守焰",
+      "description": "<p>當你使用這枚信號焰時，靠近距離內的盟友在消耗希望時擲一顆 d6。結果為 6 時，他們獲得該點希望的效果，但不必消耗它。信號焰持續到場景結束。</p><p>@Template[type:emanation|range:c]</p>",
+      "actions": {
+        "hTF2K4uWcrUypLbs": {
+          "name": "使用",
+          "description": "<p>當你使用這枚信號焰時，靠近距離內的盟友在消耗希望時擲一顆 d6。結果為 6 時，他們獲得該點希望的效果，但不必消耗它。信號焰持續到場景結束。</p><p>@Template[type:emanation|range:c]</p>"
+        }
+      }
+    },
+    "nQTo6mNoPTEVBtkm": {
+      "name": "改良奧術碎片",
+      "description": "<p>你可以進行靈巧擲骰，將這枚碎片投向遙遠距離內的一群敵手。你成功對抗的目標承受 2d20 魔法傷害。</p>",
+      "actions": {
+        "g3sQoxS6sL3mut3u": {
+          "name": "投擲",
+          "description": "<p>你可以進行靈巧擲骰，將這枚碎片投向遙遠距離內的一群敵手。你成功對抗的目標承受 2d20 魔法傷害。</p>"
+        }
+      }
+    },
+    "BqBWXXe9T07AMV4u": {
+      "name": "改良磨牙毒液",
+      "description": "<p>你可以將此毒液塗抹在一把造成物理傷害的武器上，使你下一次以該武器進行的傷害擲骰加入 d8。</p>",
+      "actions": {
+        "KhZ4WVT9cLA1a1y8": {
+          "name": "塗抹",
+          "description": "<p>你可以將此毒液塗抹在一把造成物理傷害的武器上，使你下一次以該武器進行的傷害擲骰加入 d8。</p>"
+        }
+      },
+      "effects": {
+        "P7tbNjq58bQ9R1Cc": {
+          "name": "改良磨牙毒液",
+          "description": "<p>你使用該毒液塗抹的武器，在下一次傷害擲骰造成額外 1d8 物理傷害。</p>"
+        }
+      }
+    },
+    "yUol6M5b8jsbk9za": {
+      "name": "失聲之罐",
+      "description": "<p>你可以打開這只罐子，釋放震耳欲聾的聲音回響，持續分鐘數等同於你的本能。遙遠距離內未準備好承受聲響的生物承受 6d8 魔法傷害。</p><p>@Template[type:emanation|range:f]</p>",
+      "actions": {
+        "QEk4TaJeN9FX8cZN": {
+          "name": "打開",
+          "description": "<p>你可以打開這只罐子，釋放震耳欲聾的聲音回響，持續分鐘數等同於你的本能。遙遠距離內未準備好承受聲響的生物承受 6d8 魔法傷害。</p><p>@Template[type:emanation|range:f]</p>"
+        }
+      }
+    },
+    "c2putn9apuurJhWX": {
+      "name": "跳躍根",
+      "description": "<p>食用這根植物根鬚，無需擲骰即可跳躍至遙遠距離一次。</p>",
+      "actions": {
+        "TT4jzve7o2ykPcQO": {
+          "name": "食用",
+          "description": "<p>食用這根植物根鬚，無需擲骰即可跳躍至遙遠距離一次。</p>"
+        }
+      }
+    },
+    "nL9IALzm9BNi5oSt": {
+      "name": "知識石",
+      "description": "<p>如果你在持有這顆石頭時死亡，一名盟友可以從你的配置中取出一張卡牌，放入自己的配置或寶庫。當他們取得這份知識後，石頭會碎裂。</p>",
+      "actions": {
+        "We38aIuxBrv8zhfr": {
+          "name": "使用",
+          "description": "<p>如果你在持有這顆石頭時死亡，一名盟友可以從你的配置中取出一張卡牌，放入自己的配置或寶庫。當他們取得這份知識後，石頭會碎裂。</p>"
+        }
+      }
+    },
+    "AA7bmiwv00lshPrC": {
+      "name": "高級奧術碎片",
+      "description": "<p>你可以進行靈巧擲骰，將這枚碎片投向遙遠距離內的一群敵手。你成功對抗的目標承受 4d20 魔法傷害。</p>",
+      "actions": {
+        "8JHqtEYD0uOGwHdd": {
+          "name": "投擲",
+          "description": "<p>你可以進行靈巧擲骰，將這枚碎片投向遙遠距離內的一群敵手。你成功對抗的目標承受 4d20 魔法傷害。</p>"
+        }
+      }
+    },
+    "CCPFm5iXXwvyYYwR": {
+      "name": "高級調諧藥水",
+      "description": "<p>你的本能獲得 +1 加值，直到下次休息。</p>",
+      "actions": {
+        "zerWKpcBvtiaUfaw": {
+          "name": "飲用",
+          "description": "<p>你的本能獲得 +1 加值，直到下次休息。</p>"
+        }
+      },
+      "effects": {
+        "v2EXGXbJaewaMxFC": {
+          "name": "高級調諧藥水"
+        }
+      }
+    },
+    "mnyQDRtngWWQeRXF": {
+      "name": "高級強健藥水",
+      "description": "<p>你的力量獲得 +1 加值，直到下次休息。</p>",
+      "actions": {
+        "Z7ehTbRegQvq74tl": {
+          "name": "飲用",
+          "description": "<p>你的力量獲得 +1 加值，直到下次休息。</p>"
+        }
+      },
+      "effects": {
+        "3PfXBJy0ZjLBDAIn": {
+          "name": "高級強健藥水"
+        }
+      }
+    },
+    "IJLAUlQymbSjzsri": {
+      "name": "高級魅惑藥水",
+      "description": "<p>你的風度獲得 +1 加值，直到下次休息。</p>",
+      "actions": {
+        "Bz6oZUN317mLvQSk": {
+          "name": "飲用",
+          "description": "<p>你的風度獲得 +1 加值，直到下次休息。</p>"
+        }
+      },
+      "effects": {
+        "3iXv9QiuLGOfDCi2": {
+          "name": "高級魅惑藥水"
+        }
+      }
+    },
+    "80s1FLmTLtohZ5GH": {
+      "name": "高級控制藥水",
+      "description": "<p>你的靈巧獲得 +1 加值，直到下次休息。</p>",
+      "actions": {
+        "fk272mE2zHIHq8qR": {
+          "name": "飲用",
+          "description": "<p>你的靈巧獲得 +1 加值，直到下次休息。</p>"
+        }
+      },
+      "effects": {
+        "YOgojNdjARXUUrky": {
+          "name": "高級控制藥水"
+        }
+      }
+    },
+    "SDdv1G2veMLKrxcJ": {
+      "name": "高級啟智藥水",
+      "description": "<p>你的知識獲得 +1 加值，直到下次休息。</p>",
+      "actions": {
+        "cZL1A3hNXHbjfwi3": {
+          "name": "飲用",
+          "description": "<p>你的知識獲得 +1 加值，直到下次休息。</p>"
+        }
+      },
+      "effects": {
+        "Ul5brgnx88npVGNj": {
+          "name": "高級啟智藥水"
+        }
+      }
+    },
+    "cM7pHe8bBAxSZ2xR": {
+      "name": "高級生命藥水",
+      "description": "<p>清除 1d4+2 HP。</p>",
+      "actions": {
+        "Xm2ldAlmUQY4jlLb": {
+          "name": "飲用",
+          "description": "<p>清除 1d4+2 HP。</p>"
+        }
+      }
+    },
+    "I4cQ03xbxnc81EGa": {
+      "name": "高級耐力藥水",
+      "description": "<p>清除 1d4+2 點壓力。</p>",
+      "actions": {
+        "3duuNVqCeQaUUKTo": {
+          "name": "飲用",
+          "description": "<p>清除 1d4+2 點壓力。</p>"
+        }
+      }
+    },
+    "yK6eEDUrsPbZA8G0": {
+      "name": "高級疾步藥水",
+      "description": "<p>你的敏捷獲得 +1 加值，直到下次休息。</p>",
+      "actions": {
+        "UIVnvI726LJnlK86": {
+          "name": "飲用",
+          "description": "<p>你的敏捷獲得 +1 加值，直到下次休息。</p>"
+        }
+      },
+      "effects": {
+        "L9dAw8pws1o02XkE": {
+          "name": "高級疾步藥水"
+        }
+      }
+    },
+    "tPfKtKRRjv8qdSqy": {
+      "name": "低級生命藥水",
+      "description": "<p>清除 1d4 HP。</p>",
+      "actions": {
+        "9HVL2MPFX9VGiSsV": {
+          "name": "飲用",
+          "description": "<p>清除 1d4 HP。</p>"
+        }
+      }
+    },
+    "b6vGSPFWOlzZZDLO": {
+      "name": "低級耐力藥水",
+      "description": "<p>清除 1d4 點壓力。</p>",
+      "actions": {
+        "fdjpkjhzHQOrZPm0": {
+          "name": "飲用",
+          "description": "<p>清除 1d4 點壓力。</p>"
+        }
+      }
+    },
+    "UFQVwgYOUZ88UxcH": {
+      "name": "瑪莉戈德之鏡",
+      "description": "<p>當你承受傷害時，可以消耗 1 點希望來抵銷該傷害，隨後鏡子碎裂。</p>",
+      "actions": {
+        "EPN43cQmNC97cCw9": {
+          "name": "使用",
+          "description": "<p>當你承受傷害時，可以消耗 1 點希望來抵銷該傷害，隨後鏡子碎裂。</p>"
+        }
+      }
+    },
+    "f1NHVSIHJJCIOaBl": {
+      "name": "變形黏土",
+      "description": "<p>你可以消耗 1 點希望使用這塊黏土，充分改變你的臉，使你在下次休息前變得無法辨認。</p>",
+      "actions": {
+        "S4wEG1RzfLNtvcg7": {
+          "name": "使用",
+          "description": "<p>你可以消耗 1 點希望使用這塊黏土，充分改變你的臉，使你在下次休息前變得無法辨認。</p>"
+        }
+      },
+      "effects": {
+        "rMno0zO5Cbwlu4zn": {
+          "name": "變形黏土",
+          "description": "<p>你的臉變得無法辨認，直到下次休息。</p>"
+        }
+      }
+    },
+    "Zsh2AvZr8EkGtLyw": {
+      "name": "神話塵",
+      "description": "<p>你可以將這些粉塵塗抹在一把造成魔法傷害的武器上，使你下一次以該武器進行的傷害擲骰加入 d12。</p>",
+      "actions": {
+        "oHph7e6VrOwPetbE": {
+          "name": "使用",
+          "description": "<p>你可以將這些粉塵塗抹在一把造成魔法傷害的武器上，使你下一次以該武器進行的傷害擲骰加入 d12。</p>"
+        }
+      },
+      "effects": {
+        "L68lFhuWdS3ppDxR": {
+          "name": "神話塵",
+          "description": "<p>你使用該粉塵塗抹的武器，在下一次傷害擲骰造成額外 1d12 魔法傷害。</p>"
+        }
+      }
+    },
+    "qr1bosjFcUfuwq4B": {
+      "name": "食人魔麝香",
+      "description": "<p>你可以使用這種麝香，防止任何人以普通或魔法手段追蹤你，直到下次休息。</p>",
+      "actions": {
+        "t0vgSnAuIcj7IevQ": {
+          "name": "使用",
+          "description": "<p>你可以使用這種麝香，防止任何人以普通或魔法手段追蹤你，直到下次休息。</p>"
+        }
+      },
+      "effects": {
+        "n73d0J4oMCBIPWHN": {
+          "name": "食人魔麝香",
+          "description": "<p>直到下次休息，你無法被普通或魔法手段追蹤。</p>"
+        }
+      }
+    },
+    "dvL8oaxpEF6jKvYN": {
+      "name": "安定藥水",
+      "description": "<p>你可以飲下這瓶藥水，額外選擇一個休整行動。</p>",
+      "actions": {
+        "ifj42z5FhfMVyyd1": {
+          "name": "飲用",
+          "description": "<p>你可以飲下這瓶藥水，額外選擇一個休整行動。</p>"
+        }
+      },
+      "effects": {
+        "PjjGC4TpzjSz9z8s": {
+          "name": "安定藥水"
+        }
+      }
+    },
+    "s2Exl2XFuoOhtIov": {
+      "name": "紅棘唾液",
+      "description": "<p>你可以將此唾液塗抹在一把造成物理傷害的武器上，使你下一次以該武器進行的傷害擲骰加入 d12。</p>",
+      "actions": {
+        "kOU2DpAIHvQsFY5A": {
+          "name": "塗抹",
+          "description": "<p>你可以將此唾液塗抹在一把造成物理傷害的武器上，使你下一次以該武器進行的傷害擲骰加入 d12。</p>"
+        }
+      },
+      "effects": {
+        "tWf00ezdpxQQLuZ1": {
+          "name": "紅棘唾液",
+          "description": "<p>你使用該唾液塗抹的武器，在下一次傷害擲骰造成額外 1d12 物理傷害。</p>"
+        }
+      }
+    },
+    "yJkwz4AP6yhGo8Vj": {
+      "name": "複製羊皮紙",
+      "description": "<p>將這張羊皮紙碰觸另一張羊皮紙時，你可以完美複製第二張羊皮紙的內容。使用後，這張羊皮紙會變成普通紙張。</p>",
+      "actions": {
+        "j5gIVHXvcGu7PEZZ": {
+          "name": "使用",
+          "description": "<p>將這張羊皮紙碰觸另一張羊皮紙時，你可以完美複製第二張羊皮紙的內容。使用後，這張羊皮紙會變成普通紙張。</p>"
+        }
+      }
+    },
+    "HGixKenQwhyRAYNk": {
+      "name": "縮小藥水",
+      "description": "<p>你可以飲下這瓶藥水，使自己的體型減半，直到你選擇解除此形態或下次休息為止。處於此形態時，你的敏捷獲得 +2 加值，熟練受到 −1 懲罰。</p>",
+      "actions": {
+        "F9vKFVwtJfR4Q8Kh": {
+          "name": "飲用",
+          "description": "<p>你可以飲下這瓶藥水，使自己的體型減半，直到你選擇解除此形態或下次休息為止。處於此形態時，你的敏捷獲得 +2 加值，熟練受到 −1 懲罰。</p>"
+        }
+      },
+      "effects": {
+        "yaRLd7eHWYm2MHRM": {
+          "name": "縮小藥水"
+        }
+      }
+    },
+    "XZavUVlHEvE2srEt": {
+      "name": "沉睡樹液",
+      "description": "<p>你可以飲下這瓶藥水，陷入一整晚休息的睡眠。醒來時，清除所有壓力。</p>",
+      "actions": {
+        "0cqzI66ChzO6x8WF": {
+          "name": "醒來",
+          "description": "<p>你可以飲下這瓶藥水，陷入一整晚休息的睡眠。醒來時，清除所有壓力。</p>"
+        }
+      }
+    },
+    "cg6VtQ0eVZjDdcK0": {
+      "name": "瞬效粉",
+      "description": "<p>標記 1 點壓力並清除 1 HP。</p>",
+      "actions": {
+        "FVn1NAbzHHyX2lsM": {
+          "name": "飲下",
+          "description": "<p>標記 1 點壓力並清除 1 HP。</p>"
+        }
+      }
+    },
+    "hf3k1POoVSooJyN2": {
+      "name": "耐力藥水",
+      "description": "<p>清除 1d4+1 點壓力。</p>",
+      "actions": {
+        "BnYXCo5zr50Sw8gj": {
+          "name": "飲用",
+          "description": "<p>清除 1d4+1 點壓力。</p>"
+        }
+      }
+    },
+    "y4c1jrlHrf0wBWOq": {
+      "name": "星滴",
+      "description": "<p>你可以使用這顆星滴，召喚一場彗星冰雹，對非常遙遠距離內所有目標造成 8d20 物理傷害。</p>",
+      "actions": {
+        "pt5U6hlyx4T7MUOa": {
+          "name": "使用",
+          "description": "<p>你可以使用這顆星滴，召喚一場彗星冰雹，對非常遙遠距離內所有目標造成 8d20 物理傷害。</p><p>@Template[type:emanation|range:vf]</p>"
+        }
+      }
+    },
+    "lNtcrkgFGOJNaroE": {
+      "name": "疾步藥水",
+      "description": "<p>你的下一次敏捷擲骰獲得 +1 加值。</p>",
+      "actions": {
+        "GwQgdB3E1HogFKvD": {
+          "name": "飲用",
+          "description": "<p>你的下一次敏捷擲骰獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "xQ0xPDxskzZH4jeK": {
+          "name": "疾步藥水"
+        }
+      }
+    },
+    "kwexUzdM9wm1Qums": {
+      "name": "太陽樹液",
+      "description": "<p>服用這份樹液並擲一顆 [[/r d6]]。結果為 5–6 時，清除 2 HP。結果為 2–4 時，清除 3 點壓力。結果為 1 時，你看穿死亡帷幕並改變歸來，獲得一道傷痕。</p>",
+      "actions": {
+        "Fh7OR8ZmiLNvRPHa": {
+          "name": "服用",
+          "description": "<p>服用這份樹液並擲一顆 [[/r d6]]。結果為 5–6 時，清除 2 HP。結果為 2–4 時，清除 3 點壓力。結果為 1 時，你看穿死亡帷幕並改變歸來，獲得一道傷痕。</p>"
+        }
+      }
+    },
+    "GrDrRqWgv7gvl9vn": {
+      "name": "甜苔",
+      "description": "<p>你可以在休息期間服用這些苔蘚，清除 1d10 HP 或 1d10 點壓力。</p>",
+      "actions": {
+        "Sft4HkhlqsYH5qKI": {
+          "name": "清除 HP",
+          "description": "<p>你可以在休息期間服用這些苔蘚，清除 1d10 HP。</p>"
+        },
+        "IolxVguij8PjHSVt": {
+          "name": "清除壓力",
+          "description": "<p>你可以在休息期間服用這些苔蘚，清除 1d10 點壓力。</p>"
+        }
+      }
+    },
+    "mUepnLbkvFk0ha4Z": {
+      "name": "不穩定奧術碎片",
+      "description": "<p>你可以進行靈巧擲骰，將這枚碎片投向遙遠距離內的一群敵手。你成功對抗的目標承受 1d20 魔法傷害。</p>",
+      "actions": {
+        "D7BTCUV5DOXmqC0l": {
+          "name": "投擲",
+          "description": "<p>你可以進行靈巧擲骰，將這枚碎片投向遙遠距離內的一群敵手。你成功對抗的目標承受 1d20 魔法傷害。</p>"
+        }
+      }
+    },
+    "hvy5BkG3F6iOIXTx": {
+      "name": "瓦里克葉",
+      "description": "<p>你可以食用這對葉片，立即獲得 2 點希望。</p>",
+      "actions": {
+        "9e4l2Yiy8uV26SQF": {
+          "name": "食用",
+          "description": "<p>你可以食用這對葉片，立即獲得 2 點希望。</p>"
+        }
+      }
+    },
+    "Nwv5ydGf0MWnzq1n": {
+      "name": "暗煙小瓶",
+      "description": "<p>當一名敵手攻擊你時，使用這瓶藥劑並擲數量等同於你敏捷的 d6。將最高結果加入你對抗該次攻擊的閃避。</p>",
+      "actions": {
+        "4nFnAoyH5dENizsx": {
+          "name": "使用",
+          "description": "<p>當一名敵手攻擊你時，使用這瓶藥劑並擲數量等同於你敏捷的 d6。將最高結果加入你對抗該次攻擊的閃避。</p>"
+        }
+      }
+    },
+    "VqEX5YwK5oL3r1t6": {
+      "name": "月滴小瓶",
+      "description": "<p>當你飲下這只小瓶中的內容物時，直到下次休息前，你都能在完全黑暗中視物。</p>",
+      "actions": {
+        "6Ny75zR1b8I8Ycsb": {
+          "name": "飲用",
+          "description": "<p>當你飲下這只小瓶中的內容物時，直到下次休息前，你都能在完全黑暗中視物。</p>"
+        }
+      },
+      "effects": {
+        "548KAUPcSbQLsivh": {
+          "name": "月滴小瓶",
+          "description": "<p>直到下次休息，你能在完全黑暗中視物。</p>"
+        }
+      }
+    },
+    "n10vozlmosVR6lo4": {
+      "name": "翼芽",
+      "description": "<p>你獲得魔法翅膀，使你能飛行，持續分鐘數等同於你的等級。</p>",
+      "actions": {
+        "HopgGHn12CHiDNuk": {
+          "name": "使用",
+          "description": "<p>你獲得魔法翅膀，使你能飛行，持續分鐘數等同於你的等級。</p>"
+        }
+      },
+      "effects": {
+        "80F8gAn7ejhhNL7R": {
+          "name": "翼芽",
+          "description": "<p>你獲得魔法翅膀，使你能飛行，持續分鐘數等同於你的等級。</p>"
+        }
+      }
+    }
+  }
+}

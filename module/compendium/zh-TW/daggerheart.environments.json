@@ -1,0 +1,940 @@
+{
+  "label": "環境",
+  "entries": {
+    "pGEdzdLkqYtBhxnG": {
+      "name": "廢棄林苑",
+      "description": "<p>一處昔日的德魯伊林苑，如今荒廢，已完全被自然收回。</p>",
+      "impulses": "吸引好奇者、回響過往",
+      "potentialAdversaries": {
+        "VbbsqTQkmScgraqy": {
+          "label": "野獸"
+        },
+        "oKq6LhpXvSWnmqyS": {
+          "label": "林苑守護者"
+        }
+      },
+      "items": {
+        "maK5OyfrOxcjCoPt": {
+          "name": "倒鉤藤蔓",
+          "description": "<p>選擇林苑內一點。該點非常靠近距離內的所有目標都必須成功通過敏捷反應擲骰，否則承受 <strong>1d8+3</strong> 物理傷害，並被倒鉤藤蔓被縛。被縛會持續，直到其透過成功的靈巧或力量擲骰掙脫，或對藤蔓造成至少 6 點傷害為止。</p><section id=\"secret-WVGl1YkqOicSEwlf\" class=\"secret\"><p><em>藤蔓有多少？它們抓住你哪裡？它們把你往下拉，還是把你抬離地面？</em></p></section>",
+          "actions": {
+            "47fcdhe1FDdm9rQU": {
+              "name": "反應擲骰"
+            }
+          },
+          "effects": {
+            "LSeftEwgBbXXkLw3": {
+              "name": "倒鉤藤蔓",
+              "description": "<p>你處於<em>被縛</em>，直到你透過成功的靈巧或力量擲骰掙脫，或對藤蔓造成至少 6 點傷害為止。</p>"
+            }
+          }
+        },
+        "3kkkbnWEvXk5TPK8": {
+          "name": "玷污者",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，召喚一個 @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV]{低階混沌元素}；它被暴力與不和的迴響吸引而來。其出現在所選 PC 遙遠距離內，並立刻取得聚焦。</p><section id=\"secret-ChOafrgiTeYqsqoe\" class=\"secret\"><p><em>元素出現時，草地變成什麼顏色？混沌如何扭曲林苑裡的昆蟲與小型野生動物？</em></p></section>",
+          "actions": {
+            "p6V4k4yMwJ1UPZMz": {
+              "name": "消耗恐懼",
+              "description": "<p><strong>消耗 1 點恐懼</strong>，召喚一個 @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV]{低階混沌元素}；它被暴力與不和的迴響吸引而來。其出現在所選 PC 遙遠距離內，並立刻取得聚焦。</p><section id=\"secret-iCbXJnMeqDXXOc8n\" class=\"secret\"><p><em>元素出現時，草地變成什麼顏色？混沌如何扭曲林苑裡的昆蟲與小型野生動物？</em></p></section>"
+            }
+          }
+        },
+        "MX4q2xxuWts9gBfT": {
+          "name": "蔓生戰場",
+          "description": "<p>這裡曾發生一場戰鬥。PC 可以進行本能擲骰，辨識那場戰鬥留下的痕跡。成功且帶有希望時，得知下列三項資訊。成功且帶有恐懼時，得知兩項。失敗時，PC 可以標記 1 點壓力以得知一項，並在下一次調查此環境的行動擲骰中具有優勢。若 PC 具備合適的背景或經歷，則可以得知一項額外細節，並針對現場提出一個追問，獲得真實但不一定完整的答案。</p><ul><li><p>戰鬥痕跡（斷裂武器與樹枝、地面上的刻痕）散落一地。</p></li><li><p>一段覆滿苔蘚的樹幹其實是樹人的遺骸。</p></li><li><p>仍然矗立的樹木以奇異方式扭曲，彷彿受強大魔法影響。</p></li></ul><section id=\"secret-eSdgCltFm45vLh9H\" class=\"secret\"><p><em>這些團體為何爆發衝突？為何這座林苑如今無人使用？</em></p></section>"
+        },
+        "uG5A2XQuUcPsXzgP": {
+          "name": "此地不歡迎你",
+          "description": "<p>一名 @UUID[Compendium.daggerheart.adversaries.Actor.8yUj2Mzvnifhxegm]{年輕樹精}、兩名 @UUID[Compendium.daggerheart.adversaries.Actor.VtFBt9XBE0WrGGxP]{林地士兵}，以及數量等同 PC 人數的 @UUID[Compendium.daggerheart.adversaries.Actor.G62k4oSkhkoXEs2D]{低級樹人} 出現，因隊伍擅闖而前來對峙。</p><section id=\"secret-01hkXuVJc5Kei4QW\" class=\"secret\"><p><em>林苑守護者隱藏著什麼？PC 可以面對什麼森林威脅，以安撫樹精？</em></p></section>"
+        }
+      }
+    },
+    "uGEdNYERCTJBEjc5": {
+      "name": "遭伏擊",
+      "description": "<p>一場伏擊已布下，準備讓毫無戒備的隊伍措手不及。</p>",
+      "impulses": "壓倒、打散、包圍",
+      "items": {
+        "NMErq9B4NS3NSiMy": {
+          "name": "相對強度",
+          "description": "<p>此環境的難度等同於難度最高的敵手。</p><section class=\"secret\" id=\"secret-FZokhR7CFr2tXkGn\"><p><em>誰發出伏擊信號？什麼讓人一眼看出其主導地位？</em></p></section>"
+        },
+        "HfuVxgVidIVsapvI": {
+          "name": "出其不意",
+          "description": "<p>伏擊者向隊伍現身，你獲得 2 點恐懼，聚焦立刻轉移至一名伏擊敵手。</p><section id=\"secret-LcyhfZXPS4MD9dMC\" class=\"secret\"><p><em>伏擊者想從隊伍身上得到什麼？他們在伏擊中的戰術如何反映這點？</em> </p></section>",
+          "actions": {
+            "TRSiqdwc1mYTHv4d": {
+              "name": "獲得恐懼",
+              "description": "<p>伏擊者向隊伍現身，你獲得 2 點恐懼，聚焦立刻轉移至一名伏擊敵手。</p><section class=\"secret\" id=\"secret-HTrPBtn99ANW7ON7\"><p><em>伏擊者想從隊伍身上得到什麼？他們在伏擊中的戰術如何反映這點？</em></p></section>"
+            }
+          }
+        }
+      }
+    },
+    "uXZpebPR77YQ1oXI": {
+      "name": "伏擊者",
+      "description": "<p>PC 設下伏擊，準備讓毫無戒備的敵手措手不及。</p>",
+      "impulses": "逃脫、集結、保護最脆弱者",
+      "items": {
+        "hAGzlRjI3lpadVs7": {
+          "name": "伏擊者",
+          "description": "<p>此環境的難度等同於難度最高的敵手。</p><section class=\"secret\" id=\"secret-zPYO0951x4IKM5FN\"><p><em>哪個敵手準備最不足？哪個準備最充分？</em></p></section>"
+        },
+        "b6Qviz1ANG8OrAYq": {
+          "name": "他們從哪裡冒出來的？",
+          "description": "<p>當一名 PC 對毫無戒備的敵手發動伏擊時，你失去 2 點恐懼，且一名 PC 進行的第一次攻擊擲骰具有優勢。</p><section class=\"secret\" id=\"secret-0BW2MHYrwlL7iHiR\"><p><em>伏擊開始時，敵手正在做什麼？這如何影響他們面對戰鬥的方式？</em></p></section>",
+          "actions": {
+            "6DKa1Pm605HpChPd": {
+              "name": "失去恐懼",
+              "description": "<p>當一名 PC 對毫無戒備的敵手發動伏擊時，你失去 2 點恐懼，且一名 PC 進行的第一次攻擊擲骰具有優勢。</p><section class=\"secret\" id=\"secret-WV3oLdq2IoLoSZqe\"><p><em>伏擊開始時，敵手正在做什麼？這如何影響他們面對戰鬥的方式？</em></p></section>"
+            }
+          }
+        }
+      }
+    },
+    "oY69NN4rYxoRE4hl": {
+      "name": "林中燃燒之心",
+      "description": "<p>厚重的靛藍灰燼充滿空氣，環繞著一棵覆滿苔蘚的高聳大樹；它永恆燃燒著病態藍色火焰。</p>",
+      "impulses": "敲出人人追隨的詭異節奏、腐化森林",
+      "potentialAdversaries": {
+        "x0uI3WUhqmIcqimN": {
+          "label": "野獸"
+        },
+        "ndk8FXXrRjHiPN0R": {
+          "label": "元素"
+        },
+        "XD3YccQrTKsxtlSZ": {
+          "label": "翠綠防衛者"
+        }
+      },
+      "items": {
+        "hU32a8QZy62gdLGc": {
+          "name": "混沌魔法焦點",
+          "description": "<p>當一名 PC 進行施法擲骰時，必須擲兩顆恐懼骰並取較高結果。</p><section id=\"secret-oR4iWlNQoOg4IXMr\" class=\"secret\"><p><em>在這個受混沌浸染之地施展魔法是什麼感覺？若你失去對法術的控制，你害怕會發生什麼？</em></p></section>"
+        },
+        "JKFkDvwUOP35Tsr1": {
+          "name": "焦炭構裝體",
+          "description": "<p>被扭曲的動物裹著靛藍火焰，踐踏穿過你選擇的一點。該點靠近距離內的所有目標都必須進行敏捷反應擲骰。失敗的目標承受 <strong>3d12+3</strong> 物理傷害。成功的目標改為承受一半傷害。</p><section id=\"secret-696PMvOPzHmkdtYc\" class=\"secret\"><p><em>這些是真正被火焰吞噬的動物，還是腐化魔法造出的構裝體？</em></p></section>",
+          "actions": {
+            "gbXIaKr8em134IZC": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "kYxuTZjH7HDUGeWh": {
+          "name": "窒息灰燼",
+          "description": "<p><em>倒數（循環 6）</em>。當 PC 進入林中燃燒之心時，啟動倒數。倒數觸發時，所有角色都必須進行力量或本能反應擲骰。失敗的目標承受 <strong>4d6+5</strong> 直接物理傷害。成功的目標承受一半傷害。防護面罩或衣物使該反應擲骰具有優勢。</p><section class=\"secret\" id=\"secret-qQq9TrwyjdayheMk\"><p><em>灰燼會誘發什麼幻覺？它帶有什麼不協調的味道？</em></p></section>",
+          "actions": {
+            "4XVdHOzycOXM5bh9": {
+              "name": "傷害",
+              "description": "<p>所有角色都必須進行力量或本能反應擲骰。失敗的目標承受 <strong>4d6+5</strong> 直接物理傷害。成功的目標承受一半傷害。防護面罩或衣物使該反應擲骰具有優勢。</p><section class=\"secret\" id=\"secret-pf0x4kYIYL4CathW\"><p><em>灰燼會誘發什麼幻覺？它帶有什麼不協調的味道？</em></p></section>"
+            },
+            "3L0T97ZzTqZU6BE6": {
+              "name": "啟動倒數",
+              "description": "<p><em>倒數（循環 6）</em>。當 PC 進入林中燃燒之心時，啟動倒數。</p>"
+            }
+          }
+        },
+        "1aOeMMX0XuDtZbbB": {
+          "name": "攫握藤蔓",
+          "description": "<p>布滿尖刺的活化藤蔓從灌木叢中抽出，纏住 PC。目標必須成功通過敏捷反應擲骰，否則被縛且脆弱，直到其透過成功的靈巧或力量擲骰，或對藤蔓造成 10 點傷害來掙脫並清除這兩種狀態。目標為了逃脫而擲骰時，承受 <strong>1d8+4</strong> 物理傷害並失去 1 點希望。</p><section id=\"secret-ysaK5Lw0DGsZsgxO\" class=\"secret\"><p><em>藤蔓刺入血肉時，會把哪些痛苦記憶翻上心頭？</em></p></section>",
+          "actions": {
+            "SfUlV5CL2kWJvXQX": {
+              "name": "反應擲骰",
+              "description": "<p>布滿尖刺的活化藤蔓從灌木叢中抽出，纏住 PC。目標必須成功通過敏捷反應擲骰，否則變為<em>被縛</em>且<em>脆弱</em>，直到其透過成功的靈巧或力量擲骰，或對藤蔓造成 10 點傷害來掙脫並清除這兩種狀態。目標為了逃脫而擲骰時，承受 <strong>1d8+4</strong> 物理傷害並失去 1 點希望。</p><section class=\"secret\" id=\"secret-MEwPtrJUdIHjgb1k\"><p><em>藤蔓刺入血肉時，會把哪些痛苦記憶翻上心頭？</em></p></section>"
+            }
+          },
+          "effects": {
+            "gCkqvBUljsOsYacB": {
+              "name": "攫握藤蔓",
+              "description": "<p>你處於<em>被縛</em>且<em>脆弱</em>，直到你透過成功的靈巧或力量擲骰，或對藤蔓造成 10 點傷害來掙脫並清除這兩種狀態。你為了逃脫而擲骰時，承受 <strong>1d8+4</strong> 物理傷害並失去 1 點希望。</p><section id=\"secret-Eui1zx8GKoUhEXq6\" class=\"secret\"><p><em>藤蔓刺入血肉時，會把哪些痛苦記憶翻上心頭？</em></p></section>"
+            }
+          }
+        },
+        "nrwEMjdl5F86oES9": {
+          "name": "靛藍火焰",
+          "description": "<p>接近中央大樹的 PC 可以進行知識擲骰，嘗試辨識吞噬此環境的魔法。</p><ul><li><p><strong>成功時：</strong>他們得知下列三項細節。成功且帶有恐懼時，得知兩項。</p></li><li><p><strong>失敗時：</strong>他們可以標記 1 點壓力以得知一項，並在下一次調查此環境的行動擲骰中具有優勢。</p></li><li><p><strong>細節：</strong>這是墮落魔法造成的結果。腐化透過灰燼苔蘚擴散。只有透過自然魔法儀式與進展倒數（8），才能將其淨化。</p></li></ul><section id=\"secret-SkDRzA8454MaIFU3\" class=\"secret\"><p><em>是哪個墮落邪教腐化了這片森林？他們已經用這棵樹受詛咒的木材與樹液做了什麼？</em></p></section>"
+        }
+      }
+    },
+    "HZKA7hkej7JJY503": {
+      "name": "繁忙市集",
+      "description": "<p>聚落的經濟心臟，聚集本地工匠、旅行商人，以及來自各社會階層的顧客。</p>",
+      "impulses": "低買高賣、以遠近各地的商品誘惑並撩動人心",
+      "potentialAdversaries": {
+        "4rGNjVN6eT9xjsAa": {
+          "label": "衛兵"
+        },
+        "ucd2xJvPBS43bybO": {
+          "label": "其他"
+        }
+      },
+      "items": {
+        "l2FzZpR2reVmlkdp": {
+          "name": "人潮合攏",
+          "description": "<p>當一名 PC 與隊伍分開時，人潮移動並將其與隊伍隔開。</p><section id=\"secret-JECVv19GdEo8ngkq\" class=\"secret\"><p><em>人潮把他們帶往哪裡？被包圍卻孤身一人是什麼感覺？</em></p></section>"
+        },
+        "56qjiKMoN6S9riI6": {
+          "name": "扒手",
+          "description": "<p>一名竊賊試圖從一名 PC 身上偷走某物。該 PC 必須成功通過本能擲骰以注意到竊賊，否則失去一件由 GM 選擇的物品，竊賊則逃到靠近距離。若要取回失竊物，PC 必須完成一個<em>進展倒數（6）</em>來追上竊賊，趕在竊賊完成<em>後果倒數（4）</em>並逃回藏身處之前攔下他。</p><section class=\"secret\" id=\"secret-UHBqg2AqmIAxgB15\"><p><em>是什麼迫使此人行竊？竊賊的藏身處在哪裡，又是如何避人耳目的？</em></p></section>",
+          "actions": {
+            "GMy6OcMQnNJDDmtV": {
+              "name": "本能擲骰",
+              "description": "<p>一名竊賊試圖從一名 PC 身上偷走某物。該 PC 必須成功通過本能擲骰以注意到竊賊，否則失去一件由 GM 選擇的物品，竊賊則逃到靠近距離。</p>"
+            },
+            "L2TFexCvxvuCOCXe": {
+              "name": "啟動倒數"
+            }
+          }
+        },
+        "w8YmhoWPGc66Wrx3": {
+          "name": "天平傾斜",
+          "description": "<p>PC 可以在互動中奉上一把金幣，使一次風度擲骰具有優勢。</p><section id=\"secret-SkvXxhBWKBtYdJaq\" class=\"secret\"><p><em>任何錢幣都會被接受，還是只有本地貨幣可以？PC 行賄時有多明目張膽？</em></p></section>"
+        },
+        "60uDqt9omFifZ7xd": {
+          "name": "意外發現",
+          "description": "<p>向 PC 揭示其中一名商人擁有他們想要或需要的東西，例如來自家鄉的食物、稀有書籍、魔法材料、可疑的藏寶圖，或一把魔法鑰匙。</p><section id=\"secret-vuqosTt63aXllb93\" class=\"secret\"><p><em>為了交換這件稀罕物，商人除了金幣之外還會索求什麼代價？</em></p></section>"
+        }
+      }
+    },
+    "1eZ32Esq7rfZOjlu": {
+      "name": "城堡圍城",
+      "description": "<p>一場正在進行的圍城戰，攻方正奮力攻入一座設防城堡。</p>",
+      "impulses": "消磨戰意、突破城牆、累積緊張",
+      "potentialAdversaries": {
+        "yNuW3h5S2tsbgLm4": {
+          "label": "傭兵"
+        },
+        "djL6ySNZ1A0skdMT": {
+          "label": "貴族軍勢"
+        }
+      },
+      "items": {
+        "bemKmwjBtbEFVWXM": {
+          "name": "波及傷害",
+          "description": "<p>當一名敵手敗北時，你可以<strong>消耗 1 點恐懼</strong>，使一發偏離的圍城武器攻擊擊中戰場上一點。該點非常靠近距離內的所有目標都必須進行敏捷反應擲骰。</p><ul><li><p>失敗的目標承受 <strong>3d8+3</strong> 物理或魔法傷害，並必須標記 1 點壓力。</p></li><li><p>成功的目標必須標記 1 點壓力。</p></li></ul><section id=\"secret-JdhetLsgL626ouo7\" class=\"secret\"><p><em>這次攻擊震散了什麼碎片？這一擊破壞了什麼難以修復的東西？</em></p></section>",
+          "actions": {
+            "r5JN5oFYL5DC6Qqw": {
+              "name": "反應擲骰",
+              "description": "<p>當一名敵手敗北時，你可以<strong>消耗 1 點恐懼</strong>，使一發偏離的圍城武器攻擊擊中戰場上一點。該點非常靠近距離內的所有目標都必須進行敏捷反應擲骰。</p><ul><li><p>失敗的目標承受 <strong>3d8+3</strong> 物理或魔法傷害，並必須標記 1 點壓力。</p></li><li><p>成功的目標必須標記 1 點壓力。</p></li></ul><section id=\"secret-qe1DM7HUSefRAplk\" class=\"secret\"><p><em>這次攻擊震散了什麼碎片？這一擊破壞了什麼難以修復的東西？</em></p></section>"
+            }
+          }
+        },
+        "U59K0WKVjwbgzMZU": {
+          "name": "援軍！",
+          "description": "<p>在所選 PC 的遙遠距離內召喚一名 @UUID[Compendium.daggerheart.adversaries.Actor.7ai2opemrclQe3VF]{王國騎士}、數量等同 PC 人數的位階 3 嘍囉，以及兩名你選擇的敵手作為援軍。王國騎士立刻取得聚焦。</p><section id=\"secret-qYx1WuL81hHF5XW8\" class=\"secret\"><p><em>他們會先鎖定誰？他們採取什麼陣形？</em></p></section>"
+        },
+        "2qUw5c3e22eywSwg": {
+          "name": "秘密入口",
+          "description": "<p>PC 可以透過成功的本能或知識擲骰，找到或想起進入城堡的秘密路線。</p><section id=\"secret-6U0wYxm3kM3G7mAX\" class=\"secret\"><p><em>他們如何在不向攻方暴露路線的情況下進入？是否有守方正在監視這條路？</em></p></section>"
+        },
+        "eSTq8Y0v4Dwd13XU": {
+          "name": "圍城武器（環境變化）",
+          "description": "<p><em>後果倒數（6）</em>。攻方部署圍城武器，試圖夷平守方的防禦工事。圍城開始時啟動此倒數（若是長期圍城，改用長期倒數）。倒數觸發時，守方的防禦工事已被突破，攻方湧入其中。你獲得 2 點恐懼，然後切換到會戰環境並聚焦它。</p><section class=\"secret\" id=\"secret-P5oJplxVBVJGtggb\"><p><em>正在部署哪些圍城武器？它們是魔法、凡俗，還是兩者混合？角色若要攻陷城堡，必須克服哪些防禦？</em></p></section>",
+          "actions": {
+            "TGWI1Kvw4ZEP3QEo": {
+              "name": "獲得恐懼",
+              "description": "<p>守方的防禦工事已被突破，攻方湧入其中。你獲得 2 點恐懼，然後切換到會戰環境並聚焦它。</p>"
+            },
+            "udKS3ME8VKuayEyO": {
+              "name": "啟動倒數",
+              "description": "<p><em>後果倒數（6）</em>。攻方部署圍城武器，試圖夷平守方的防禦工事。圍城開始時啟動此倒數（若是長期圍城，改用長期倒數）。</p>"
+            }
+          }
+        }
+      }
+    },
+    "2Z1mKc65LxNk2PqR": {
+      "name": "混沌界",
+      "description": "<p>一處異界空間，現實法則既不穩定又充滿危險。</p>",
+      "impulses": "殲滅確定性、吞噬力量、違逆邏輯",
+      "potentialAdversaries": {
+        "2E8iPHwHt7srzJRS": {
+          "label": "外界怪異"
+        }
+      },
+      "items": {
+        "MyIh4CJsDnkjmeYs": {
+          "name": "迷亂現實",
+          "description": "<p>當結果帶有恐懼時，你可以請該 PC 描述混沌界喚起了他哪一項恐懼；一幅現實解構又重組的景象會向該 PC 顯現。該 PC 失去 1 點希望。若那是其最後 1 點希望，你獲得 1 點恐懼。</p><section id=\"secret-0TIAabOXzWKwGdZ4\" class=\"secret\"><p><em>他們看見哪個時刻？若那是一段記憶，它如何被此地扭曲？要抓住真實記憶有多困難？</em></p></section>",
+          "actions": {
+            "YIOvMuMMML7WeMWs": {
+              "name": "失去希望",
+              "description": "<p>當結果帶有恐懼時，你可以請該 PC 描述混沌界喚起了他哪一項恐懼；一幅現實解構又重組的景象會向該 PC 顯現。該 PC 失去 1 點希望。若那是其最後 1 點希望，你獲得 1 點恐懼。</p><section class=\"secret\" id=\"secret-2PNCQTvkwRTu3IYz\"><p><em>他們看見哪個時刻？若那是一段記憶，它如何被此地扭曲？要抓住真實記憶有多困難？</em></p></section>"
+            }
+          }
+        },
+        "0OYHJZqT0DlVz5be": {
+          "name": "此地將奪走你的一切",
+          "description": "<p><em>倒數（循環 1d4）</em>。啟動倒數。倒數觸發時，所有 PC 都必須成功通過風度反應擲骰，否則其最高屬性暫時降低 [[/r 1d4]]；除非該 PC 標記等同於該屬性值的壓力。若 PC 大成功或逃離混沌界，會恢復所有失去的屬性點。</p><section class=\"secret\" id=\"secret-uG9quQrfVqBYix6p\"><p><em>此地如何試圖偷走使你成為傳奇的事物？這份力量被奪走是什麼感覺？</em></p></section>",
+          "actions": {
+            "zOQMo13vSiX3QReJ": {
+              "name": "反應擲骰",
+              "description": "<p>所有 PC 都必須成功通過風度反應擲骰，否則其最高屬性暫時降低 [[/r 1d4]]；除非該 PC 標記等同於該屬性值的壓力。若 PC 大成功或逃離混沌界，會恢復所有失去的屬性點。</p><section class=\"secret\" id=\"secret-nXjHVXTDY3UzkRVb\"><p><em>此地如何試圖偷走使你成為傳奇的事物？這份力量被奪走是什麼感覺？</em></p></section>"
+            },
+            "FxAFpgPbGcmi3nlh": {
+              "name": "啟動倒數",
+              "description": "<p><em>倒數（循環 1d4）</em>。啟動倒數。</p>"
+            }
+          }
+        },
+        "yXCBy1MQuh5GwH5Q": {
+          "name": "不可能建築",
+          "description": "<p>上即是下，下即是右，右即是星辰方向。重力與方向本身都在流變，任何穿越此界的嘗試都是一場旅程，需要一個<em>進展倒數（8）</em>。失敗時，PC 除了該擲骰的其他後果之外，還必須標記 1 點壓力。</p><section class=\"secret\" id=\"secret-j76pJfYX7Cbt61Pq\"><p><em>在如此異於凡俗界的空間中移動是什麼感覺？你注視哪個地標或定點來維持平衡？旅途中你穿越了哪些怪異地標？</em></p></section>",
+          "actions": {
+            "hli84bleKqYoU7YL": {
+              "name": "標記壓力",
+              "description": "<p>失敗時，PC 除了該擲骰的其他後果之外，還必須標記 1 點壓力。</p>"
+            },
+            "uZgtjZJVCedm93aJ": {
+              "name": "啟動倒數",
+              "description": "<p>上即是下，下即是右，右即是星辰方向。重力與方向本身都在流變，任何穿越此界的嘗試都是一場旅程，需要一個<em>進展倒數（8）</em>。</p><section class=\"secret\" id=\"secret-rsf1tT4N3HBDgKna\"><p><em>在如此異於凡俗界的空間中移動是什麼感覺？你注視哪個地標或定點來維持平衡？旅途中你穿越了哪些怪異地標？</em></p></section>"
+            }
+          }
+        },
+        "SZpUJeJETVQtZwae": {
+          "name": "外界掠食者",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，召喚一個 @UUID[Compendium.daggerheart.adversaries.Actor.A0SeeDzwjvqOsyof]{外界憎惡}、一個 @UUID[Compendium.daggerheart.adversaries.Actor.ms6nuOl3NFkhPj1k]{外界腐化者}，以及 [[/r 2d6]] 個 @UUID[Compendium.daggerheart.adversaries.Actor.moJhHgKqTKPS2WYS]{外界奴僕}；其違逆邏輯與因果，出現在所選 PC 的靠近距離內。立即聚焦其中一名敵手，且你可以額外消耗 1 點恐懼，使該敵手的標準攻擊自動成功。</p><section class=\"secret\" id=\"secret-psXRRXLoibTKFpaW\"><p><em>這些怪異為了追逐活肉，拋下了破碎世界中哪些半被吞噬的殘片？在毫不遲疑的惡意間隙，你瞥見了哪些昔日人格的銳利倒影？</em></p></section>",
+          "actions": {
+            "KCzdCu2KhAx9KyhT": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "RNbAdBZM6gDNaRPn": {
+          "name": "解構",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，迫使一名 PC 進行力量反應擲骰。失敗時，其承受 <strong>4d10</strong> 直接魔法傷害。成功時，其必須標記 1 點壓力。</p><section id=\"secret-HGAS3UaO0JcUPdlT\" class=\"secret\"><p><em>當此地試圖解構你時，你瞥見哪些異界景象？解構試圖抹去你人格中的哪一個核心面向？</em></p></section>",
+          "actions": {
+            "6AT7qvUE6I6eVHU8": {
+              "name": "反應擲骰",
+              "description": "<p><strong>消耗 1 點恐懼</strong>，迫使一名 PC 進行力量反應擲骰。失敗時，其承受 <strong>4d10</strong> 直接魔法傷害。成功時，其必須標記 1 點壓力。</p><section class=\"secret\" id=\"secret-ycMBQOJJjDI4wEwK\"><p><em>當此地試圖解構你時，你瞥見哪些異界景象？解構試圖抹去你人格中的哪一個核心面向？</em></p></section>"
+            }
+          }
+        }
+      }
+    },
+    "LPpfdlNKqiZIl04w": {
+      "name": "峭壁攀登",
+      "description": "<p>一面陡峭的岩石峭壁，高到讓涉險變得危險。</p>",
+      "impulses": "將準備不足者拋向岩石厄運、以頂端之物的承諾吸引人靠近",
+      "potentialAdversaries": {
+        "hWhlWzJ8nNKAMmXx": {
+          "label": "其他"
+        }
+      },
+      "items": {
+        "EP4FXeQqbqFGQoIX": {
+          "name": "墜落",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，使一名 PC 的手點鬆脫，朝地面墜落。若其未在下一次行動中獲救，便會撞上地面並使倒數上調 2。若倒數介於 8 到 12，該 PC 承受 <strong>1d12</strong> 物理傷害；介於 4 到 7 則承受 <strong>2d12</strong>；3 或更低時承受 <strong>3d12</strong>。</p><section class=\"secret\" id=\"secret-M5AEA24dk07O00FA\"><p><em>你如何看出在此之前已有許多人墜落？這些岩壁裡住著什麼，可能會恐嚇冒險者使其跌落，好輕鬆飽餐一頓？</em></p></section>",
+          "actions": {
+            "LVEPUPIAJJMiCtbV": {
+              "name": "擲骰 1d12"
+            },
+            "F9B1uVeil6z1ZWoz": {
+              "name": "擲骰 2d12"
+            },
+            "gx8HEZvgf3yO9WOp": {
+              "name": "擲骰 3d12"
+            },
+            "M8MfD2qBfYCwNKvH": {
+              "name": "消耗恐懼",
+              "description": "<p><strong>消耗 1 點恐懼</strong>，使一名 PC 的手點鬆脫，朝地面墜落。若其未在下一次行動中獲救，便會撞上地面並使倒數上調 2。若倒數介於 8 到 12，該 PC 承受 <strong>1d12</strong> 物理傷害；介於 4 到 7 則承受 <strong>2d12</strong>；3 或更低時承受 <strong>3d12</strong>。</p><section class=\"secret\" id=\"secret-ufZ6ifPWxU4MkKow\"><p><em>你如何看出在此之前已有許多人墜落？這些岩壁裡住著什麼，可能會恐嚇冒險者使其跌落，好輕鬆飽餐一頓？</em></p></section>"
+            }
+          }
+        },
+        "t8ZbtlGiYC8MKqqu": {
+          "name": "遺留岩釘",
+          "description": "<p>先前的攀登者留下大型金屬岩釘，攀登者可以用其協助上攀。若使用岩釘的 PC 在攀登行動擲骰中失敗，可以<strong>標記 1 點壓力</strong>，代替使倒數上調。</p><section class=\"secret\" id=\"secret-qk9dYgHaJUBCtFBR\"><p><em>這些岩釘的形狀與材質透露了先前攀登者的哪些資訊？它們彼此相距多遠？</em></p></section>",
+          "actions": {
+            "p1UiGEiGyl6r7PrA": {
+              "name": "標記壓力",
+              "description": "<p>先前的攀登者留下大型金屬岩釘，攀登者可以用其協助上攀。若使用岩釘的 PC 在攀登行動擲骰中失敗，可以<strong>標記 1 點壓力</strong>，代替使倒數上調。</p><section class=\"secret\" id=\"secret-fWHkzBQAxCLDmV6H\"><p><em>這些岩釘的形狀與材質透露了先前攀登者的哪些資訊？它們彼此相距多遠？</em></p></section>"
+            }
+          }
+        },
+        "bKBwM72OwVnlsHG6": {
+          "name": "攀登",
+          "description": "<p>攀上峭壁使用一個<em>進展倒數（12）</em>。當 PC 進行攀登的行動擲骰時，依照以下標準調整倒數：</p><ul><li><p><strong>大成功</strong>：倒數降低 3</p></li><li><p><strong>成功且帶有希望</strong>：倒數降低 2</p></li><li><p><strong>成功且帶有恐懼</strong>：倒數降低 1</p></li><li><p><strong>失敗且帶有希望</strong>：無進展</p></li><li><p><strong>失敗且帶有恐懼</strong>：倒數上調 1</p></li></ul><p>倒數觸發時，隊伍已抵達峭壁頂端。</p><section class=\"secret\" id=\"secret-TUIXsJs6D65YsP9f\"><p><em>石頭排列成哪些奇異形態？先前的冒險者留下了哪些不祥警告？</em></p></section>",
+          "actions": {
+            "TMEBwqlfvL3mb3hQ": {
+              "name": "啟動倒數",
+              "description": "<p>攀上峭壁使用一個<em>進展倒數（12）</em>。當 PC 進行攀登的行動擲骰時，依照以下標準調整倒數：</p><ul><li><p><strong>大成功</strong>：倒數降低 3</p></li><li><p><strong>成功且帶有希望</strong>：倒數降低 2</p></li><li><p><strong>成功且帶有恐懼</strong>：倒數降低 1</p></li><li><p><strong>失敗且帶有希望</strong>：無進展</p></li><li><p><strong>失敗且帶有恐懼</strong>：倒數上調 1</p></li></ul><p>倒數觸發時，隊伍已抵達峭壁頂端。</p><section class=\"secret\" id=\"secret-5teov2eI5kV1P3LD\"><p><em>石頭排列成哪些奇異形態？先前的冒險者留下了哪些不祥警告？</em></p></section>"
+            }
+          }
+        }
+      }
+    },
+    "QAXXiOKBDmCTauHD": {
+      "name": "邪教儀式",
+      "description": "<p>一個墮落邪教聚集在敗亡諸神的符印與一堆病態綠焰燃燒的篝火旁。</p>",
+      "impulses": "褻瀆土地、將凡俗界與下方環界合而為一",
+      "potentialAdversaries": {
+        "hNREaghvi4LqHQ06": {
+          "label": "墮落邪教"
+        }
+      },
+      "items": {
+        "0Rgqw1kUPeJ11ldd": {
+          "name": "褻瀆威能",
+          "description": "<p>儀式的一部分力量被轉注到一名邪教徒身上，用以擊退闖入者。選擇一名敵手，使其被可怖魔法灌注，直到場景結束或其敗北。被灌注的敵手立刻取得聚焦，並獲得以下一項好處；若你<strong>消耗 1 點恐懼</strong>，則獲得全部三項：</p><ul><li><p>其所有攻擊具有優勢。</p></li><li><p>其攻擊成功時額外造成 <strong>1d10</strong> 傷害。</p></li><li><p>其獲得以下特性：<strong>無情（2） - 被動</strong>。此敵手每個 GM 回合最多可以被聚焦兩次。照常消耗恐懼來聚焦它。</p></li></ul><section class=\"secret\" id=\"secret-600LhfEy1uNSxWdJ\"><p><em>敵人的外貌如何改變？他們的打擊把哪些恐懼翻上心頭？</em></p></section>",
+          "actions": {
+            "EATw4ZkcuGeDfgLZ": {
+              "name": "灌注",
+              "description": "<p>儀式的一部分力量被轉注到一名邪教徒身上，用以擊退闖入者。選擇一名敵手，使其被可怖魔法灌注，直到場景結束或其敗北。被灌注的敵手立刻取得聚焦，並獲得以下一項好處；若你<strong>消耗 1 點恐懼</strong>，則獲得全部三項：</p><ul><li><p>其所有攻擊具有優勢。</p></li><li><p>其攻擊成功時額外造成 <strong>1d10</strong> 傷害。</p></li><li><p>其獲得以下特性：<strong>無情（2） - 被動</strong>。此敵手每個 GM 回合最多可以被聚焦兩次。照常消耗恐懼來聚焦它。</p></li></ul><section class=\"secret\" id=\"secret-5wFIFufzFAPrIDaq\"><p><em>敵人的外貌如何改變？他們的打擊把哪些恐懼翻上心頭？</em></p></section>"
+            }
+          },
+          "effects": {
+            "Hxw5lXE77bGzuaOu": {
+              "name": "褻瀆威能 - 傷害"
+            },
+            "dYQBQq1xIysM0qLo": {
+              "name": "褻瀆威能",
+              "description": "<p>被灌注的敵手立刻取得聚焦，並獲得以下一項好處；若你<strong>消耗 1 點恐懼</strong>，則獲得全部三項：</p><ul><li><p>其所有攻擊具有優勢。</p></li><li><p>其攻擊成功時額外造成 <strong>1d10</strong> 傷害。</p></li><li><p>其獲得以下特性：<strong>無情（2） - 被動</strong>。此敵手每個 GM 回合最多可以被聚焦兩次。照常消耗恐懼來聚焦它。</p></li></ul><section class=\"secret\" id=\"secret-YOHA68Na64uXDAxu\"><p><em>敵人的外貌如何改變？他們的打擊把哪些恐懼翻上心頭？</em></p></section>"
+            }
+          }
+        },
+        "WltEUhtYwfnX8WCc": {
+          "name": "完成儀式",
+          "description": "<p>若儀式領袖成為攻擊或法術的目標，其非常靠近距離內的一名盟友可以<strong>標記 1 點壓力</strong>，改為成為該攻擊或法術的目標。</p><section id=\"secret-4QYQNJKFywfwkGGp\" class=\"secret\"><p><em>看見如此虔誠轉而追求恐懼與支配，是什麼感覺？</em></p></section>"
+        },
+        "iiHjguQG2aBn9g8i": {
+          "name": "褻瀆之地",
+          "description": "<p>邪教徒將此地獻給墮落諸神，其污穢影響滲入其中。PC 位於此環境中時，將 PC 的希望骰降為 d10。此褻瀆可以透過進展倒數（6）移除。</p><section class=\"secret\" id=\"secret-iPgKjrXJYw4cy0EX\"><p><em>PC 最初如何注意到此地不對勁？當希望被隔絕時，哪些恐懼重新浮現？</em></p></section>",
+          "actions": {
+            "7W3sWRLzjG3dKcgq": {
+              "name": "影響"
+            }
+          },
+          "effects": {
+            "8yNIw8Y7rfMdOqWC": {
+              "name": "褻瀆之地",
+              "description": "<p>你位於褻瀆之地時，希望骰降為 d10。</p>"
+            }
+          }
+        },
+        "oFfu3hUhp4ta4qwT": {
+          "name": "召喚",
+          "description": "<p><em>倒數（6）</em>。當 PC 進入場景，或邪教開始召喚惡魔的儀式時，啟動倒數。指定一名敵手領導儀式。當一名 PC 擲出帶有恐懼時，倒數降低。倒數觸發時，在儀式領袖非常靠近距離內召喚一個 @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{低級惡魔}。若領袖敗北，倒數結束且沒有任何效果，因為儀式失敗。</p><section class=\"secret\" id=\"secret-OXdRqIZ0R8wGn3Gm\"><p><em>若邪教成功，他們會用這隻受束縛的惡魔做什麼？接下來他們會試圖召喚什麼？</em></p></section>",
+          "actions": {
+            "bUIfzuWd1VfiV8sc": {
+              "name": "啟動倒數",
+              "description": "<p><em>倒數（6）</em>。當 PC 進入場景，或邪教開始召喚惡魔的儀式時，啟動倒數。指定一名敵手領導儀式。當一名 PC 擲出帶有恐懼時，倒數降低。</p>"
+            },
+            "HG7tbEdlYl3yLQnR": {
+              "name": "召喚惡魔"
+            }
+          }
+        }
+      }
+    },
+    "4DLYez7VbMCFDAuZ": {
+      "name": "神權篡奪",
+      "description": "<p>一場龐大儀式，意圖攻破上方聖境之門，並推翻新神本身。</p>",
+      "impulses": "收集力量、震懾眾人、壓制異議",
+      "potentialAdversaries": {
+        "IMQDBXkxdUIUSjsm": {
+          "label": "其他"
+        }
+      },
+      "items": {
+        "AJdG1krRvixBFCZG": {
+          "name": "終末之始",
+          "description": "<p>當「最終準備」長期倒數觸發時，篡位者開始猛擊上方聖境本身的大門。啟動神聖圍城<em>倒數（10）</em>。聚焦篡位者，以描述篡位者的攻勢，並使此倒數降低 1。若篡位者承受重傷或更嚴重傷害，倒數上調 1。倒數觸發時，篡位者粉碎凡俗界與上方聖境之間的屏障，殺死眾神並取而代之。篡位者每有 1 個未標記 HP，你獲得 1 點恐懼。你可以立刻使用「弒神者」特性，無須消耗恐懼即可額外進行一次 GM 行動。</p><section class=\"secret\" id=\"secret-eVeMBBA7aAZgn9FO\"><p><em>當自然秩序被侵犯時，凡俗界如何扭動哀鳴？有哪些凡人從遠方見證此褻瀆？</em></p></section>",
+          "actions": {
+            "N83u4SKOlCfLvdYI": {
+              "name": "觸發倒數",
+              "description": "<p>篡位者粉碎凡俗界與上方聖境之間的屏障，殺死眾神並取而代之。篡位者每有 1 個未標記 HP，你獲得 1 點恐懼。你可以立刻使用「弒神者」特性，無須消耗恐懼即可額外進行一次 GM 行動。</p>"
+            },
+            "KNWpWnJboRIaZ3Yu": {
+              "name": "倒數",
+              "description": "<p>當「最終準備」長期倒數觸發時，篡位者開始猛擊上方聖境本身的大門。啟動神聖圍城<em>倒數（10）</em>。聚焦篡位者，以描述篡位者的攻勢，並使此倒數降低 1。若篡位者承受重傷或更嚴重傷害，倒數上調 1。</p><section class=\"secret\" id=\"secret-u7mt9OivMXWU5s3S\"><p><em>當自然秩序被侵犯時，凡俗界如何扭動哀鳴？有哪些凡人從遠方見證此褻瀆？</em></p></section>"
+            }
+          }
+        },
+        "OWUM3eFiZrIn0Bjd": {
+          "name": "玷污者遍地",
+          "description": "<p><strong>消耗 2 點恐懼</strong>，召喚 [[/r 1d4+2]] 名 @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{墮落突擊隊}，其出現在篡位者靠近距離內，以協助神聖圍城。立即聚焦突擊隊，以使用一次「集群攻擊」行動。</p><section class=\"secret\" id=\"secret-QJHdwGNSuTgS59gn\"><p><em>這些部隊效忠哪位高階墮落者？他們渴望吞食哪位神祇的血肉？</em></p></section>",
+          "actions": {
+            "okcqGrI4rdghugUi": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "fA2wVTxpDPaTlP9v": {
+          "name": "神聖祝福",
+          "description": "<p>當一名 PC 大成功時，可以消耗 2 點希望以刷新一個通常受使用次數限制的能力（例如每次休息一次、每場聚會一次）。</p><section id=\"secret-IRlwaXlRxPqtJ6eg\" class=\"secret\"><p><em>當你對抗這場篡奪時，哪位神祇眷顧著你？你重獲的力量如何映照其影響？</em></p></section>"
+        },
+        "IHLJjpOQyWjmCLAL": {
+          "name": "最終準備",
+          "description": "<p>當此環境第一次取得聚焦時，指定一名敵手作為試圖推翻眾神的篡位者。啟動一個長期<em>倒數（8）</em>，代表篡位者集齊執行儀式所需之物。倒數觸發時，聚焦此環境以使用「終末之始」特性。此環境仍在場時，你最多可以持有 15 點恐懼。</p><section class=\"secret\" id=\"secret-5ezbFLP3BnyqQPov\"><p><em>篡位者還需要什麼：高階神使的心臟？古老路門的磁石？兩名宿敵的忠誠？純潔靈魂的心碎淚水？</em></p></section>",
+          "actions": {
+            "UMGyEHdQhYXyGEss": {
+              "name": "觸發倒數",
+              "description": "<p>聚焦此環境以使用「終末之始」特性。</p>"
+            },
+            "uJSaDLFcrtvIPFaD": {
+              "name": "啟動倒數",
+              "description": "<p>當此環境第一次取得聚焦時，指定一名敵手作為試圖推翻眾神的篡位者。啟動一個長期<em>倒數（8）</em>，代表篡位者集齊執行儀式所需之物。</p><section class=\"secret\" id=\"secret-FyeeA41DYc7DdjY7\"><p><em>篡位者還需要什麼：高階神使的心臟？古老路門的磁石？兩名宿敵的忠誠？純潔靈魂的心碎淚水？</em></p></section>"
+            }
+          }
+        },
+        "CL3wPZNOtw6m5WVT": {
+          "name": "弒神者",
+          "description": "<p>若神聖圍城倒數（見「終末之始」）已觸發，你可以<strong>消耗 3 點恐懼</strong>，描述篡位者殺死一位上方聖境的神祇，吞食其力量並變得更加強大。篡位者清除 2 HP。提高其難度、傷害、攻擊調整值，或賦予其一項來自被殺神祇的新特性。</p><section id=\"secret-OIyf1RZFfLopuMlg\" class=\"secret\"><p><em>哪位神祇迎來終結？其遺言是什麼？篡位者新竊得的力量如何顯現？</em></p></section>",
+          "actions": {
+            "hwQsng6Kt8pQBD3Z": {
+              "name": "消耗恐懼",
+              "description": "<p>若神聖圍城倒數（見「終末之始」）已觸發，你可以<strong>消耗 3 點恐懼</strong>，描述篡位者殺死一位上方聖境的神祇，吞食其力量並變得更加強大。篡位者清除 2 HP。提高其難度、傷害、攻擊調整值，或賦予其一項來自被殺神祇的新特性。</p><section class=\"secret\" id=\"secret-SDqxukOa9Sz8zbGZ\"><p><em>哪位神祇迎來終結？其遺言是什麼？篡位者新竊得的力量如何顯現？</em></p></section>"
+            }
+          },
+          "effects": {
+            "i3KYskkA9D4GHbXi": {
+              "name": "弒神者",
+              "description": "<p>提高其難度、傷害、攻擊調整值，或賦予其一項來自被殺神祇的新特性。</p><section class=\"secret\" id=\"secret-BLw5aVqkkCtUQXnk\"><p><em>哪位神祇迎來終結？其遺言是什麼？篡位者新竊得的力量如何顯現？</em></p></section>"
+            },
+            "znFFS76Nopwb8Yi7": {
+              "name": "弒神者"
+            }
+          }
+        },
+        "GUAo44cJCnS1GE9p": {
+          "name": "儀式樞紐",
+          "description": "<p>針對篡位者的任何帶有恐懼的失敗，都會使該 PC 因魔法力量反噬而必須標記 <strong>1d4</strong> 點壓力。</p><section id=\"secret-FROwYRDYLwvnn2lH\" class=\"secret\"><p><em>當你的努力失敗時，哪些過往失敗的幻象會折磨你？這些記憶如何被篡位者扭曲？</em></p></section>",
+          "actions": {
+            "9qXDsVnWI436IWEk": {
+              "name": "標記壓力",
+              "description": "<p>針對篡位者的任何帶有恐懼的失敗，都會使該 PC 因魔法力量反噬而必須標記 <strong>1d4</strong> 點壓力。</p><section class=\"secret\" id=\"secret-ysZhGlH7LtJS0qua\"><p><em>當你的努力失敗時，哪些過往失敗的幻象會折磨你？這些記憶如何被篡位者扭曲？</em></p></section>"
+            }
+          }
+        }
+      }
+    },
+    "dsA6j69AnaJhUyqH": {
+      "name": "聖化神殿",
+      "description": "<p>一座熱鬧但維護良好的神殿，提供治療並定期舉行儀式，由祭司或神使監管。</p>",
+      "impulses": "連結凡俗界與上方聖境、展現神聖力量、向信眾提供援助與慰藉",
+      "potentialAdversaries": {
+        "4oKNnCRPuWEFni6D": {
+          "label": "衛兵"
+        }
+      },
+      "items": {
+        "hgHpS2k1sVxHKiG1": {
+          "name": "療癒之所",
+          "description": "<p>在聖化神殿中休息的 PC 會自動清除所有 HP。</p><section class=\"secret\" id=\"secret-L4xPjXbsFBvAJkG3\"><p><em>薰香聞起來像什麼？侍僧會唱什麼樣的歌曲？</em></p></section>",
+          "actions": {
+            "uLCoTKa7Jn2HaRqR": {
+              "name": "治療",
+              "description": "<p>在聖化神殿中休息的 PC 會自動清除所有 HP。</p><section class=\"secret\" id=\"secret-vN4UFTYIQW8nd2mC\"><p><em>薰香聞起來像什麼？侍僧會唱什麼樣的歌曲？</em></p></section>"
+            }
+          }
+        },
+        "8tGAuFRyM4onvQ2o": {
+          "name": "神聖譴責",
+          "description": "<p>當 PC 擅闖、褻瀆或冒犯神職人員時，你可以<strong>消耗 1 點恐懼</strong>，在高階祭司靠近距離內召喚一名 @UUID[Compendium.daggerheart.adversaries.Actor.r1mbfSSwKWdcFdAU]{高階神使} 與 [[/r 1d4]] 名 @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy]{持刃衛兵}，以強化其意志。</p><section class=\"secret\" id=\"secret-bJG5Vk2KPgau6rQB\"><p><em>他們攜帶哪些象徵或聖徽，顯示自己是神性的受膏代理人？誰領導這支隊伍，又是什麼引導其走上此召命？</em></p></section>",
+          "actions": {
+            "pJVipg7CbA9CB0Um": {
+              "name": "召喚",
+              "description": "<p>當 PC 擅闖、褻瀆或冒犯神職人員時，你可以<strong>消耗 1 點恐懼</strong>，在高階祭司靠近距離內召喚一名 @UUID[Compendium.daggerheart.adversaries.Actor.r1mbfSSwKWdcFdAU]{高階神使} 與 [[/r 1d4]] 名 @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy]{持刃衛兵}，以強化其意志。</p><section class=\"secret\" id=\"secret-tG902NbtYpyK0NFi\"><p><em>他們攜帶哪些象徵或聖徽，顯示自己是神性的受膏代理人？誰領導這支隊伍，又是什麼引導其走上此召命？</em></p></section>"
+            }
+          }
+        },
+        "uqV1mTkJmXJwMYue": {
+          "name": "神聖指引",
+          "description": "<p>在聖化神殿中向神祇祈禱的 PC 可以進行本能擲骰以獲得答案。若其懇求的神祇不受此神殿歡迎，該擲骰具有劣勢。</p><ul><li><p><strong>大成功：</strong>該 PC 獲得清晰資訊。此外，其獲得 [[/r 1d4]] 點希望；若其分享所收到的異象與指引，這些希望可以分配給隊伍。</p></li><li><p><strong>成功且帶有希望：</strong>該 PC 獲得清晰資訊。</p></li><li><p><strong>成功且帶有恐懼：</strong>該 PC 收到短暫閃現的洞察，以及傳達答案的情緒印象。</p></li><li><p><strong>任何失敗：</strong>該 PC 只收到模糊閃影。其可以標記 1 點壓力，以收到一幅沒有脈絡的清晰影像。</p></li></ul><section class=\"secret\" id=\"secret-EYCrn403Zbz0NQKo\"><p><em>當你被這份異象觸及時，是什麼感覺？影像消逝後，還留下什麼感受？</em></p></section>"
+        },
+        "vICfHK2urDQ2Jm8s": {
+          "name": "不屈希望",
+          "description": "<p>每個場景一次，每名 PC 可以標記 1 點壓力，將一個帶有恐懼的結果轉為帶有希望的結果。</p><section id=\"secret-z2wMjfAVnSoTHSlR\" class=\"secret\"><p><em>當恐懼壓迫而來時，你連結到哪些情緒或記憶？</em></p></section>",
+          "actions": {
+            "VlBjJ32dXlboSANv": {
+              "name": "標記壓力",
+              "description": "<p>每個場景一次，每名 PC 可以標記 1 點壓力，將一個帶有恐懼的結果轉為帶有希望的結果。</p><section class=\"secret\" id=\"secret-1BKTtBh9igK1y871\"><p><em>當恐懼壓迫而來時，你連結到哪些情緒或記憶？</em></p></section>"
+            }
+          }
+        }
+      }
+    },
+    "OzYbizKraK92FDiI": {
+      "name": "鬧鬼城市",
+      "description": "<p>一座廢棄城市，居住著過往時代不得安息的靈魂。</p>",
+      "impulses": "誤導並迷亂、重演公共與個人的末日",
+      "notes": "<p>潛在敵手也包括：</p><p><em><strong>其他敵手的幽魂版本（見「幽魂形體」）</strong></em> </p>",
+      "potentialAdversaries": {
+        "h07vZopQbVt6dlY6": {
+          "label": "幽魂"
+        }
+      },
+      "items": {
+        "i0FV2Djaq0vB57cq": {
+          "name": "昔日末日",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，顯現一場曾摧毀這座城市的過往災難迴響。啟動一個<em>進展倒數（5）</em>，災難會在 PC 周遭重演。為了完成倒數並逃離災厄，PC 必須一邊回想歷史、尋找逃離必然命運的線索，一邊克服失控大火、奔逃民眾、倒塌建築或崩裂街道等威脅。</p><section class=\"secret\" id=\"secret-3MamLVZP4l2SxHzO\"><p><em>這就是導致城市廢棄的災難嗎？關於這場災難，人們知道什麼，而那些知識如何幫助 PC 逃脫？</em></p></section>",
+          "actions": {
+            "VhqZKDA4032i8zY3": {
+              "name": "啟動倒數",
+              "description": "<p><strong>消耗 1 點恐懼</strong>，顯現一場曾摧毀這座城市的過往災難迴響。啟動一個<em>進展倒數（5）</em>，災難會在 PC 周遭重演。為了完成倒數並逃離災厄，PC 必須一邊回想歷史、尋找逃離必然命運的線索，一邊克服失控大火、奔逃民眾、倒塌建築或崩裂街道等威脅。</p><section class=\"secret\" id=\"secret-2Ou4kbqfCwCgsG5X\"><p><em>這就是導致城市廢棄的災難嗎？關於這場災難，人們知道什麼，而那些知識如何幫助 PC 逃脫？</em></p></section>"
+            }
+          }
+        },
+        "h8Dv8pToiCVklPhv": {
+          "name": "埋藏知識",
+          "description": "<p>這座城市有無數謎團等待揭開。尋找這座淪陷城市知識的 PC 可以進行本能或知識擲骰，以了解此地並發現（可能鬧鬼的）戰利品。</p><ul><li><p><strong>大成功</strong>：獲得寶貴資訊與一件相關實用物品。</p></li><li><p><strong>成功且帶有希望：</strong>獲得寶貴資訊。</p></li><li><p><strong>成功且帶有恐懼：</strong>揭露模糊或不完整的資訊。</p></li><li><p><strong>任何失敗：</strong>標記 1 點壓力，在徹底搜索後找到一條線索。</p></li></ul><section id=\"secret-b7Tkr2KzblSvwAPj\" class=\"secret\"><p><em>這座城市藏著哪些更大的秘密？為何有這麼多幽魂徘徊於此？已有哪些注定失敗的冒險者在這裡遭遇惡運？</em></p></section>"
+        },
+        "ZA2RzxH5FlnrcYLN": {
+          "name": "死路",
+          "description": "<p>較早時代的幽魂顯現其逝去年代的場景，例如街頭慶典、革命或劫案。這些作祟會改變 PC 周遭城市的布局，堵住其後路、迫使繞道，或向他們提出挑戰，例如在劫案中誤認他們是敵對竊賊。</p><section id=\"secret-ttpwol0cvVxPyK7e\" class=\"secret\"><p><em>幽魂想從你身上得到什麼？你又需要從他們那裡得到什麼？</em></p></section>"
+        },
+        "gRpkBU3CLJvDnB7I": {
+          "name": "幽魂形體",
+          "description": "<p>出現在此處的敵手具有幽魂形體。其對物理傷害具有抗性，且可以<strong>標記 1 點壓力</strong>，穿過固體物件移動最多靠近距離。</p><section id=\"secret-P15mCN36Cns7QUHw\" class=\"secret\"><p><em>其肉體形貌上的哪些傷痕透露了死因？是什麼未竟目的將其留在凡俗位面？</em> </p></section>",
+          "actions": {
+            "VCWX0P9kq2oGTpUo": {
+              "name": "幽魂形體",
+              "description": "<p>出現在此處的敵手具有幽魂形體。其對物理傷害具有抗性，且可以<strong>標記 1 點壓力</strong>，穿過固體物件移動最多靠近距離。</p><section class=\"secret\" id=\"secret-Ol8146pzjrPjVjqt\"><p><em>其肉體形貌上的哪些傷痕透露了死因？是什麼未竟目的將其留在凡俗位面？</em></p></section>"
+            }
+          },
+          "effects": {
+            "S9gl4jqdrziC1F0h": {
+              "name": "幽魂形體",
+              "description": "<p>出現在此處的敵手具有幽魂形體。其對物理傷害具有抗性，且可以<strong>標記 1 點壓力</strong>，穿過固體物件移動最多靠近距離。</p><section class=\"secret\" id=\"secret-o5a4SMwemuVEfDMq\"><p><em>其肉體形貌上的哪些傷痕透露了死因？是什麼未竟目的將其留在凡俗位面？</em></p></section>"
+            }
+          }
+        }
+      }
+    },
+    "jr1xAoXzVwVblzxI": {
+      "name": "帝國宮廷",
+      "description": "<p>強大帝國的宏偉領域，以掠奪而來的珍寶奢華裝點。</p>",
+      "impulses": "正當化並延續帝國統治、以權力與舒適的承諾誘惑敵手",
+      "potentialAdversaries": {
+        "JTuzman711Fqs3u1": {
+          "label": "其他"
+        }
+      },
+      "items": {
+        "OXUbWRt1Dj0vk7mW": {
+          "name": "條條大路通此地",
+          "description": "<p>在帝國宮廷中，若 PC 為了採取不符合帝國生活方式，或不支持帝國支配的行動而進行風度擲骰，該擲骰具有劣勢。</p><section id=\"secret-P8G0DAghe8QgaSZV\" class=\"secret\"><p><em>語言的使用方式如何讓人連討論替代生活方式都變得困難？忠誠帶來哪些顯而易見的好處，使你試圖討論替代方案時產生摩擦？</em></p></section>"
+        },
+        "YPMgWUagVq1Hicqo": {
+          "name": "眼線無處不在",
+          "description": "<p>當結果帶有恐懼時，你可以<strong>消耗 1 點恐懼</strong>，讓一名效忠帝國的人聽見宮廷中的煽動言論。一名 PC 必須成功通過本能反應擲骰，才能注意到隊伍已被竊聽，並在 PC 暴露前嘗試攔截該目擊者。</p><section class=\"secret\" id=\"secret-kN4J3annyev9WWUs\"><p><em>帝國如何掌控這名目擊者？即使帝國待其不善，為何其第一反應仍是保護帝國？</em></p></section>",
+          "actions": {
+            "czEbFu3uIlW5Spju": {
+              "name": "反應擲骰",
+              "description": "<p>當結果帶有恐懼時，你可以<strong>消耗 1 點恐懼</strong>，讓一名效忠帝國的人聽見宮廷中的煽動言論。一名 PC 必須成功通過本能反應擲骰，才能注意到隊伍已被竊聽，並在 PC 暴露前嘗試攔截該目擊者。</p><section class=\"secret\" id=\"secret-lCrNuPGNEGSBiTSY\"><p><em>帝國如何掌控這名目擊者？即使帝國待其不善，為何其第一反應仍是保護帝國？</em></p></section>"
+            }
+          }
+        },
+        "HwSKX5r40ux0OfJN": {
+          "name": "帝國敕令",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，使一個與帝國議程相關的長期倒數降低 [[/r 1d4]]。若這使倒數觸發，代表計畫開始執行，且一項與該議程相關的公告會在宮廷中宣布。</p><section class=\"secret\" id=\"secret-kuZLu5mJvqvQ1NvT\"><p><em>為了加速此計畫，需要展現何種權力或轉移何種財富？誰的生活因此被打亂或徹底顛覆？</em></p></section>",
+          "actions": {
+            "9ipckCFMz9DVw8ab": {
+              "name": "擲 d4",
+              "description": "<p><strong>消耗 1 點恐懼</strong>，使一個與帝國議程相關的長期倒數降低 [[/r 1d4]]。若這使倒數觸發，代表計畫開始執行，且一項與該議程相關的公告會在宮廷中宣布。</p><section class=\"secret\" id=\"secret-ThoGDjazxfPoUvJS\"><p><em>為了加速此計畫，需要展現何種權力或轉移何種財富？誰的生活因此被打亂或徹底顛覆？</em></p></section>"
+            }
+          }
+        },
+        "LURReixasmMbiP2C": {
+          "name": "競爭封臣",
+          "description": "<p>PC 可以在宮廷中找到帝國臣民、封臣與請願者；他們各自爭取恩寵、尋求接近權力，以恩惠交換忠誠，並抬高自己高於他人的地位。有些人可能急於削弱競爭對手，另一些人甚至可能願意討論近乎煽動叛亂的話題。</p><section id=\"secret-pDDW0dor0MhTdx4c\" class=\"secret\"><p><em>他們如何受益於封臣關係，而這又讓他們付出了什麼代價？什麼剝削迫使他們考慮反抗看似不可阻擋的力量？</em></p></section>"
+        },
+        "tm9FL5gJF7Oheu21": {
+          "name": "帝國引力",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，向一名 PC 提供黃金機會或提議，以滿足其重大目標，代價是服從或支持帝國。目標必須進行風度反應擲骰。失敗時，其必須標記所有壓力，或接受該提議。若其已標記所有壓力，則必須接受該提議，或自我放逐離開帝國。成功時，其因誘惑造成的負擔而必須標記 <strong>1d4</strong> 點壓力。</p><section class=\"secret\" id=\"secret-4carYxEQygk6m4cQ\"><p><em>PC 極度渴望什麼，以至於可能考慮投向這股殘酷權力？帝國特工如何得知該 PC 最深的欲望？</em></p></section>",
+          "actions": {
+            "Pr8CpaOehr1cE1b8": {
+              "name": "反應擲骰",
+              "description": "<p><strong>消耗 1 點恐懼</strong>，向一名 PC 提供黃金機會或提議，以滿足其重大目標，代價是服從或支持帝國。目標必須進行風度反應擲骰。失敗時，其必須標記所有壓力，或接受該提議。若其已標記所有壓力，則必須接受該提議，或自我放逐離開帝國。成功時，其因誘惑造成的負擔而必須標記 <strong>1d4</strong> 點壓力。</p><section class=\"secret\" id=\"secret-jB2klJ9141Yiot3c\"><p><em>PC 極度渴望什麼，以至於可能考慮投向這股殘酷權力？帝國特工如何得知該 PC 最深的欲望？</em></p></section>"
+            }
+          }
+        }
+      }
+    },
+    "cM4X81DOyvxNIi52": {
+      "name": "本地酒館",
+      "description": "<p>一間熱鬧酒館，是鎮上的社交中心。</p>",
+      "impulses": "為冒險者提供機會、滋養社群",
+      "potentialAdversaries": {
+        "H53IurNOv7hOTz88": {
+          "label": "衛兵"
+        },
+        "2g6jJtdA8WiA0ihA": {
+          "label": "傭兵"
+        },
+        "TzAxfdQKMVRRx5z5": {
+          "label": "其他"
+        }
+      },
+      "items": {
+        "H3LNvVrUbsAkgjni": {
+          "name": "酒館鬥毆",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，讓酒館中爆發鬥毆。鬥毆持續期間，當一名 PC 試圖穿過酒館時，必須成功通過敏捷或風度擲骰，否則因胡亂揮擊或投擲物承受 <strong>1d6+2</strong> 物理傷害。PC 可以透過成功通過一次會激怒酒館顧客的行動擲骰，嘗試啟動此特性。</p><section class=\"secret\" id=\"secret-xLK8VSKLM6JQRySG\"><p><em>誰挑起這場鬥毆？要付出什麼才能阻止它？</em></p></section>",
+          "actions": {
+            "4UjyjYaMdcnFmVrL": {
+              "name": "傷害"
+            }
+          }
+        },
+        "cAbSo5VQHxJqJPKm": {
+          "name": "神秘陌生人",
+          "description": "<p>揭示一名隱藏身分的陌生人，潛伏在陰影中的座位裡。</p><section id=\"secret-tgxS9TgbDCpI1kZC\" class=\"secret\"><p><em>他們想要什麼？他們對 PC 有什麼印象？他們有什麼舉止習慣或配件？</em></p></section>"
+        },
+        "oLn3co1mN83OiFWo": {
+          "name": "獻藝換餐",
+          "description": "<p>PC 可以進行一次風度擲骰，為客人表演一次。成功時，其賺得 <strong>[[/r 1d4]]</strong> 把金幣（若大成功則為 <strong>[[/r 2d4]]</strong>）。失敗時，其標記 1 點壓力。</p><section id=\"secret-vrH9YdQGP2sTa3cV\" class=\"secret\"><p><em>你表演了什麼作品？那件作品對你有何意義？你上一次在眾人面前表演它是什麼時候？</em></p></section>"
+        },
+        "QPezCAC18vIc5xRC": {
+          "name": "有人來到鎮上",
+          "description": "<p>引入一名重要 NPC；其想雇用隊伍做某件事，或與一名 PC 的背景有關。</p><section class=\"secret\" id=\"secret-DB6Th0yGCjAsAZp6\"><p><em>他們知道 PC 在這裡嗎？他們在這座鎮上想要什麼？</em></p></section>"
+        },
+        "7to5Zu0lNycExCQi": {
+          "name": "鎮上在聊什麼？",
+          "description": "<p>PC 可以進行風度擲骰，向酒保、員工或顧客詢問本地事件、謠言與可能的工作。成功時，其可以選擇下列兩項細節得知，若大成功則選擇三項。失敗時，其可以選擇一項，並標記 1 點壓力，因為本地人一直講著不相干的事。</p><ul><li><p>一則與 PC 背景有關的迷人謠言</p></li><li><p>一份涉及附近威脅或情勢、對隊伍有希望的工作</p></li><li><p>與他們所見事物相關的本地民俗</p></li><li><p>暗示社群問題的鎮上閒話</p></li></ul><section id=\"secret-x6IPMS6Z4MFBE65u\" class=\"secret\"><p><em>誰掌握哪類資訊？本地人開始傳播哪些關於 PC 的閒話？</em></p></section>"
+        }
+      }
+    },
+    "acMu9wJrMZZzLSTJ": {
+      "name": "山口",
+      "description": "<p>石峰刺入雲端，一條蜿蜒道路穿過無數髮夾彎，盤旋上升再越過山脊。</p>",
+      "impulses": "以物資與體力索取寒冷代價、揭示魔法干預、拖慢旅程",
+      "potentialAdversaries": {
+        "f08TnNkCjPIzmQHh": {
+          "label": "野獸"
+        },
+        "8aqHp1uxtxvnuNSU": {
+          "label": "其他"
+        }
+      },
+      "items": {
+        "jkm03DXYYajsRk2j": {
+          "name": "雪崩",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，以冰冷洪流切開山體，引發雪崩。路徑上的所有 PC 都必須成功通過敏捷或力量反應擲骰，否則被撞倒並被帶下山。使用繩索、岩釘或其他攀登裝備的 PC 在此擲骰上具有優勢。失敗的目標被撞下山到遙遠距離，承受 <strong>2d20</strong> 物理傷害，且必須標記 1 點壓力。成功的目標必須標記 1 點壓力。</p><section id=\"secret-3gM8fEJj1vD9W88k\" class=\"secret\"><p><em>PC 如何試圖撐過雪崩？當同伴沿山坡滾落時，角色採取什麼方法尋找彼此？</em></p></section>",
+          "actions": {
+            "P2fHddwfyEGUwpCH": {
+              "name": "傷害",
+              "description": "<p><strong>消耗 1 點恐懼</strong>，以冰冷洪流切開山體，引發雪崩。路徑上的所有 PC 都必須成功通過敏捷或力量反應擲骰，否則被撞倒並被帶下山。使用繩索、岩釘或其他攀登裝備的 PC 在此擲骰上具有優勢。失敗的目標被撞下山到遙遠距離，承受 <strong>2d20</strong> 物理傷害，且必須標記 1 點壓力。成功的目標必須標記 1 點壓力。</p><section class=\"secret\" id=\"secret-scxxru7P29oZ1dt8\"><p><em>PC 如何試圖撐過雪崩？當同伴沿山坡滾落時，角色採取什麼方法尋找彼此？</em></p></section>"
+            }
+          }
+        },
+        "cIAMenvMXHPTpOFn": {
+          "name": "刻印符印",
+          "description": "<p>山坡上刻有大型標記與雕紋。具備相關背景或經歷的 PC 會辨識出它們是天候魔法，正在增強冰風的威力。成功通過知識擲骰的 PC 可以想起關於符印的資訊、可能與其創造者有關的資訊，以及如何驅散它們的知識。若 PC 大成功，則認出這些符印是山脊出身附魔師創造的風格，且在驅散符印的擲骰上具有優勢。</p><section id=\"secret-5FNK8Z7pIo0nEyCA\" class=\"secret\"><p><em>是誰布下這道附魔？他們在附近嗎？為何他們想讓天候更加嚴酷？</em></p></section>"
+        },
+        "K8ld4m5yTA6WZwUs": {
+          "name": "冰寒強風",
+          "description": "<p><em>倒數（循環 4）</em>。當 PC 進入山口時，啟動倒數。倒數觸發時，所有穿越山口的角色都必須成功通過力量反應擲骰，否則標記 1 點壓力。穿著適合極寒衣物的 PC 在這些擲骰上具有優勢。</p><section class=\"secret\" id=\"secret-FsJMzj3ZZuf134s2\"><p><em>PC 身體的哪些部位最先麻木？他們如何在前進時保暖？</em></p></section>",
+          "actions": {
+            "kDV2h9DhO6fEDcjl": {
+              "name": "反應擲骰",
+              "description": "<p>所有穿越山口的角色都必須成功通過力量反應擲骰，否則標記 1 點壓力。穿著適合極寒衣物的 PC 在這些擲骰上具有優勢。</p><section class=\"secret\" id=\"secret-nEZRdWaqMAIUoQG0\"><p><em>PC 身體的哪些部位最先麻木？他們如何在前進時保暖？</em></p></section>"
+            },
+            "yJj6IsNNTEyKndvO": {
+              "name": "啟動倒數",
+              "description": "<p><em>倒數（循環 4）</em>。當 PC 進入山口時，啟動倒數。</p>"
+            }
+          }
+        },
+        "hkZVEduCWJFR0h2S": {
+          "name": "猛禽巢",
+          "description": "<p>當 PC 進入猛禽的獵場時，兩隻 @UUID[Compendium.daggerheart.adversaries.Actor.OMQ0v6PE8s1mSU0K]{巨鷹} 出現在所選 PC 的非常遙遠距離內，並將 PC 視為可能的獵物。</p><section id=\"secret-aU19zKlmhVBdS2oF\" class=\"secret\"><p><em>這些鷹上一次找到獵物是多久以前？牠們巢裡有蛋，還是有尚未長羽的幼鳥？</em></p></section>",
+          "actions": {
+            "88MyOC3IRcct6VLk": {
+              "name": "召喚"
+            }
+          }
+        }
+      }
+    },
+    "h3KyRL7AshhLAmcH": {
+      "name": "死靈法師骨庫",
+      "description": "<p>一座塵封墓穴，內有圖書室、曲折走廊與大量石棺，並濺滿命途多舛入侵者的鮮血。</p>",
+      "impulses": "迷惑闖入者、鑽研最好埋藏的秘密、顯現不死、釋放不死生物浪潮",
+      "potentialAdversaries": {
+        "eYaDM6WMAmdzysKZ": {
+          "label": "大死靈法師軍勢"
+        }
+      },
+      "items": {
+        "mnpqMpYCjdlwtvBp": {
+          "name": "死亡靈光",
+          "description": "<p>每個場景一次，擲一顆 <strong>d4</strong>。死靈法師遙遠距離內的每個不死生物，可以清除等同擲骰結果的 HP 與壓力。不死生物可以自行決定該數字如何分配在 HP 與壓力之間。</p><section id=\"secret-LzevSyHyOxNxLwwh\" class=\"secret\"><p><em>它們重獲的活力如何顯現？它們看起來更像活物，還是矛盾地更加腐朽卻精力充沛？</em></p></section>",
+          "actions": {
+            "UWCibXbQZG22PJ3l": {
+              "name": "擲 d4",
+              "description": "<p>每個場景一次，擲一顆 <strong>d4</strong>。死靈法師遙遠距離內的每個不死生物，可以清除等同擲骰結果的 HP 與壓力。不死生物可以自行決定該數字如何分配在 HP 與壓力之間。</p><section class=\"secret\" id=\"secret-frj3OBrXCjpKtWSg\"><p><em>它們重獲的活力如何顯現？它們看起來更像活物，還是矛盾地更加腐朽卻精力充沛？</em></p></section>"
+            }
+          }
+        },
+        "Egi337jsYlldHzEH": {
+          "name": "百年知識",
+          "description": "<p>PC 可以調查圖書室與實驗室，並進行知識擲骰，以得知與奧祕、本地歷史，以及死靈法師計畫相關的資訊。</p><section id=\"secret-HAWRKErLm6NSqzHc\" class=\"secret\"><p><em>這些典籍叫什麼名字？死靈法師正在進行什麼計畫，而那透露了其計畫的哪些訊息？</em></p></section>"
+        },
+        "SJo1Pw0fE4vKnisr": {
+          "name": "生者勿近",
+          "description": "<p>清除 HP 的特性或行動需要消耗 1 點希望才能使用。若其原本已需消耗希望，PC 必須額外消耗 1 點希望。</p><section class=\"secret\" id=\"secret-kxbv8Ju7dkBJnduH\"><p><em>在一個如此違逆生命的地方試圖治療，是什麼感覺？</em></p></section>",
+          "actions": {
+            "jVY198vniaTSlgsX": {
+              "name": "失去希望",
+              "description": "<p>清除 HP 的特性或行動需要消耗 1 點希望才能使用。若其原本已需消耗希望，PC 必須額外消耗 1 點希望。</p><section class=\"secret\" id=\"secret-Ls4rMO6N9zzuR2Ib\"><p><em>在一個如此違逆生命的地方試圖治療，是什麼感覺？</em></p></section>"
+            }
+          }
+        },
+        "asSGMUdf4gG4PO8F": {
+          "name": "骸骨爆裂",
+          "description": "<p>此環境中你選擇的一點靠近距離內的所有目標，都必須成功通過敏捷反應擲骰，否則因骨骸彈片承受 <strong>4d8+8</strong> 物理傷害；骨庫的一部分會在他們周遭爆裂。</p><section id=\"secret-b6zF5gClmMcrmeVT\" class=\"secret\"><p><em>哪座古老骸骨建築被摧毀？哪些骨頭卡進了你的護甲？</em></p></section>",
+          "actions": {
+            "M1mOwi4Limw2hRwL": {
+              "name": "反應擲骰",
+              "description": "<p>此環境中你選擇的一點靠近距離內的所有目標，都必須成功通過敏捷反應擲骰，否則因骨骸彈片承受 <strong>4d8+8</strong> 物理傷害；骨庫的一部分會在他們周遭爆裂。</p><section id=\"secret-xjKFOtdFFWAgx2Cv\" class=\"secret\"><p><em>哪座古老骸骨建築被摧毀？哪些骨頭卡進了你的護甲？</em></p></section>"
+            }
+          }
+        },
+        "chJRXNg5zyTGbcG5": {
+          "name": "他們源源不絕！",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，召喚 [[/r 1d6]] 個 @UUID[Compendium.daggerheart.adversaries.Actor.gP3fWTLzSFnpA8EJ]{腐爛殭屍}、兩個 @UUID[Compendium.daggerheart.adversaries.Actor.CP6iRfHdyFWniTHY]{完美化殭屍}，或一個 @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp]{殭屍軍團}；其出現在所選 PC 的靠近距離內。</p><section class=\"secret\" id=\"secret-O5DKa2eIgNp51OVK\"><p><em>這些人在成為死靈法師的棋子之前是誰？英雄還能看見那些人生留下的哪些殘痕？</em></p></section>",
+          "actions": {
+            "hFeTdiHWeCYkb8Hg": {
+              "name": "消耗恐懼",
+              "description": "<p><strong>消耗 1 點恐懼</strong>，召喚 [[/r 1d6]] 個 @UUID[Compendium.daggerheart.adversaries.Actor.gP3fWTLzSFnpA8EJ]{腐爛殭屍}、兩個 @UUID[Compendium.daggerheart.adversaries.Actor.CP6iRfHdyFWniTHY]{完美化殭屍}，或一個 @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp]{殭屍軍團}；其出現在所選 PC 的靠近距離內。</p><section class=\"secret\" id=\"secret-Du2785Ih29RVrHpG\"><p><em>這些人在成為死靈法師的棋子之前是誰？英雄還能看見那些人生留下的哪些殘痕？</em></p></section>"
+            }
+          }
+        }
+      }
+    },
+    "YezryR32uo39xRxW": {
+      "name": "前哨鎮",
+      "description": "<p>一座位於國家或地區邊境的小鎮，鄰近地城、陵墓或其他冒險目的地。</p>",
+      "impulses": "把絕望者推向必然厄運、從破爛希望中牟利",
+      "potentialAdversaries": {
+        "yZr3dTicergVkU0d": {
+          "label": "鋸齒刀盜匪"
+        },
+        "KZSZadT58Pd1kaDH": {
+          "label": "其他"
+        }
+      },
+      "items": {
+        "uxu8YrvYVxP3Qc2y": {
+          "name": "要是你的店出了什麼事就太可惜了",
+          "description": "<p>PC 們目睹本地犯罪首腦的手下向一間雜貨店勒索保護費。</p><section id=\"secret-QbURC6tIeF3hLLT6\" class=\"secret\"><p><em>如果 PC 介入，會引發什麼麻煩？</em></p></section>"
+        },
+        "cPozA1iT4NLwsWqB": {
+          "name": "競爭隊伍",
+          "description": "<p>另一支冒險隊伍也在這裡，尋找與 PC 們相同的寶藏或線索。</p><section id=\"secret-1CvOSOAzIzFqPzXt\" class=\"secret\"><p><em>哪名 PC 與競爭隊伍的一名成員有所關聯？他們會先接近該 PC，還是等 PC 先採取行動？</em></p></section>"
+        },
+        "whN2Ztn2wMqD7uW3": {
+          "name": "謠言四起",
+          "description": "<p>閒言碎語是這片領域中傳播最快的貨幣。PC 可以進行風度擲骰來打聽重大事件。根據擲骰結果，他們獲知的內容如下：</p><ul><li><p><strong>大成功：</strong>得知兩件重大事件。PC 可以針對其中一則謠言提出一個追問，並得到真實（即使未必完整）的答案。</p></li><li><p><strong>希望成功：</strong>得知兩件事件，其中至少一件與該角色的背景相關。</p></li><li><p><strong>恐懼成功：</strong>得知一則與該角色背景相關、令人不安的謠言。</p></li><li><p><strong>任何失敗：</strong>當地人對他們的打聽反應不佳。PC 必須標記 1 點壓力，才能得知一則相關謠言。</p></li></ul><section id=\"secret-IRa0gzmTR2psynpd\" class=\"secret\"><p><em>PC 們有什麼消息可以傳給好奇的旅人？當地人如何看待這些事件？</em></p></section>"
+        },
+        "nhf2TK7HSkuAgIi8": {
+          "name": "斷指南針協會",
+          "description": "<p>一個冒險者協會在此設有分會，英雄們在這裡互相吹噓、交換謠言，為想像中的成功舉杯，並密謀削弱競爭對手。</p><section id=\"secret-dqbYBpMMEMIe3Woh\" class=\"secret\"><p><em>這裡的冒險者會誇口哪些事？你覺得哪些是真的？</em></p></section>"
+        },
+        "21tdueq5Wgvj3vG4": {
+          "name": "錯誤地點，錯誤時間",
+          "description": "<p>在夜裡，或當隊伍獨自在後巷時，你可以<strong>消耗 1 點恐懼</strong>來引入一群試圖搶劫他們的竊賊。這些竊賊出現在一名指定 PC 靠近距離內，包含一名 @UUID[Compendium.daggerheart.adversaries.Actor.CBKixLH3yhivZZuL]{鋸齒刀碎膝者}、數量等同 PC 人數的 @UUID[Compendium.daggerheart.adversaries.Actor.C0OMQqV7pN6t7ouR]{鋸齒刀跟班}，以及一名 @UUID[Compendium.daggerheart.adversaries.Actor.aTljstqteGoLpCBq]{鋸齒刀副官}。若隊伍人數較多，加入一名 @UUID[Compendium.daggerheart.adversaries.Actor.MbBPIOxaxXYNApXz]{鋸齒刀咒師}或 @UUID[Compendium.daggerheart.adversaries.Actor.1zuyof1XuIfi3aMG]{鋸齒刀狙擊手}。</p><section class=\"secret\" id=\"secret-5MEuvRtxMnpLEwAA\"><p><em>哪些細節讓隊伍看出，這些人是絕望的前冒險者？</em></p></section>",
+          "actions": {
+            "UBHQzK5D6Dn5QuPc": {
+              "name": "消耗恐懼",
+              "description": "<p>在夜裡，或當隊伍獨自在後巷時，你可以<strong>消耗 1 點恐懼</strong>來引入一群試圖搶劫他們的竊賊。這些竊賊出現在一名指定 PC 靠近距離內，包含一名 @UUID[Compendium.daggerheart.adversaries.Actor.CBKixLH3yhivZZuL]{鋸齒刀碎膝者}、數量等同 PC 人數的 @UUID[Compendium.daggerheart.adversaries.Actor.C0OMQqV7pN6t7ouR]{鋸齒刀跟班}，以及一名 @UUID[Compendium.daggerheart.adversaries.Actor.aTljstqteGoLpCBq]{鋸齒刀副官}。</p><section id=\"secret-8U6iwKGNeWQ27x1A\" class=\"secret\"><p>若隊伍人數較多，加入一名 @UUID[Compendium.daggerheart.adversaries.Actor.MbBPIOxaxXYNApXz]{鋸齒刀咒師}或 @UUID[Compendium.daggerheart.adversaries.Actor.1zuyof1XuIfi3aMG]{鋸齒刀狙擊手}。</p><p><em>哪些細節讓隊伍看出，這些人是絕望的前冒險者？</em></p></section>"
+            }
+          }
+        }
+      }
+    },
+    "EWD3ZsLoK6VMVOf7": {
+      "name": "會戰",
+      "description": "<p>兩大群武裝戰鬥者之間的大規模戰鬥。</p>",
+      "impulses": "奪取人民、土地與財富，為貪婪與榮耀流血",
+      "potentialAdversaries": {
+        "tGf8mFL6DiGaOzxS": {
+          "label": "傭兵"
+        },
+        "E13BxwBg4sKl01IR": {
+          "label": "貴族軍勢"
+        }
+      },
+      "items": {
+        "HG9GwIZoCDcqOEOc": {
+          "name": "會戰",
+          "description": "<p>在激烈戰鬥中穿越戰場極度危險。PC 必須在敏捷擲骰中成功才能移動，且成功時最多只能移動到靠近距離。若有敵手位於其近接距離內，該 PC 必須標記 1 點壓力，才能進行敏捷擲骰來移動。</p><section id=\"secret-c0pwA8OrITyfhrCX\" class=\"secret\"><p><em>戰鬥者會把你誤認為敵人，還是視你為闖入者？你能在混戰中分辨敵友嗎？</em></p></section>"
+        },
+        "fnvOiHKsd34EaLqG": {
+          "name": "夷平劫掠",
+          "description": "<p>攻擊方透過放火、偷走貴重資產、綁架重要人物，或殺害民眾來升高局勢。</p><section id=\"secret-5JBRdq8QJcmurvLp\" class=\"secret\"><p><em>這裡有什麼貴重之物？誰最脆弱？</em></p></section>"
+        },
+        "ZAIvH5CfhehW48EY": {
+          "name": "援軍",
+          "description": "<p>召喚一名 @UUID[Compendium.daggerheart.adversaries.Actor.7ai2opemrclQe3VF]{王國騎士}、數量等同 PC 人數的位階 3 爪牙，以及兩名你選擇的敵手，作為援軍出現在一名指定 PC 的遙遠距離內。王國騎士立即獲得聚焦。</p><section id=\"secret-ZNhg3daBKekzABSQ\" class=\"secret\"><p><em>他們首先鎖定誰？他們採取什麼陣形？</em></p></section>"
+        },
+        "r9kkodHghWm01mje": {
+          "name": "戰爭魔法",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，一方的法師使用大規模毀滅魔法。選擇該法師非常遙遠距離內的戰場上一點。該點靠近距離內的所有目標都必須進行敏捷反應擲骰。失敗的目標承受 <strong>3d12+8</strong> 魔法傷害，且必須標記 1 點壓力。</p><section id=\"secret-PpyF0dXMEudYnFqh\" class=\"secret\"><p><em>這次攻擊呈現什麼形式：火球、酸雨，還是一陣刀刃風暴？這次攻擊打算達成什麼戰術目標？接下來會發生什麼？</em></p></section>",
+          "actions": {
+            "1giAFbu3tGqXwi8g": {
+              "name": "反應擲骰",
+              "description": "<p><strong>消耗 1 點恐懼</strong>，一方的法師使用大規模毀滅魔法。選擇該法師非常遙遠距離內的戰場上一點。該點靠近距離內的所有目標都必須進行敏捷反應擲骰。失敗的目標承受 <strong>3d12+8</strong> 魔法傷害，且必須標記 1 點壓力。</p><section id=\"secret-jbI9lwrzP59CTRUt\" class=\"secret\"><p><em>這次攻擊呈現什麼形式：火球、酸雨，還是一陣刀刃風暴？這次攻擊打算達成什麼戰術目標？接下來會發生什麼？</em></p></section>"
+            }
+          }
+        }
+      }
+    },
+    "t4cdqTfzcqP3H1vJ": {
+      "name": "湍急河流",
+      "description": "<p>一條沒有橋可通行的湍急河流，水深足以沖走大多數人。</p>",
+      "impulses": "阻擋渡河、帶走準備不足者、分割土地",
+      "potentialAdversaries": {
+        "UUdCj6oiRrJ4QWWD": {
+          "label": "野獸"
+        },
+        "IOPWkNbGuLvPgnSy": {
+          "label": "鋸齒刀盜匪"
+        }
+      },
+      "items": {
+        "4ILX7BCinmsGqrJM": {
+          "name": "危險渡河",
+          "description": "<p>渡河需要隊伍完成一個<em>進展倒數（4）</em>。</p><section class=\"secret\" id=\"secret-l7tHfgFFOGdvlnll\"><p>擲出恐懼失敗的 PC 會立即成為「暗流」動作的目標，且不需要為該特性消耗恐懼。</p></section><p></p><section class=\"secret\" id=\"secret-VF0r7nXxQlmuwMpj\"><p><em>PC 中是否有人曾經涉渡過這樣的河流？他們之中有人害怕溺水嗎？</em></p></section>",
+          "actions": {
+            "91HPIEEcVKPQ5qqn": {
+              "name": "開始倒數",
+              "description": "<p>渡河需要隊伍完成一個<em>進展倒數（4）</em>。</p><section class=\"secret\" id=\"secret-aKJuTbAZaPUFxoiE\"><p>擲出恐懼失敗的 PC 會立即成為「暗流」動作的目標，且不需要為該特性消耗恐懼。</p></section><p></p><section class=\"secret\" id=\"secret-GSYTFIq8J3k2a4Ww\"><p><em>PC 中是否有人曾經涉渡過這樣的河流？他們之中有人害怕溺水嗎？</em></p></section>"
+            }
+          }
+        },
+        "SDTS3LOPMVJOt1S1": {
+          "name": "耐心獵手",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，在一名指定 PC 靠近距離內召喚一條 @UUID[Compendium.daggerheart.adversaries.Actor.8KWVLWXFhlY2kYx0]{玻璃蛇}。該蛇出現在河中或河邊，並立即獲得聚焦，以使用其「旋身蛇擊」動作。</p><section class=\"secret\" id=\"secret-F8zsJQg3xWOPpH5v\"><p><em>這隻野獸的巢穴中藏有什麼寶物？已有哪些旅人成為這名掠食者的受害者？</em></p></section>",
+          "actions": {
+            "uY9HMKE4Q5g7bRKg": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "WsNoSwwtv0r80BMj": {
+          "name": "暗流",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，讓一名 PC 被暗流捲住。該 PC 必須進行敏捷反應擲骰。失敗時，他們承受 <strong>1d6+1</strong> 物理傷害，並沿河被沖走靠近距離，且在離開河流前陷入脆弱。成功時，他們必須標記 1 點壓力。</p><section id=\"secret-H6i1kuyHdtq9Eqgw\" class=\"secret\"><p><em>河床底部散落著什麼小飾品與雜物？這些河中是否有掠食者游弋？</em></p></section>",
+          "actions": {
+            "f2e3gbhzD7z8BdCc": {
+              "name": "反應擲骰",
+              "description": "<p><strong>消耗 1 點恐懼</strong>，讓一名 PC 被暗流捲住。該 PC 必須進行敏捷反應擲骰。失敗時，他們承受 <strong>1d6+1</strong> 物理傷害，並沿河被沖走靠近距離，且在離開河流前陷入脆弱。成功時，他們必須標記 1 點壓力。</p><section class=\"secret\" id=\"secret-FmZbu6m2gtachqyE\"><p><em>河床底部散落著什麼小飾品與雜物？這些河中是否有掠食者游弋？</em></p></section>"
+            }
+          },
+          "effects": {
+            "T0ouSQyR8cVpAn79": {
+              "name": "暗流",
+              "description": "<p><em>在離開河流前陷入脆弱。</em></p>"
+            }
+          }
+        }
+      }
+    }
+  },
+  "folders": {
+    "Tier 1": "位階 1",
+    "Tier 2": "位階 2",
+    "Tier 3": "位階 3",
+    "Tier 4": "位階 4"
+  }
+}

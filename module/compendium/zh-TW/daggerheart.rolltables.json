@@ -1,0 +1,30 @@
+{
+  "label": "擲骰表",
+  "entries": {
+    "S61Shlt2I5CbLRjz": {
+      "name": "戰利品",
+      "results": {}
+    },
+    "tF04P02yVN1YDVel": {
+      "name": "消耗品",
+      "results": {}
+    },
+    "I5L1dlgxXTNrCCkL": {
+      "name": "隨機目標表",
+      "results": {
+        "4USCNNavzVvBqldn": "<p>阻止一場魔法儀式、法律典禮，或有時限的法術。</p>",
+        "AbNgD5GCbWuui9oP": "<p>摧毀一件建築構件、一座雕像、一處神龕或一件武器。</p>",
+        "beDIxxPyCCVa8nlE": "<p>在目標身上植入證據或追蹤裝置。</p>",
+        "bTkZgxqEr4lNxzeK": "<p>啟動一件魔法裝置。</p>",
+        "C70V6prVmZd5VRV8": "<p>在另一個團體抵達前，確保特定地點的安全。</p>",
+        "FxYpST4nQUTBp1mN": "<p>俘虜一名或多名對手。</p>",
+        "gwZnWTauHsbb6rsr": "<p>守住防線：阻止敵人抵達特定區域或群體。</p>",
+        "i02rh05CvhHlKJCN": "<p>騷擾對手，以消耗其資源或牽制他們。</p>",
+        "LDuVbmdvhJiEOe7U": "<p>取得（獲得或偷走）一件或多件重要物品。</p>",
+        "MHgv8dlrwA3ZmBKq": "<p>把對手逼入角落或伏擊點。</p>",
+        "T39LgOL1cw5AIY59": "<p>陷害一名角色，或玷污其名聲。</p>",
+        "TCrdyh3qhl2vtQxO": "<p>調查一個情況，以確認或否定既有資訊。</p>"
+      }
+    }
+  }
+}

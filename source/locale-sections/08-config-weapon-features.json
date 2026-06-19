@@ -1,0 +1,518 @@
+{
+  "DAGGERHEART": {
+    "CONFIG": {
+      "WeaponFeature": {
+        "barrier": {
+          "name": "屏障",
+          "description": "護甲值獲得「武器位階 + 1」加值；閃避 -1",
+          "effects": {
+            "barrier": {
+              "name": "屏障",
+              "description": "護甲值獲得「武器位階 + 1」加值；閃避 -1"
+            }
+          }
+        },
+        "bonded": {
+          "name": "羈絆",
+          "description": "傷害擲骰獲得等同你等級的加值。",
+          "effects": {
+            "damage": {
+              "name": "武器羈絆",
+              "description": "傷害擲骰獲得等同你等級的加值。"
+            }
+          }
+        },
+        "bouncing": {
+          "name": "彈跳",
+          "description": "標記 1 點或更多壓力，以命中攻擊距離內等同該數量的目標。",
+          "actions": {
+            "bounce": {
+              "name": "彈跳",
+              "description": "標記 1 點或更多壓力，以命中攻擊距離內等同該數量的目標。"
+            }
+          }
+        },
+        "brave": {
+          "name": "勇敢",
+          "description": "閃避 -1；致命傷害門檻 + 武器位階",
+          "effects": {
+            "brave": {
+              "name": "勇敢",
+              "description": "閃避 -1；致命傷害門檻 + 武器位階"
+            }
+          }
+        },
+        "brutal": {
+          "name": "殘暴",
+          "description": "當你在傷害骰上擲出最大值時，額外擲一顆傷害骰。",
+          "actions": {
+            "addDamage": {
+              "name": "殘暴",
+              "description": "當你在傷害骰上擲出最大值時，額外擲一顆傷害骰。"
+            }
+          }
+        },
+        "burning": {
+          "name": "灼燒",
+          "description": "當你在傷害骰上擲出 6 時，目標必須標記 1 壓力。",
+          "actions": {
+            "burn": {
+              "name": "灼燒",
+              "description": "當你在傷害骰上擲出 6 時，目標必須標記 1 壓力。"
+            }
+          }
+        },
+        "charged": {
+          "name": "蓄能",
+          "description": "標記 1 壓力，使你的一次主武器攻擊熟練獲得 +1 加值。",
+          "actions": {
+            "markStress": {
+              "name": "蓄能",
+              "description": "標記 1 壓力，使你的一次主武器攻擊熟練獲得 +1 加值。"
+            }
+          },
+          "effects": {
+            "charged": {
+              "name": "蓄能",
+              "description": "你的一次主武器攻擊熟練獲得 +1 加值。"
+            }
+          }
+        },
+        "concussive": {
+          "name": "震盪",
+          "description": "攻擊成功時，你可以花費 1 希望，將目標擊退到遙遙遠。",
+          "actions": {
+            "attack": {
+              "name": "震盪",
+              "description": "攻擊成功時，你可以花費 1 希望，將目標擊退到遙遙遠。"
+            }
+          }
+        },
+        "cumbersome": {
+          "name": "笨重",
+          "description": "靈巧 -1",
+          "effects": {
+            "cumbersome": {
+              "name": "笨重",
+              "description": "靈巧 -1"
+            }
+          }
+        },
+        "deadly": {
+          "name": "致命",
+          "description": "當你造成致命傷害時，目標必須額外標記 1 HP。",
+          "actions": {
+            "extraDamage": {
+              "name": "致命",
+              "description": "當你造成致命傷害時，目標必須額外標記 1 HP。"
+            }
+          }
+        },
+        "deflecting": {
+          "name": "偏斜",
+          "description": "當你受到攻擊時，你可以標記一個護甲格，使你對抗該攻擊的閃避獲得等同護甲值的加值。",
+          "actions": {
+            "deflect": {
+              "name": "偏斜",
+              "description": "當你受到攻擊時，你可以標記一個護甲格，使你對抗該攻擊的閃避獲得等同護甲值的加值。"
+            }
+          },
+          "effects": {
+            "deflecting": {
+              "name": "偏斜",
+              "description": "對抗該攻擊時，閃避獲得等同護甲值的加值"
+            }
+          }
+        },
+        "destructive": {
+          "name": "破壞",
+          "description": "敏捷 -1；攻擊成功時，非常靠靠近內的所有敵手必須標記 1 壓力。",
+          "actions": {
+            "attack": {
+              "name": "破壞",
+              "description": "攻擊成功時，非常靠靠近內的所有敵手必須標記 1 壓力。"
+            }
+          },
+          "effects": {
+            "agility": {
+              "name": "破壞",
+              "description": "敏捷 -1"
+            }
+          }
+        },
+        "devastating": {
+          "name": "毀滅",
+          "description": "進行攻擊擲骰前，你可以標記 1 壓力，改用 d20 作為傷害骰。",
+          "actions": {
+            "devastate": {
+              "name": "毀滅",
+              "description": "進行攻擊擲骰前，你可以標記 1 壓力，改用 d20 作為傷害骰。"
+            }
+          }
+        },
+        "doubleDuty": {
+          "name": "雙重用途",
+          "description": "護甲值 +1；近接距離內主武器傷害 +1",
+          "effects": {
+            "doubleDuty": {
+              "name": "雙重用途",
+              "description": "護甲值 +1；近接距離內主武器傷害 +1"
+            }
+          }
+        },
+        "doubledUp": {
+          "name": "雙擊",
+          "description": "當你使用主武器攻擊時，可以對近接距離內另一個目標造成傷害。",
+          "actions": {
+            "doubleUp": {
+              "name": "雙擊",
+              "description": "當你使用主武器攻擊時，可以對近接距離內另一個目標造成傷害。"
+            }
+          }
+        },
+        "dueling": {
+          "name": "決鬥",
+          "description": "當目標靠靠近內沒有其他生物時，你對其進行的攻擊擲骰具有優勢。",
+          "actions": {
+            "duel": {
+              "name": "決鬥",
+              "description": "當目標靠靠近內沒有其他生物時，你對其進行的攻擊擲骰具有優勢。"
+            }
+          }
+        },
+        "eruptive": {
+          "name": "迸發",
+          "description": "對近接距離內目標攻擊成功時，非常靠靠近內的所有其他敵手必須通過反應擲骰（14），否則承受一半傷害。",
+          "actions": {
+            "erupt": {
+              "name": "迸發",
+              "description": "對近接距離內目標攻擊成功時，非常靠靠近內的所有其他敵手必須通過反應擲骰（14），否則承受一半傷害。"
+            }
+          }
+        },
+        "grappling": {
+          "name": "擒抱",
+          "description": "攻擊成功時，你可以花費 1 希望，使目標被縛，或將其拉入你的近接距離。",
+          "actions": {
+            "grapple": {
+              "name": "擒抱",
+              "description": "攻擊成功時，你可以花費 1 希望，使目標被縛，或將其拉入你的近接距離。"
+            }
+          }
+        },
+        "greedy": {
+          "name": "貪婪",
+          "description": "花費一把金幣，使你的一次傷害擲骰熟練獲得 +1 加值。",
+          "actions": {
+            "greed": {
+              "name": "貪婪",
+              "description": "花費一把金幣，使你的一次傷害擲骰熟練獲得 +1 加值。"
+            }
+          }
+        },
+        "healing": {
+          "name": "治療",
+          "description": "休整期間，自動清除 1 生命點。",
+          "actions": {
+            "heal": {
+              "name": "治療",
+              "description": "休整期間，自動清除 1 生命點。"
+            }
+          }
+        },
+        "heavy": {
+          "name": "沉重",
+          "description": "閃避 -1",
+          "effects": {
+            "heavy": {
+              "name": "沉重",
+              "description": "閃避 -1"
+            }
+          }
+        },
+        "hooked": {
+          "name": "勾拉",
+          "description": "攻擊成功時，你可以將目標拉入近接距離。",
+          "actions": {
+            "hook": {
+              "name": "勾拉",
+              "description": "攻擊成功時，你可以將目標拉入近接距離。"
+            }
+          }
+        },
+        "hot": {
+          "name": "熾熱",
+          "description": "此武器能切穿固體材料。",
+          "actions": {
+            "hot": {
+              "name": "熾熱",
+              "description": "此武器能切穿固體材料。"
+            }
+          }
+        },
+        "invigorating": {
+          "name": "振奮",
+          "description": "攻擊成功時，擲 1d4。若結果為 4，清除 1 壓力。",
+          "actions": {
+            "invigorate": {
+              "name": "振奮",
+              "description": "攻擊成功時，擲 1d4。若結果為 4，清除 1 壓力。"
+            }
+          }
+        },
+        "lifestealing": {
+          "name": "竊命",
+          "description": "攻擊成功時，擲 1d6。若結果為 6，清除 1 生命點或 1 壓力。",
+          "actions": {
+            "lifesteal": {
+              "name": "竊命",
+              "description": "攻擊成功時，擲 1d6。若結果為 6，清除 1 生命點或 1 壓力。"
+            }
+          }
+        },
+        "lockedOn": {
+          "name": "鎖定",
+          "description": "攻擊成功時，你下一次用主武器攻擊同一目標會自動成功。",
+          "actions": {
+            "lockOn": {
+              "name": "鎖定",
+              "description": "攻擊成功時，你下一次用主武器攻擊同一目標會自動成功。"
+            }
+          }
+        },
+        "long": {
+          "name": "長距",
+          "description": "此武器的攻擊會以距離內一直線上的所有敵手為目標。",
+          "actions": {
+            "long": {
+              "name": "長距",
+              "description": "此武器的攻擊會以距離內一直線上的所有敵手為目標。"
+            }
+          }
+        },
+        "lucky": {
+          "name": "幸運",
+          "description": "攻擊失敗時，你可以標記 1 壓力，重新擲你的攻擊。",
+          "actions": {
+            "luck": {
+              "name": "幸運",
+              "description": "攻擊失敗時，你可以標記 1 壓力，重新擲你的攻擊。"
+            }
+          }
+        },
+        "massive": {
+          "name": "巨型",
+          "description": "閃避 -1；攻擊成功時，額外擲一顆傷害骰並捨棄最低結果。",
+          "effects": {
+            "massive": {
+              "name": "巨型",
+              "description": "閃避 -1；攻擊成功時，額外擲一顆傷害骰並捨棄最低結果。"
+            }
+          }
+        },
+        "painful": {
+          "name": "痛苦",
+          "description": "每當你攻擊成功時，必須標記 1 壓力。",
+          "actions": {
+            "pain": {
+              "name": "痛苦",
+              "description": "每當你攻擊成功時，必須標記 1 壓力。"
+            }
+          }
+        },
+        "paired": {
+          "name": "成對",
+          "description": "對近接距離內目標造成傷害時，將此副武器的位階 + 1 加到你的主武器傷害。",
+          "actions": {
+            "paired": {
+              "name": "成對",
+              "description": "對近接距離內目標時，將此副武器的位階 + 1 加到你的主武器。"
+            }
+          },
+          "effects": {
+            "paired": {
+              "name": "成對",
+              "description": "對近接距離內目標時，將此副武器的位階 + 1 加到你的主武器。"
+            }
+          }
+        },
+        "parry": {
+          "name": "格擋",
+          "description": "當你受到攻擊時，擲此武器的傷害骰。若攻擊者的任何傷害骰與你的骰子擲出相同數值，在計算你承受的總傷害前，從攻擊者的傷害骰中捨棄相同結果。",
+          "actions": {
+            "parry": {
+              "name": "格擋",
+              "description": "當你受到攻擊時，擲此武器的傷害骰。若攻擊者的任何傷害骰與你的骰子擲出相同數值，在計算你承受的總傷害前，從攻擊者的傷害骰中捨棄相同結果。"
+            }
+          }
+        },
+        "persuasive": {
+          "name": "善辯",
+          "description": "進行風度擲骰前，你可以標記 1 壓力，使結果獲得 +2 加值。",
+          "actions": {
+            "persuade": {
+              "name": "說服",
+              "description": "進行風度擲骰前，你可以標記 1 壓力，使結果獲得 +2 加值。"
+            }
+          },
+          "effects": {
+            "persuasive": {
+              "name": "善辯",
+              "description": "風度擲骰獲得 +2 加值"
+            }
+          }
+        },
+        "pompous": {
+          "name": "傲慢",
+          "description": "你的風度必須為 0 或更低，才能使用此武器。",
+          "actions": {
+            "pompous": {
+              "name": "傲慢",
+              "description": "你的風度必須為 0 或更低，才能使用此武器。"
+            }
+          }
+        },
+        "powerful": {
+          "name": "強力",
+          "description": "攻擊成功時，額外擲一顆傷害骰並捨棄最低結果。",
+          "effects": {
+            "powerful": {
+              "name": "強力",
+              "description": "攻擊成功時，額外擲一顆傷害骰並捨棄最低結果。"
+            }
+          }
+        },
+        "protective": {
+          "name": "防護",
+          "description": "將此物品的位階加到你的護甲值。",
+          "effects": {
+            "protective": {
+              "name": "防護",
+              "description": "將此物品的位階加到你的護甲值。"
+            }
+          }
+        },
+        "quick": {
+          "name": "迅捷",
+          "description": "當你進行攻擊時，可以標記 1 壓力，以距離內另一個生物為目標。",
+          "actions": {
+            "quick": {
+              "name": "迅捷",
+              "description": "當你進行攻擊時，可以標記 1 壓力，以距離內另一個生物為目標。"
+            }
+          }
+        },
+        "reliable": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1",
+          "effects": {
+            "reliable": {
+              "name": "可靠",
+              "description": "攻擊擲骰 +1"
+            }
+          }
+        },
+        "reloading": {
+          "name": "裝填",
+          "description": "攻擊後，擲 1d6。若結果為 1，你必須標記 1 壓力重新裝填此武器，才能再次開火。",
+          "actions": {
+            "reload": {
+              "name": "裝填",
+              "description": "攻擊後，擲 1d6。若結果為 1，你必須標記 1 壓力重新裝填此武器，才能再次開火。"
+            }
+          }
+        },
+        "retractable": {
+          "name": "可收縮",
+          "description": "刀刃可藏入柄中以避免被發現。",
+          "actions": {
+            "retract": {
+              "name": "收縮",
+              "description": "刀刃可藏入柄中以避免被發現。"
+            }
+          }
+        },
+        "returning": {
+          "name": "回返",
+          "description": "此武器在其距離內被投擲時，會在攻擊後立刻出現在你手中。",
+          "actions": {
+            "return": {
+              "name": "回返",
+              "description": "此武器在其距離內被投擲時，會在攻擊後立刻出現在你手中。"
+            }
+          }
+        },
+        "scary": {
+          "name": "駭人",
+          "description": "攻擊成功時，目標必須標記 1 壓力。",
+          "actions": {
+            "scare": {
+              "name": "驚嚇",
+              "description": "攻擊成功時，目標必須標記 1 壓力。"
+            }
+          }
+        },
+        "selfCorrecting": {
+          "name": "自我修正",
+          "description": "當你在傷害骰上擲出 1 時，改為造成 6 傷害。",
+          "effects": {
+            "selfCorrecting": {
+              "name": "自我修正",
+              "description": "當你在傷害骰上擲出 1 時，改為造成 6 傷害。"
+            }
+          }
+        },
+        "serrated": {
+          "name": "鋸齒",
+          "description": "當你在傷害骰上擲出 1 時，改為造成 8 傷害。",
+          "effects": {
+            "serrated": {
+              "name": "鋸齒",
+              "description": "當你在傷害骰上擲出 1 時，改為造成 8 傷害。"
+            }
+          }
+        },
+        "sharpwing": {
+          "name": "銳翼",
+          "description": "傷害擲骰獲得等同你敏捷的加值。",
+          "effects": {
+            "sharpwing": {
+              "name": "銳翼",
+              "description": "傷害擲骰獲得等同你敏捷的加值。"
+            }
+          }
+        },
+        "sheltering": {
+          "name": "庇護",
+          "description": "當你標記一個護甲格時，會為你與近接距離內所有承受相同傷害的盟友降低傷害。",
+          "actions": {
+            "shelter": {
+              "name": "庇護",
+              "description": "當你標記一個護甲格時，會為你與近接距離內所有承受相同傷害的盟友降低傷害。"
+            }
+          }
+        },
+        "startling": {
+          "name": "驚懾",
+          "description": "標記 1 壓力揮響長鞭，迫使近接距離內所有敵手退到靠靠近。",
+          "actions": {
+            "startle": {
+              "name": "驚懾",
+              "description": "標記 1 壓力揮響長鞭，迫使近接距離內所有敵手退到靠靠近。"
+            }
+          }
+        },
+        "timebending": {
+          "name": "扭曲時間",
+          "description": "你可以在進行攻擊擲骰後，才選擇攻擊目標。",
+          "actions": {
+            "bendTime": {
+              "name": "扭曲時間",
+              "description": "你可以在進行攻擊擲骰後，才選擇攻擊目標。"
+            }
+          }
+        }
+      }
+    }
+  }
+}

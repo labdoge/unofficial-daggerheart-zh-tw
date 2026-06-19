@@ -1,0 +1,400 @@
+{
+  "DAGGERHEART": {
+    "SETTINGS": {
+      "Appearance": {
+        "FIELDS": {
+          "displayFear": {
+            "label": "顯示恐懼"
+          },
+          "displayCountdownUI": {
+            "label": "顯示倒數 UI"
+          },
+          "showGenericStatusEffects": {
+            "label": "顯示 Foundry 狀態效果"
+          },
+          "hideAttribution": {
+            "label": "隱藏來源標註"
+          },
+          "showTokenDistance": {
+            "label": "滑鼠懸停時顯示指示物距離",
+            "choices": {
+              "always": "總是",
+              "encounters": "遭遇中",
+              "never": "永不"
+            }
+          },
+          "expandedTitle": "自動展開描述",
+          "extendCharacterDescriptions": {
+            "label": "角色"
+          },
+          "extendAdversaryDescriptions": {
+            "label": "敵手"
+          },
+          "extendEnvironmentDescriptions": {
+            "label": "環境"
+          },
+          "extendItemDescriptions": {
+            "label": "物品"
+          },
+          "expandRollMessage": {
+            "title": "自動展開訊息區段",
+            "desc": {
+              "label": "描述"
+            },
+            "roll": {
+              "label": "公式"
+            },
+            "damage": {
+              "label": "傷害/治療"
+            },
+            "target": {
+              "label": "目標"
+            }
+          },
+          "useResourcePips": {
+            "label": "以點格顯示資源"
+          }
+        },
+        "fearDisplay": {
+          "token": "指示物",
+          "bar": "資源條",
+          "hide": "潛藏"
+        }
+      },
+      "Automation": {
+        "fear": {
+          "name": "恐懼",
+          "hint": "雙相擲骰結果為恐懼時，自動增加 GM 的恐懼池。"
+        },
+        "FIELDS": {
+          "autoExpireActiveEffects": {
+            "label": "主動效果自動到期",
+            "hint": "設定持續時間的主動效果會在持續時間結束時自動移除"
+          },
+          "damageReductionRulesDefault": {
+            "label": "傷害減免規則預設",
+            "hint": "使用護甲與減免時，預設是否開啟規則"
+          },
+          "defeated": {
+            "enabled": {
+              "label": "啟用"
+            },
+            "overlay": {
+              "label": "覆蓋效果"
+            },
+            "characterDefault": {
+              "label": "角色敗北預設狀態"
+            },
+            "adversaryDefault": {
+              "label": "敵手敗北預設狀態"
+            },
+            "companionDefault": {
+              "label": "夥伴敗北預設狀態"
+            },
+            "deathMove": {
+              "label": "死亡行動"
+            },
+            "dead": {
+              "label": "死亡"
+            },
+            "defeated": {
+              "label": "敗北"
+            },
+            "unconscious": {
+              "label": "昏迷"
+            }
+          },
+          "hopeFear": {
+            "label": "希望 & 恐懼",
+            "gm": {
+              "label": "GM"
+            },
+            "players": {
+              "label": "玩家"
+            }
+          },
+          "vulnerableAutomation": {
+            "label": "脆弱自動化",
+            "hint": "當角色達到最大壓力時，自動套用脆弱狀態"
+          },
+          "countdownAutomation": {
+            "label": "倒數自動化",
+            "hint": "依倒數的推進設定自動推進倒數"
+          },
+          "levelupAuto": {
+            "label": "升級自動化",
+            "hint": "當你完成選擇並結束升級時，數值變更會自動套用到角色。"
+          },
+          "actionPoints": {
+            "label": "行動點",
+            "hint": "戰鬥者輪到自己回合時，自動給予與扣除行動點。"
+          },
+          "hordeDamage": {
+            "label": "自動集群傷害",
+            "hint": "當 HP 達到半數或更低時，自動啟用集群效果以降低傷害。"
+          },
+          "effects": {
+            "rangeDependent": {
+              "label": "效果依距離啟用",
+              "hint": "具有距離依存設定的效果會依距離自動開啟或關閉"
+            }
+          },
+          "resourceScrollTexts": {
+            "label": "顯示資源變化飄字",
+            "hint": "當角色受傷、使用護甲等情況發生時，指示物旁會短暫顯示飄字。"
+          },
+          "roll": {
+            "roll": {
+              "label": "擲骰",
+              "hint": "攻擊、施法等擲骰的自動行為。"
+            },
+            "damage": {
+              "label": "傷害/治療擲骰",
+              "hint": "攻擊/施法後傷害與治療擲骰的自動行為。"
+            },
+            "save": {
+              "label": "反應擲骰",
+              "hint": "需要反應擲骰時的自動行為。執行行動前必須先選取目標"
+            },
+            "damageApply": {
+              "label": "套用傷害/治療",
+              "hint": "自動套用傷害與治療。執行行動前必須先選取目標，且反應擲骰自動化不得為永不。會繞過使用者權限。"
+            },
+            "effect": {
+              "label": "套用效果",
+              "hint": "自動套用效果。執行行動前必須先選取目標，且反應擲骰自動化不得為永不。會繞過使用者權限。"
+            }
+          },
+          "triggers": {
+            "enabled": {
+              "label": "啟用",
+              "hint": "進階自動化，例如為法師的「奇異圖樣」觸發彈出視窗"
+            }
+          },
+          "summaryMessages": {
+            "label": "摘要訊息"
+          }
+        },
+        "defeated": {
+          "title": "敗北處理"
+        },
+        "roll": {
+          "title": "行動"
+        },
+        "trigger": {
+          "title": "觸發器"
+        }
+      },
+      "Metagaming": {
+        "FIELDS": {
+          "hideObserverPermissionInChat": {
+            "label": "向玩家隱藏聊天資訊",
+            "hint": "對敵手攻擊擲骰的命中/未命中等資訊會被隱藏"
+          },
+          "hidePartyStats": {
+            "label": "隱藏隊伍數值",
+            "hint": "隊伍表成員清單中的資源與數值會對下列使用者隱藏，即使該使用者屬於同一隊伍也是如此",
+            "choices": {
+              "never": "永不，總是顯示",
+              "players": "對玩家隱藏",
+              "always": "對所有人隱藏"
+            }
+          }
+        }
+      },
+      "Homebrew": {
+        "newDowntimeMove": "休整行動",
+        "downtimeMove": "休整行動",
+        "armorFeature": "護甲特性",
+        "weaponFeature": "武器特性",
+        "newFeature": "新增物品特性",
+        "downtimeMoves": "休整行動",
+        "itemFeatures": "物品特性",
+        "nrChoices": "# 每次休息行動數",
+        "resetMovesTitle": "重設 {type} 休整行動",
+        "resetItemFeaturesTitle": "重設 {type}",
+        "resetMovesText": "確定要重設嗎？",
+        "deleteItemTitle": "刪除自訂物品",
+        "deleteItemText": "確定要刪除此物品嗎？",
+        "deleteResourceTitle": "刪除自訂資源",
+        "deleteResourceText": "確定要刪除此資源嗎？",
+        "FIELDS": {
+          "maxFear": {
+            "label": "最大恐懼"
+          },
+          "maxHope": {
+            "label": "最大希望"
+          },
+          "traitArray": {
+            "label": "初始屬性調整值"
+          },
+          "maxLoadout": {
+            "label": "配置卡牌上限",
+            "hint": "留空或設為 0 代表無上限"
+          },
+          "resources": {
+            "resources": {
+              "value": {
+                "label": "圖示"
+              },
+              "isIcon": {
+                "label": "Font Awesome 圖示"
+              },
+              "noColorFilter": {
+                "label": "停用色彩濾鏡"
+              }
+            }
+          },
+          "maxDomains": {
+            "label": "職業領域上限",
+            "hint": "可在職業上設定的領域上限"
+          }
+        },
+        "currency": {
+          "title": "貨幣覆寫",
+          "changeIcon": "更換貨幣圖示",
+          "currencyName": "貨幣名稱",
+          "coinName": "錢幣名稱",
+          "handfulName": "「一把」名稱",
+          "iconName": "圖示名稱",
+          "iconNameHint": "圖示來自 Font Awesome",
+          "bagName": "「一袋」名稱",
+          "chestName": "「一箱」名稱"
+        },
+        "domains": {
+          "domainsTitle": "基礎領域",
+          "homebrewDomains": "自訂領域",
+          "newDomain": "新增領域",
+          "newDomainInputTitle": "建立自訂領域",
+          "newDomainInputLabel": "新領域名稱",
+          "newDomainInputHint": "之後不能變更",
+          "editDomain": "啟用領域",
+          "deleteDomain": "刪除領域",
+          "deleteDomainText": "確定要刪除 {name} 領域嗎？它會立刻從此世界中所有目前使用它的角色資料移除。設定集不會被清除。",
+          "duplicateDomain": "已經有相同識別碼的領域。"
+        },
+        "adversaryType": {
+          "title": "自訂敵手類型",
+          "newType": "敵手類型"
+        },
+        "resources": {
+          "typeTitle": "{type} 資源",
+          "filledIcon": "填滿圖示",
+          "emptyIcon": "空白圖示",
+          "resourceIdentifier": "資源識別碼",
+          "setResourceIdentifier": "設定資源識別碼"
+        }
+      },
+      "Keybindings": {
+        "partySheet": {
+          "name": "切換隊伍表",
+          "hint": "開啟或關閉啟用隊伍的表"
+        },
+        "spotlight": {
+          "name": "聚焦戰鬥者",
+          "hint": "將聚焦移到滑鼠懸停或已選取、且存在於啟用遭遇中的指示物"
+        }
+      },
+      "Menu": {
+        "title": "匕首心遊戲設定",
+        "automation": {
+          "name": "自動化設定",
+          "label": "設定自動化",
+          "hint": "自動化資源管理等項目的各種設定"
+        },
+        "metagaming": {
+          "name": "資訊控管設定",
+          "label": "設定資訊控管",
+          "hint": "控制玩家可見資訊流的各種設定"
+        },
+        "homebrew": {
+          "name": "自訂規則設定",
+          "label": "設定自訂規則",
+          "hint": "允許擴充類型或修改遊戲規則的各種設定"
+        },
+        "range": {
+          "name": "距離設定",
+          "label": "設定距離處理",
+          "hint": "用於在匕首心中顯示距離的系統尺規設定"
+        },
+        "appearance": {
+          "label": "外觀設定",
+          "hint": "修改系統各部分的外觀",
+          "duality": "雙相擲骰",
+          "diceSoNice": {
+            "title": "Dice So Nice",
+            "hint": "使用 Dice So Nice 模組時雙相骰的著色。",
+            "foreground": "前景",
+            "background": "背景",
+            "outline": "外框",
+            "edge": "邊緣",
+            "texture": "材質",
+            "colorset": "主題",
+            "material": "材料",
+            "system": "骰子預設",
+            "font": "字型",
+            "critical": "雙相大成功動畫",
+            "muted": "靜音",
+            "diceAppearance": "骰子外觀",
+            "animations": "動畫",
+            "defaultAnimations": "將動畫設為玩家預設",
+            "previewAnimation": "預覽動畫"
+          }
+        },
+        "variantRules": {
+          "title": "變體規則",
+          "label": "變體規則",
+          "hint": "套用匕首心系統的變體規則",
+          "name": "變體規則",
+          "actionTokens": "行動指示物"
+        },
+        "SpotlightRequestQueue": {
+          "name": "聚焦請求佇列",
+          "label": "聚焦請求佇列",
+          "hint": "依照從舊到新的順序排列聚焦請求，使其更有結構"
+        }
+      },
+      "Resources": {
+        "fear": {
+          "name": "恐懼",
+          "hint": "GM 的恐懼池。"
+        }
+      },
+      "VariantRules": {
+        "FIELDS": {
+          "actionTokens": {
+            "enabled": {
+              "label": "啟用"
+            },
+            "tokens": {
+              "label": "指示物"
+            }
+          },
+          "massiveDamage": {
+            "title": "超額傷害",
+            "enabled": {
+              "label": "啟用"
+            }
+          }
+        }
+      },
+      "ResetSettings": {
+        "resetConfirmationTitle": "重設設定",
+        "resetConfirmationText": "確定要重設 {settings} 嗎？"
+      },
+      "Scene": {
+        "FIELDS": {
+          "rangeMeasurement": {
+            "setting": {
+              "label": "設定"
+            }
+          }
+        },
+        "disabledText": "匕首心測量已在系統設定 - 變體規則中停用",
+        "rangeMeasurement": "距離測量",
+        "sceneEnvironments": "場景環境",
+        "dragEnvironmentHere": "將環境拖放至此"
+      }
+    }
+  }
+}

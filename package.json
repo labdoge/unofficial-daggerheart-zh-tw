@@ -1,0 +1,23 @@
+{
+  "name": "unofficial-daggerheart-zh-tw",
+  "version": "0.1.1",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "prepare:compendium": "node scripts/prepare-compendium-translations.mjs",
+    "split:locale": "node scripts/split-locale-sections.mjs",
+    "merge:locale": "node scripts/merge-locale-sections.mjs",
+    "render:review": "node scripts/render-locale-review-prompts.mjs",
+    "apply:review": "node scripts/apply-review-prompt.mjs",
+    "refresh:locale": "node scripts/refresh-locale.mjs",
+    "validate": "node scripts/validate-locale.mjs",
+    "validate:compendium-json": "node scripts/validate-compendium-json.mjs",
+    "apply:compendium-review": "node scripts/apply-compendium-review.mjs",
+    "audit:system": "node scripts/audit-system-update.mjs",
+    "build:dist": "node scripts/build-module.mjs",
+    "build": "node scripts/build-module.mjs --install"
+  },
+  "devDependencies": {
+    "level": "^10.0.0"
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "label": "戰利品",
+  "entries": {
+    "cTYvyaSKBxosM9Y9": {
+      "name": "風刃護符",
+      "description": "<p>你可以將這枚護符附著在一把近接距離的武器上。每次休息三次，你可以啟動護符，並攻擊靠近距離內的一個目標。</p>",
+      "actions": {
+        "nlAfmdgfHTmsOdPb": {
+          "name": "啟動"
+        }
+      }
+    },
+    "MeEg57T6MKpw3sme": {
+      "name": "阿利斯泰爾的火炬",
+      "description": "<p>你可以隨意點燃這支魔法火炬。火焰的光芒照亮的空間遠比應有範圍更大，足以將洞窟照得如白晝般明亮。</p>"
+    },
+    "4STt98biZwjFoKOe": {
+      "name": "奧術斗篷",
+      "description": "<p>具有施法屬性的生物穿戴這件斗篷時，可以隨意調整它的顏色、質地與尺寸。</p>"
+    },
+    "Mn1eo2Mdtu1kzyxB": {
+      "name": "奧術棱鏡",
+      "description": "<p>將這枚棱鏡放在你選擇的位置並啟動它。靠近距離內的所有盟友，其施法擲骰獲得 +1 加值。啟動期間，棱鏡不能被移動。棱鏡停用後，直到你下一次長休前都不能再次啟動。</p>",
+      "actions": {
+        "QgBDJh0laEvOB94w": {
+          "name": "啟動"
+        }
+      },
+      "effects": {
+        "Ee3Z0PnyERiNFgjU": {
+          "name": "奧術棱鏡"
+        }
+      }
+    },
+    "vK6bKyQTT3m8WvMh": {
+      "name": "調諧遺物",
+      "description": "<p>你的本能獲得 +1 加值。你只能攜帶一件遺物。</p>",
+      "effects": {
+        "KmoJVnCQJUGyrZIk": {
+          "name": "調諧遺物",
+          "description": "<p>你的本能獲得 +1 加值。你只能攜帶一件遺物。</p>"
+        }
+      }
+    },
+    "v758j4FwNVAurhYK": {
+      "name": "善變沙袋",
+      "description": "<p>成功進行 <code>[[/dr trait=\"presence\" difficulty=\"10\"]]</code> 後，你可以說服這只小沙袋變得重上許多或輕上許多。此外，成功進行 <code>[[/dr trait=\"finesse\" difficulty=\"10\"]]</code> 後，你可以將少量沙吹到一個目標臉上，使其暫時變為脆弱。</p>",
+      "actions": {
+        "vPXp3uifPTpZxcvt": {
+          "name": "吹沙"
+        }
+      },
+      "effects": {
+        "Ouq3xWzj5rf6olVs": {
+          "name": "善變沙袋"
+        }
+      }
+    },
+    "gFzkUGCjkRJtyoe9": {
+      "name": "同心腰帶",
+      "description": "<p>每場聚會一次，你可以消耗 5 點希望，帶領一次由三名 PC 參與的聯手擲骰，而不是兩名。</p>",
+      "actions": {
+        "SuaYNEUO9U9TIZWb": {
+          "name": "使用"
+        }
+      }
+    },
+    "oMd78vhL2x2NO8Mg": {
+      "name": "血石",
+      "description": "<p>你可以將這顆石頭附著在一把尚未擁有特性的武器上。該武器獲得以下特性。</p><p><strong>殘暴</strong>：當你在傷害骰上擲出最大值時，額外擲一顆傷害骰。</p>"
+    },
+    "m3EpxlDgxn2tCDDR": {
+      "name": "強健遺物",
+      "description": "<p>你的力量獲得 +1 加值。你只能攜帶一件遺物。</p>",
+      "effects": {
+        "ByYXvJNr5YbXqn8I": {
+          "name": "強健遺物",
+          "description": "<p>你的力量獲得 +1 加值。你只能攜帶一件遺物。</p>"
+        }
+      }
+    },
+    "bZyT7Qw7iafswlTY": {
+      "name": "百寶小盒",
+      "description": "<p>每次長休一次，你可以打開這只小盒並擲一顆 [[/r d12]]。結果為 1–6 時，盒中是空的。結果為 7–10 時，盒中有一件隨機普通消耗品。結果為 11–12 時，盒中有兩件隨機普通消耗品。</p>",
+      "actions": {
+        "lt1iEma1OVUNZ77o": {
+          "name": "打開"
+        }
+      }
+    },
+    "tgFFMxpuRSiRrrEB": {
+      "name": "安神吊墜",
+      "description": "<p>當你將標記最後 1 點壓力時，擲一顆 [[/r d6]]。結果為 5 或更高時，不標記該點壓力。</p>",
+      "actions": {
+        "wIlkGuUddWSUp4nN": {
+          "name": "使用"
+        }
+      }
+    },
+    "gsUDP90d4SRtLEUn": {
+      "name": "充能箭袋",
+      "description": "<p>當你以存放在這個箭袋中的箭攻擊成功時，該次傷害擲骰獲得等同於你目前位階的加值。</p>",
+      "effects": {
+        "0zebbOsyjkm9IqE6": {
+          "name": "充能箭袋"
+        }
+      }
+    },
+    "9P9jqGSlxVCbTdLe": {
+      "name": "魅惑遺物",
+      "description": "<p>你的風度獲得 +1 加值。你只能攜帶一件遺物。</p>",
+      "effects": {
+        "2yr8Ps6wvaG3b1qy": {
+          "name": "魅惑遺物",
+          "description": "<p>你的風度獲得 +1 加值。你只能攜帶一件遺物。</p>"
+        }
+      }
+    },
+    "lGIk9vBNz0jvskXD": {
+      "name": "陶土夥伴",
+      "description": "<p>當你將這團陶土塑造成陶土動物夥伴時，它會像該動物一樣行動。例如，陶土蜘蛛可以織出陶土蛛網，而陶土鳥可以飛行。陶土夥伴會在不同形態之間保留記憶與身分，但每種形態都可能採取新的習性。</p>"
+    },
+    "V25uXkAQvK3hUta4": {
+      "name": "夥伴盒",
+      "description": "<p>這只盒子可以容納一隻小型動物夥伴。當夥伴在盒中時，該動物與盒子對所有傷害與有害效果免疫。</p>"
+    },
+    "QPGBDItjrRhXU6iJ": {
+      "name": "控制遺物",
+      "description": "<p>你的靈巧獲得 +1 加值。你只能攜帶一件遺物。</p>",
+      "effects": {
+        "OwjK2TqOizTiRGxD": {
+          "name": "控制遺物",
+          "description": "<p>你的靈巧獲得 +1 加值。你只能攜帶一件遺物。</p>"
+        }
+      }
+    },
+    "G0RktbmtnuAlKCRH": {
+      "name": "指正小精",
+      "description": "<p>這隻小小精怪坐在你的耳道彎曲處，並在戰鬥中低聲提供有用建議。每次短休一次，你可以在一次攻擊擲骰上具有優勢。</p>",
+      "actions": {
+        "saCkJzt1fb9GnEre": {
+          "name": "聆聽"
+        }
+      }
+    },
+    "HCvcAu3sdHCspGMP": {
+      "name": "雙液瓶",
+      "description": "<p>這只瓶子可以裝入兩種不同液體。你可以撥動瓶側的小開關，在兩者之間切換。</p>"
+    },
+    "PkmTZXRMZL022O75": {
+      "name": "遁形護符",
+      "description": "<p>每次長休一次，你可以啟動這枚護符，變為隱匿直到你移動。以此方式隱匿時，即使敵手移動到通常能看見你的位置，你仍不會被看見。</p>",
+      "actions": {
+        "vitnEzfU3gCzsRem": {
+          "name": "啟動"
+        }
+      },
+      "effects": {
+        "YBkYjxU0Vn5JEsMK": {
+          "name": "遁形護符",
+          "description": "<p>你處於隱匿，直到你移動。</p>"
+        }
+      }
+    },
+    "p2yy61uKsyIsl8cU": {
+      "name": "空箱",
+      "description": "<p>這只魔法箱看起來是空的。當你說出特定觸發詞或做出特定動作並打開箱子時，就能看見儲存在其中的物品。</p>"
+    },
+    "vSGx1f9SYUiA29L3": {
+      "name": "啟智遺物",
+      "description": "<p>你的知識獲得 +1 加值。你只能攜帶一件遺物。</p>",
+      "effects": {
+        "aWOGlmqC9l86GlFV": {
+          "name": "啟智遺物",
+          "description": "<p>你的知識獲得 +1 加值。你只能攜帶一件遺物。</p>"
+        }
+      }
+    },
+    "X6RMkIt89wf7qX2E": {
+      "name": "火焰罐",
+      "description": "<p>你可以倒出這只罐中奇異的液體內容物，立即生成火焰。當你進行長休時，內容物會再生。</p>",
+      "actions": {
+        "nzXMuxD8DpT1dMXF": {
+          "name": "倒出"
+        }
+      }
+    },
+    "9VKYSBQxN9XFWlAm": {
+      "name": "爍蝶吊墜",
+      "description": "<p>當你攜帶這枚吊墜時，你具有近接距離且造成物理傷害的武器會覆上一層薄紗般的光澤，並能攻擊非常靠近距離內的目標。</p>"
+    },
+    "CGzjBpHJRG8KSt5Y": {
+      "name": "壁虎手套",
+      "description": "<p>你可以沿垂直表面向上攀爬，也可以橫越天花板。</p>"
+    },
+    "zecFwBUSWtB3HW8X": {
+      "name": "敏捷寶石",
+      "description": "<p>你可以將這顆寶石附著在一把武器上，使你以該武器發動攻擊時能使用敏捷。</p>"
+    },
+    "hMu9It3ThCLCXuCA": {
+      "name": "大膽寶石",
+      "description": "<p>你可以將這顆寶石附著在一把武器上，使你以該武器發動攻擊時能使用風度。</p>"
+    },
+    "TbgeT9ZxKHqFqJSN": {
+      "name": "洞察寶石",
+      "description": "<p>你可以將這顆寶石附著在一把武器上，使你以該武器發動攻擊時能使用本能。</p>"
+    },
+    "rtSInNPc4B3ChBUZ": {
+      "name": "力量寶石",
+      "description": "<p>你可以將這顆寶石附著在一把武器上，使你以該武器發動攻擊時能使用力量。</p>"
+    },
+    "CrvJ7vb4s40YgEcy": {
+      "name": "精準寶石",
+      "description": "<p>你可以將這顆寶石附著在一把武器上，使你以該武器發動攻擊時能使用靈巧。</p>"
+    },
+    "ua351S7CsH22X1x2": {
+      "name": "睿智寶石",
+      "description": "<p>你可以將這顆寶石附著在一把武器上，使你以該武器發動攻擊時能使用知識。</p>"
+    },
+    "Pj17cvdJ1XG1jv6I": {
+      "name": "幻貌石",
+      "description": "<p>啟動這顆鵝卵石大小的石頭，以記住你能看見的某個人的外貌。消耗 1 點希望，將這個偽裝以幻象形式魔法重現在自己身上。</p>",
+      "actions": {
+        "ATQgH12mufTOQLKs": {
+          "name": "創造幻象",
+          "description": "<p>啟動這顆鵝卵石大小的石頭，以記住你能看見的某個人的外貌。消耗 1 點希望，將這個偽裝以幻象形式魔法重現在自己身上。</p>"
+        }
+      },
+      "effects": {
+        "K5SB6tfuDkdVaQYe": {
+          "name": "幻貌石",
+          "description": "<p>你以幻象形式重現該偽裝。</p>"
+        }
+      }
+    },
+    "CiXwelozmBDcPY48": {
+      "name": "滑翔傘",
+      "description": "<p>墜落時，你可以<strong>標記 1 點壓力</strong>來展開這具小型降落傘，安全滑翔至地面。</p>",
+      "actions": {
+        "Adz50oihGEMJxbyA": {
+          "name": "標記壓力"
+        }
+      }
+    },
+    "y7zABzR0Q2fRskTw": {
+      "name": "強力石",
+      "description": "<p>你可以將這顆石頭附著在一把尚未擁有特性的武器上。該武器獲得以下特性。</p><p><strong>強力</strong>：攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。</p>"
+    },
+    "yrAGYlDyoe4OYl7d": {
+      "name": "歸向羅盤",
+      "description": "<p>無論相距多遠，這兩只羅盤都會指向彼此。</p>"
+    },
+    "SAAnEAeXDnhBbLjB": {
+      "name": "淬鍊遺物",
+      "description": "<p>你選擇的一項經歷獲得 +1 加值。你只能攜帶一件遺物。</p>"
+    },
+    "9DcFR75tsnBYIp6Z": {
+      "name": "希望守護墜盒",
+      "description": "<p>長休期間，若你擁有 6 點希望，可以消耗 1 點希望，將你充沛的決心注入這只墜盒。</p><p>當你有 0 點希望時，可以使用墜盒立即獲得 1 點希望。墜盒必須重新注入後，才能再次以此方式使用。</p>",
+      "actions": {
+        "iwDm6P1ABr7vojGr": {
+          "name": "注入"
+        },
+        "xof31iSNIfxhbZH9": {
+          "name": "使用"
+        }
+      }
+    },
+    "Iedjw1LVWEozVh0J": {
+      "name": "無限袋",
+      "description": "<p>當你將物品存入這只袋子時，它們會被保存在一個永不耗盡空間的袖珍維度中。你可以隨時取回一件物品。</p>"
+    },
+    "NgvmrJYKpA2PrRSo": {
+      "name": "踏湖靴",
+      "description": "<p>你可以在水面上行走，如同行走在柔軟地面上。</p>"
+    },
+    "JsPYzrqpITqGj23I": {
+      "name": "知識守護書",
+      "description": "<p>你可以在這本書中儲存最多三個敵對生物的姓名與詳細資訊。你對這些生物進行的行動擲骰獲得 +1 加值。</p>"
+    },
+    "GkmATIuemyFtQX1D": {
+      "name": "鐐銬",
+      "description": "<p>這副可上鎖的手銬附有一把鑰匙。</p>"
+    },
+    "PQxvxAVBbkt0TleC": {
+      "name": "低級生命藥水配方",
+      "description": "<p>作為一個休整行動，你可以使用一小瓶血製作一瓶低級生命藥水。</p>"
+    },
+    "1TLpFsp3PLDsqoTw": {
+      "name": "低級耐力藥水配方",
+      "description": "<p>作為一個休整行動，你可以使用一個生物的骨頭製作一瓶低級耐力藥水。</p>"
+    },
+    "5YZls8XH3MB7twNa": {
+      "name": "神話塵配方",
+      "description": "<p>作為一個休整行動，你可以使用一把細金粉製作神話塵。</p>"
+    },
+    "F4hoRfvVdZq5bhhI": {
+      "name": "典範鎖鏈",
+      "description": "<p>作為一個休整行動，你可以冥想自己珍視的理想或原則，並將意志集中到這條鎖鏈中。</p><p>每次長休一次，你可以消耗 1 點希望，在與該原則直接一致的擲骰中，將 d20 作為你的希望骰擲出。</p>",
+      "actions": {
+        "esnUuqMcvyOvI6PV": {
+          "name": "使用"
+        }
+      }
+    },
+    "QNtzJSVENww63THa": {
+      "name": "鳳凰羽",
+      "description": "<p>當你陷入昏迷時，若身上至少有一根鳳凰羽，你在決定是否獲得傷痕的擲骰上獲得 +1 加值。</p>"
+    },
+    "I63LTFD6GXHgyGpR": {
+      "name": "穿刺箭",
+      "description": "<p>每次休息三次，當你以其中一支箭攻擊成功時，可以將你的熟練加入傷害擲骰。</p>",
+      "actions": {
+        "DW5AqEM0F8XaUqpn": {
+          "name": "使用",
+          "description": "<p>每次休息三次，當你以其中一支箭攻擊成功時，可以將你的熟練加入傷害擲骰。</p>"
+        }
+      },
+      "effects": {
+        "lRfqfbwlfxzPbE6U": {
+          "name": "穿刺箭",
+          "description": "<p>將你的熟練加入傷害擲骰。</p>"
+        }
+      }
+    },
+    "v4PIoCCEjeE3acys": {
+      "name": "笛手哨",
+      "description": "<p>這只手工哨子有獨特聲音。當你吹響這只哨子時，1 英里半徑內都能聽見其尖銳音調。</p>"
+    },
+    "eRd5Gk7J7hPCqp11": {
+      "name": "傳送門種子",
+      "description": "<p>你可以將這顆種子種在地上，在該處長出一道傳送門。傳送門會在 24 小時後可供使用。你可以使用這道傳送門前往任何其他你種下傳送門種子的位置。對傳送門造成任意數量的魔法傷害，即可摧毀它。</p>"
+    },
+    "QGYPNBIufpBguwjC": {
+      "name": "高級睡袋",
+      "description": "<p>休整期間，你自動清除 1 點壓力。</p>",
+      "actions": {
+        "Xe0zhVbSzZLgX1nC": {
+          "name": "小睡"
+        }
+      }
+    },
+    "aUqRifqR5JXXa1dN": {
+      "name": "抗性戒指",
+      "description": "<p>每次長休一次，當一次針對你的攻擊成功後，你可以啟動這枚戒指，將該傷害減半。</p>",
+      "actions": {
+        "4swwe8SZeh2KyPtl": {
+          "name": "啟動",
+          "description": "<p>每次長休一次，當一次針對你的攻擊成功後，你可以啟動這枚戒指，將該傷害減半。</p>"
+        }
+      },
+      "effects": {
+        "Sj7uGf560T7u4rlX": {
+          "name": "抗性戒指",
+          "description": "<p>每次長休一次，當一次針對你的攻擊成功後，你可以啟動這枚戒指，將該傷害減半。</p>"
+        }
+      }
+    },
+    "K1ysGnTpNyxPu5Au": {
+      "name": "寂靜戒指",
+      "description": "<p>消耗 1 點希望以啟動這枚戒指。你的腳步聲在下次休息前變得無聲。</p>",
+      "actions": {
+        "Y4mvuJ4tncrKhyjY": {
+          "name": "啟動",
+          "description": "<p>消耗 1 點希望以啟動這枚戒指。你的腳步聲在下次休息前變得無聲。</p>"
+        }
+      },
+      "effects": {
+        "9JSLRu7amQ4iuIO7": {
+          "name": "寂靜戒指",
+          "description": "<p>你的腳步聲在下次休息前變得無聲。</p>"
+        }
+      }
+    },
+    "kn71qCQY0DnjmQBJ": {
+      "name": "不屈決心戒指",
+      "description": "<p>每場聚會一次，當 GM 消耗 1 點恐懼時，你可以消耗 4 點希望，取消該點恐懼所產生的效果。</p>",
+      "actions": {
+        "R92d0DSVEwmqNJhM": {
+          "name": "使用"
+        }
+      }
+    },
+    "2ULPgNyqCrxea0v0": {
+      "name": "記憶碎片",
+      "description": "<p>每次長休一次，你可以<strong>消耗 2 點希望</strong>，從寶庫召回一張領域卡，而不支付其召回花費。</p>",
+      "actions": {
+        "YNRybKQC51muVHYH": {
+          "name": "使用"
+        }
+      }
+    },
+    "edkNgwy4xghZreBa": {
+      "name": "萬能鑰匙",
+      "description": "<p>當你使用這把鑰匙打開上鎖的門時，你在該次靈巧擲骰上具有優勢。</p>",
+      "actions": {
+        "lV6W9M1CX6N8jSpt": {
+          "name": "使用鑰匙"
+        }
+      }
+    },
+    "LZrG6CFiSjpLA2F1": {
+      "name": "傳聲寶珠",
+      "description": "<p>這對寶珠能讓任何持有它們的生物跨越任意距離彼此溝通。</p>"
+    },
+    "FfJISMzYATaPQPLc": {
+      "name": "疾步遺物",
+      "description": "<p>你的敏捷獲得 +1 加值。你只能攜帶一件遺物。</p>",
+      "effects": {
+        "7lHIbMyCDonSxSZf": {
+          "name": "疾步遺物",
+          "description": "<p>你的敏捷獲得 +1 加值。你只能攜帶一件遺物。</p>"
+        }
+      }
+    },
+    "nnj12RiFanq7s5zv": {
+      "name": "懸浮短桿",
+      "description": "<p>這根扁平短桿刻有符文。當你啟動短桿時，它會立即懸停在原地。在短桿停用前，它不能移動、不受重力規則影響，並保持在原處。</p>"
+    },
+    "7yywua9TmQ4WP5WH": {
+      "name": "英勇石",
+      "description": "<p>你可以將這顆石頭附著在一件尚未擁有特性的護甲上。該護甲獲得以下特性。</p><p><strong>韌性</strong>：在你標記最後一個護甲格前，擲一顆 d6。結果為 6 時，不標記護甲格，仍將嚴重程度降低一個門檻。</p>"
+    },
+    "MhCo8i0cRXzdnXbA": {
+      "name": "暗煙小瓶配方",
+      "description": "<p>作為一個休整行動，你可以標記 1 點壓力來製作一只暗煙小瓶。</p>"
+    },
+    "ARuv48PWUGJGBC4n": {
+      "name": "編織網",
+      "description": "<p>你可以使用這張網進行靈巧擲骰，以困住一個小型生物。被困住的目標可以成功通過攻擊擲骰 (16) 來掙脫。</p>",
+      "actions": {
+        "yv0l43uUDB2gWFd1": {
+          "name": "投擲"
+        }
+      },
+      "effects": {
+        "KjAianGutrQuJNs3": {
+          "name": "編織網"
+        },
+        "nY2UFMPZdoSUr6Ps": {
+          "name": "編織網"
+        }
+      }
+    }
+  }
+}

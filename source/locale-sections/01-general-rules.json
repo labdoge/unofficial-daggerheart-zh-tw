@@ -1,0 +1,546 @@
+{
+  "DAGGERHEART": {
+    "CharacterSheet": "角色卡",
+    "CLASS": {
+      "Feature": {
+        "rallyDice": "吟遊激勵骰",
+        "short": "激勵"
+      }
+    },
+    "GENERAL": {
+      "Ability": {
+        "single": "能力",
+        "plural": "能力"
+      },
+      "Action": {
+        "single": "行動",
+        "plural": "行動"
+      },
+      "Advantage": {
+        "full": "優勢",
+        "plural": "優勢",
+        "short": "優"
+      },
+      "Adversary": {
+        "singular": "敵手",
+        "plural": "敵手"
+      },
+      "Attack": {
+        "hpDamageMultiplier": {
+          "label": "HP 傷害倍率",
+          "hint": "將你造成的傷害乘上這個倍率"
+        },
+        "hpDamageTakenMultiplier": {
+          "label": "HP 承受傷害倍率",
+          "hint": "將你受到的傷害乘上這個倍率"
+        }
+      },
+      "Battlepoints": {
+        "full": "戰鬥點",
+        "short": "BP"
+      },
+      "Bonuses": {
+        "rest": {
+          "downtimeAction": "休整行動",
+          "shortRest": {
+            "shortRestMoves": {
+              "label": "短休：額外短休行動",
+              "hint": "角色在一次短休時可以額外執行的行動次數。"
+            },
+            "longRestMoves": {
+              "label": "短休：額外長休行動",
+              "hint": "角色在一次短休時可以額外執行的長休行動次數。"
+            }
+          },
+          "longRest": {
+            "shortRestMoves": {
+              "label": "長休：額外短休行動",
+              "hint": "角色在一次長休時可以額外執行的短休行動次數。"
+            },
+            "longRestMoves": {
+              "label": "長休：額外長休行動",
+              "hint": "角色在一次長休時可以額外執行的長休行動次數。"
+            }
+          },
+          "target": "目標",
+          "targetSelf": "自身"
+        },
+        "maxLoadout": {
+          "label": "最大配置卡加值"
+        }
+      },
+      "Character": {
+        "singular": "角色",
+        "plural": "角色"
+      },
+      "Cost": {
+        "single": "花費",
+        "plural": "花費"
+      },
+      "Damage": {
+        "massive": "超額",
+        "severe": "致命",
+        "major": "重傷",
+        "minor": "輕傷",
+        "none": "無",
+        "allDamage": "所有傷害",
+        "physicalDamage": "物理傷害",
+        "magicalDamage": "魔法傷害",
+        "primaryWeapon": "主武器傷害",
+        "secondaryWeapon": "副武器傷害"
+      },
+      "DamageResistance": {
+        "none": "無",
+        "physicalResistance": {
+          "label": "傷害抗性：物理",
+          "hint": "若設為 1，物理傷害減半"
+        },
+        "magicalResistance": {
+          "label": "傷害抗性：魔法",
+          "hint": "若設為 1，魔法傷害減半"
+        },
+        "physicalImmunity": {
+          "label": "傷害免疫：物理",
+          "hint": "若設為 1，免疫物理傷害"
+        },
+        "magicalImmunity": {
+          "label": "傷害免疫：魔法",
+          "hint": "若設為 1，免疫魔法傷害"
+        },
+        "physicalReduction": {
+          "label": "傷害減免：物理",
+          "hint": "物理傷害會依此處設定的數值減少"
+        },
+        "magicalReduction": {
+          "label": "傷害減免：魔法",
+          "hint": "魔法傷害會依此處設定的數值減少"
+        }
+      },
+      "DamageThresholds": {
+        "title": "傷害門檻",
+        "minor": "輕傷",
+        "major": "重傷",
+        "severe": "致命",
+        "majorThreshold": "重傷門檻",
+        "severeThreshold": "致命門檻",
+        "with": "{threshold}傷害門檻"
+      },
+      "Dice": {
+        "single": "骰",
+        "plural": "骰"
+      },
+      "Difficulty": {
+        "all": "難度：全部",
+        "reaction": "難度：反應"
+      },
+      "Disadvantage": {
+        "full": "劣勢",
+        "short": "劣"
+      },
+      "Domain": {
+        "single": "領域",
+        "plural": "領域",
+        "arcana": {
+          "label": "奧祕",
+          "description": "這是透過天生屬性或本能運用魔法的領域。踏上此道者引動諸界原始而謎樣的力量，操控元素與自身能量。奧祕帶來不穩定的力量，但若能正確引導，威力極為驚人。"
+        },
+        "blade": {
+          "label": "鋒刃",
+          "description": "這是獻身於武器精通者的領域。無論使用刀刃、弓弩，或更特殊的兵器，追隨此道者皆有終結他人性命的技藝。鋒刃要求追隨者投入研習與奉獻，並以此換取凌駕死亡的無情力量。"
+        },
+        "bone": {
+          "label": "骸骨",
+          "description": "這是掌握速度與戰術的領域。此領域的修習者能超凡地掌控自身體能，也擅長預判他人在戰鬥中的行動。骸骨要求勤勉訓練，並賜予信奉者對身體與動作無可比擬的理解。"
+        },
+        "codex": {
+          "label": "典籍",
+          "description": "這是深入魔法研究的領域。追尋魔法知識者會求助於記錄在書本、卷軸、牆面刻文，甚至刺青於身體上的異能配方。典籍賜予願意超越常識求索的奉獻者強大而多變的魔法理解。"
+        },
+        "grace": {
+          "label": "優雅",
+          "description": "這是魅力的領域。透過令人心醉的敘事、巧妙的魅惑或謊言的帷幕，引導此力量者能界定敵手所見的現實，將感知扭轉為己所用。優雅賦予使用者原始的吸引力與駕馭語言的能力。"
+        },
+        "midnight": {
+          "label": "午夜",
+          "description": "這是陰影與祕密的領域。無論依靠巧妙伎倆，或披上夜色斗篷，引導這些力量者都精於隱晦之藝；沒有任何隱藏之物是他們無法觸及的。午夜賜予修習者控制並創造謎團的驚人力量。"
+        },
+        "sage": {
+          "label": "賢者",
+          "description": "這是自然世界的領域。踏上此道者引動大地與生靈奔放無拘的力量，釋放原始魔法。賢者賜予信奉者盛放花朵般的生命力，以及飢餓掠食者般的兇猛。"
+        },
+        "splendor": {
+          "label": "輝耀",
+          "description": "這是生命的領域。透過這份魔法，追隨者獲得治療的能力，而此力量也讓使用者能在某種程度上掌控死亡。輝耀賜予門徒既能賦予生命、也能終結生命的壯麗能力。"
+        },
+        "valor": {
+          "label": "英勇",
+          "description": "這是守護的領域。無論攻擊或防禦，選擇此道者都能引導強大的力量，在戰鬥中保護盟友。英勇賜予那些舉盾守護他人的人強大的力量。"
+        }
+      },
+      "Effect": {
+        "single": "效果",
+        "plural": "效果"
+      },
+      "Experience": {
+        "single": "經歷",
+        "plural": "經歷"
+      },
+      "Healing": {
+        "healingAmount": "治療量"
+      },
+      "Modifier": {
+        "single": "調整值",
+        "plural": "調整值"
+      },
+      "Neutral": {
+        "full": "無",
+        "short": "否"
+      },
+      "Range": {
+        "other": "距離提升：其他",
+        "spell": "距離提升：法術",
+        "weapon": "距離提升：武器"
+      },
+      "RefreshType": {
+        "scene": "場景",
+        "session": "遊戲階段",
+        "shortrest": "短休",
+        "longrest": "長休"
+      },
+      "Resource": {
+        "single": "資源",
+        "plural": "資源"
+      },
+      "Roll": {
+        "attack": "攻擊擲骰",
+        "basic": "擲骰",
+        "difficulty": "擲骰（難度 {difficulty}）",
+        "primaryWeaponAttack": "主武器攻擊擲骰",
+        "secondaryWeaponAttack": "副武器攻擊擲骰",
+        "spellcast": "施法擲骰",
+        "trait": "屬性擲骰",
+        "action": "行動擲骰",
+        "reaction": "反應擲骰"
+      },
+      "Rules": {
+        "conditionImmunities": {
+          "hidden": "狀態免疫：隱匿",
+          "restrained": "狀態免疫：被縛",
+          "vulnerable": "狀態免疫：脆弱"
+        },
+        "damageReduction": {
+          "disabledArmor": {
+            "label": "停用護甲格"
+          },
+          "increasePerArmorMark": {
+            "label": "每個護甲格的傷害減免",
+            "hint": "已使用的護甲格通常會使傷害降低一階。此數值會增加傷害降低的階數。"
+          },
+          "magical": {
+            "label": "傷害減免：僅魔法",
+            "hint": "護甲只能用於降低魔法傷害"
+          },
+          "maxArmorMarkedBonus": "最大可用護甲格",
+          "maxArmorMarkedStress": {
+            "label": "以壓力可用護甲上限",
+            "hint": "若設定此值，你可以支付至多該數量的壓力，來花費超過一般上限的額外護甲標記。"
+          },
+          "reduceSeverity": {
+            "magical": {
+              "label": "降低傷害嚴重度：魔法",
+              "hint": "將受到的任何魔法傷害依設定值降低指定階數"
+            },
+            "physical": {
+              "label": "降低傷害嚴重度：物理",
+              "hint": "將受到的任何物理傷害依設定值降低指定階數"
+            }
+          },
+          "physical": {
+            "label": "傷害減免：僅物理",
+            "hint": "護甲只能用於降低物理傷害"
+          },
+          "stress": {
+            "any": {
+              "label": "壓力傷害減免：任意",
+              "hint": "你可以支付的壓力花費，用來將承受的傷害降低一個門檻"
+            },
+            "severe": {
+              "label": "壓力傷害減免：致命",
+              "hint": "你可以支付的壓力花費，用來將致命傷害降低為重傷。"
+            },
+            "major": {
+              "label": "壓力傷害減免：重傷",
+              "hint": "你可以支付的壓力花費，用來將重傷降低為輕傷。"
+            },
+            "minor": {
+              "label": "壓力傷害減免：輕傷",
+              "hint": "你可以支付的壓力花費，用來將輕傷降低為無傷害。"
+            }
+          },
+          "thresholdImmunities": {
+            "minor": {
+              "label": "門檻免疫：輕傷",
+              "hint": "設為 1 時，自動忽略輕傷。"
+            }
+          }
+        },
+        "attack": {
+          "damage": {
+            "dice": {
+              "label": "基礎攻擊：傷害骰索引",
+              "hint": "基礎攻擊使用的傷害骰索引。0=d4，1=d6，2=d8，3=d10，4=d12，5=d20"
+            },
+            "bonus": {
+              "label": "基礎攻擊：傷害加值"
+            }
+          },
+          "roll": {
+            "trait": {
+              "label": "基礎攻擊：屬性"
+            }
+          }
+        }
+      },
+      "SpotlightRequests": {
+        "singular": "聚焦請求",
+        "plural": "聚焦請求"
+      },
+      "Tabs": {
+        "details": "詳細資料",
+        "attack": "攻擊",
+        "experiences": "經歷",
+        "features": "特性",
+        "actions": "行動",
+        "potentialAdversaries": "潛在敵手",
+        "adversaries": "敵手",
+        "advancement": "等級提升",
+        "selections": "提升選項",
+        "summary": "摘要",
+        "effects": "效果",
+        "settings": "設定",
+        "description": "描述",
+        "main": "資料",
+        "information": "資訊",
+        "itemFeatures": "物品特性",
+        "notes": "筆記",
+        "inventory": "物品欄",
+        "loadout": "配置",
+        "vault": "寶庫",
+        "heritage": "傳承",
+        "story": "故事",
+        "biography": "傳記",
+        "general": "一般",
+        "resources": "資源",
+        "foundation": "基礎",
+        "specialization": "專精",
+        "mastery": "大師",
+        "optional": "可選",
+        "recovery": "恢復",
+        "setup": "初始設定",
+        "equipment": "裝備",
+        "attachments": "附件",
+        "advanced": "進階",
+        "tier1": "位階 1",
+        "tier2": "位階 2",
+        "tier3": "位階 3",
+        "tier4": "位階 4",
+        "domains": "領域",
+        "downtime": "休整",
+        "roll": "擲骰",
+        "rules": "規則",
+        "partyMembers": "隊伍成員",
+        "projects": "計畫",
+        "types": "類型",
+        "questions": "問題",
+        "configuration": "組態",
+        "base": "基礎",
+        "triggers": "觸發",
+        "deathMoves": "死亡行動",
+        "sources": "來源",
+        "packs": "資料包"
+      },
+      "Tiers": {
+        "1": "位階 1",
+        "2": "位階 2",
+        "3": "位階 3",
+        "4": "位階 4",
+        "singular": "位階"
+      },
+      "Trait": {
+        "single": "屬性",
+        "plural": "屬性"
+      },
+      "actorName": "角色名稱",
+      "amount": "數量",
+      "any": "任意",
+      "armor": "護甲",
+      "armorFeatures": "護甲特性",
+      "armors": "護甲",
+      "armorScore": "護甲值",
+      "activeEffects": "主動效果",
+      "armorSlots": "護甲格",
+      "artistAttribution": "美術作者：{artist}",
+      "attack": "攻擊",
+      "automation": "自動化",
+      "basics": "基礎",
+      "bonus": "加值",
+      "burden": "負重",
+      "condition": "狀態",
+      "continue": "繼續",
+      "criticalSuccess": "大成功",
+      "criticalShort": "大成功",
+      "currentLevel": "目前等級",
+      "custom": "自訂",
+      "d20Roll": "D20 擲骰",
+      "damage": "傷害",
+      "damageRoll": "傷害擲骰",
+      "damageType": "傷害類型",
+      "description": "描述",
+      "difficulty": "難度",
+      "downtime": "休整",
+      "dropActorsHere": "將角色拖放至此",
+      "dropFeaturesHere": "將特性拖放至此",
+      "duality": "雙相",
+      "dualityDice": "雙相骰",
+      "dualityRoll": "雙相擲骰",
+      "effect": "效果",
+      "enabled": "已啟用",
+      "evasion": "閃避",
+      "equipment": "裝備",
+      "experience": {
+        "single": "經歷",
+        "plural": "經歷"
+      },
+      "failure": "失敗",
+      "fate": "命運",
+      "fateRoll": "命運擲骰",
+      "fear": "恐懼",
+      "features": "特性",
+      "formula": "公式",
+      "general": "一般",
+      "gm": "GM",
+      "guaranteedCriticalSuccess": "必定大成功",
+      "healing": "治療",
+      "healingRoll": "治療擲骰",
+      "hit": {
+        "single": "命中",
+        "plural": "命中"
+      },
+      "HitPoints": {
+        "single": "生命點",
+        "plural": "生命點",
+        "short": "HP"
+      },
+      "hope": "希望",
+      "hordeHp": "集群 HP",
+      "icon": "圖示",
+      "identify": "識別",
+      "imagePath": "圖像路徑",
+      "inactiveEffects": "未啟用效果",
+      "initial": "初始",
+      "inventory": "物品欄",
+      "itemResource": "物品資源",
+      "itemQuantity": "物品數量",
+      "items": "物品",
+      "label": "標籤",
+      "level": "等級",
+      "levelShort": "等",
+      "levelUp": "升級",
+      "loadout": "配置",
+      "max": "最大",
+      "miss": {
+        "single": "未命中",
+        "plural": "未命中"
+      },
+      "missingX": "缺少 {x}",
+      "maxWithThing": "最大 {thing}",
+      "missingDragDropThing": "將 {thing} 拖放至此",
+      "multiclass": "兼職",
+      "name": "名稱",
+      "newCategory": "新增分類",
+      "newThing": "新增 {thing}",
+      "next": "下一步",
+      "none": "無",
+      "noTarget": "目前沒有目標",
+      "optionalThing": "選擇性 {thing}",
+      "partner": "搭檔",
+      "player": {
+        "single": "玩家",
+        "plurial": "玩家"
+      },
+      "portrait": "肖像",
+      "preview": "預覽",
+      "proficiency": "熟練",
+      "quantity": "數量",
+      "range": "距離",
+      "reactionRoll": "反應擲骰",
+      "recovery": "恢復",
+      "refresh": "重新整理",
+      "reroll": "重新擲骰",
+      "rerolled": "已重新擲骰",
+      "rerollThing": "重新擲 {thing}",
+      "resource": "資源",
+      "result": {
+        "single": "結果",
+        "plural": "結果"
+      },
+      "roll": "擲骰",
+      "rollAll": "全部擲骰",
+      "rollDamage": "擲傷害",
+      "rollWith": "{roll}擲骰",
+      "save": "儲存",
+      "saveSettings": "儲存設定",
+      "scalable": "可縮放",
+      "scars": "傷痕",
+      "situationalBonus": "情境加值",
+      "searchPlaceholder": "搜尋...",
+      "spent": "已花費",
+      "step": "階",
+      "stress": "壓力",
+      "subclasses": "副職業",
+      "success": "成功",
+      "summon": {
+        "single": "召喚",
+        "plural": "召喚物"
+      },
+      "take": "取得",
+      "Target": {
+        "single": "目標",
+        "plural": "目標"
+      },
+      "thingsAndThing": "{things} 與 {thing}",
+      "title": "標題",
+      "tokenSize": "指示物尺寸",
+      "total": "總計",
+      "traitModifier": "屬性調整值",
+      "true": "是",
+      "type": "類型",
+      "typeSheet": "系統 {type} 表單",
+      "unarmed": "徒手",
+      "unarmedAttack": "徒手攻擊",
+      "unarmored": "未著甲",
+      "use": "使用",
+      "used": "已使用",
+      "uses": "使用次數",
+      "value": "數值",
+      "weaponFeatures": "武器特性",
+      "weapons": "武器",
+      "withThing": "帶有 {thing}"
+    },
+    "MACROS": {
+      "Spotlight": {
+        "errors": {
+          "noTokenSelected": "必須選取畫布上的一個指示物，或將游標停在其上，才能將其聚焦"
+        }
+      }
+    },
+    "ROLLTABLES": {
+      "FIELDS": {
+        "formulaName": {
+          "label": "公式名稱"
+        }
+      },
+      "formula": "公式"
+    }
+  }
+}

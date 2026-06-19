@@ -1,0 +1,12 @@
+{
+  "TODO.translateRemainingEnglishStrings": "zh-TW.json 已包含全部 匕首心（Daggerheart） en.json entry；目前仍有大量值保留英文，需逐步人工翻譯。",
+  "TODO.reviewGeneratedExactMatches": "refresh:locale 會套用一批精確字串翻譯；需在 Foundry UI 中檢查是否有語境不合之處。",
+  "TODO.huiji.coreTerms": "查證希望、恐懼、雙相骰、聚焦、傷害門檻、閃避等核心詞是否符合灰機 Wiki 用語，並更新術語表。",
+  "TODO.huiji.domainNames": "查證領域（Domain）名稱是否已有灰機 Wiki 用語，並轉為繁體中文。",
+  "TODO.huiji.classNames": "查證職業（Class）名稱是否已有灰機 Wiki 用語，並轉為繁體中文。",
+  "TODO.compendiumScope": "決定是否另開設定集（Compendium）內容翻譯流程；目前 UI localization module 不處理卡牌全文。",
+  "REVIEW.damageThresholds.termChoice": "測試 Damage Thresholds 在 UI 中使用「傷害門檻」是否過長；必要時比較「傷害閾值」。",
+  "REVIEW.armorSlots.termChoice": "測試 Armor Slots 在 UI 中使用「護甲格」或「護甲槽」的可讀性。",
+  "REVIEW.spotlight.uiWidth": "測試「聚焦」在角色表、戰鬥追蹤器與提示文字中是否過長。",
+  "REVIEW.languageTag": "在 Foundry 中確認 `zh-TW` 是否能正常出現在語言選單；若不行，評估 `zh-tw` 或 `zh-Hant`。"
+}

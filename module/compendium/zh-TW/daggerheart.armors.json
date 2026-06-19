@@ -1,0 +1,293 @@
+{
+  "label": "護甲",
+  "entries": {
+    "LzLOJ9EVaHWAjoq9": {
+      "name": "進階鎖子甲",
+      "effects": {
+        "qlzHOAnpBYzosQxK": {
+          "name": "沉重",
+          "description": "閃避 -1"
+        }
+      }
+    },
+    "crIbCb9NZ4K0VpoU": {
+      "name": "進階全身板甲",
+      "effects": {
+        "awdHgEaM54G3emOU": {
+          "name": "極重",
+          "description": "閃避 -2；敏捷 -1"
+        }
+      }
+    },
+    "epkAmlZVk7HOfUUT": {
+      "name": "進階棉甲",
+      "effects": {
+        "Fq9Q93IHCchhfSss": {
+          "name": "柔韌",
+          "description": "閃避 +1"
+        }
+      }
+    },
+    "itSOp2GCyem0f7oM": {
+      "name": "進階皮甲"
+    },
+    "WuoVwZA53XRAIt6d": {
+      "name": "貝拉莫伊精緻護甲",
+      "effects": {
+        "Hy0sNtFS1JAXxgwC": {
+          "name": "鍍金",
+          "description": "風度 +1"
+        }
+      }
+    },
+    "mNN6pvcsS10ChrWF": {
+      "name": "刃戰護甲",
+      "effects": {
+        "s8KtTIngTjnOlaTP": {
+          "name": "物理",
+          "description": "你不能標記護甲格來降低魔法傷害。"
+        }
+      }
+    },
+    "haULhuEg37zUUvhb": {
+      "name": "鎖子甲",
+      "effects": {
+        "ZfO5NjpqEIzZVlPq": {
+          "name": "沉重",
+          "description": "閃避 -1"
+        }
+      }
+    },
+    "vMJxEWz1srfwMsoj": {
+      "name": "引導護甲",
+      "effects": {
+        "8bwf1Ri3jYkjphEv": {
+          "name": "引導",
+          "description": "施法擲骰 +1"
+        }
+      }
+    },
+    "mdQ69eFHyAQUDmE7": {
+      "name": "龍鱗甲",
+      "actions": {
+        "J1MCpcfXByKaSSgx": {
+          "name": "無法穿透",
+          "description": "每次短休一次，當你將標記最後 1 HP 時，你可以改為標記 1 點壓力。"
+        }
+      }
+    },
+    "hAY6UgdGT7dj22Pr": {
+      "name": "杜納米絲絲鏈甲",
+      "actions": {
+        "8PD5JQuS05IA6HJT": {
+          "name": "緩時",
+          "description": "標記一個護甲格並擲一顆 d4，將結果作為你對抗一次即將承受的攻擊時閃避的加值。"
+        }
+      }
+    },
+    "Q6LxmtFetDDkoZVZ": {
+      "name": "艾倫德里亞鍊甲",
+      "effects": {
+        "xGxqTCO8MjNq5Cw6": {
+          "name": "護咒",
+          "description": "在將受到的魔法傷害套用到傷害門檻前，先以你的護甲值降低該傷害。"
+        }
+      }
+    },
+    "bcQUh4QG3qFX0Vx6": {
+      "name": "燼織護甲",
+      "actions": {
+        "L8mHf4A8SylyxsMH": {
+          "name": "燃燒",
+          "description": "當近接距離內的一名敵手攻擊你時，該敵手標記 1 點壓力。"
+        }
+      }
+    },
+    "7emTSt6nhZuTlvt5": {
+      "name": "全身強固護甲",
+      "effects": {
+        "QIefVb73cm9gYju8": {
+          "name": "強固",
+          "description": "當你標記護甲格時，將一次攻擊的嚴重程度降低兩個門檻，而非一個。"
+        }
+      }
+    },
+    "UdUJNa31WxFW2noa": {
+      "name": "全身板甲",
+      "effects": {
+        "mfKMW9SX3Mnos1nY": {
+          "name": "極重",
+          "description": "閃避 -2；敏捷 -1"
+        }
+      }
+    },
+    "yJFp1bfpecDcStVK": {
+      "name": "棉甲",
+      "effects": {
+        "v1FNEsypRF5W6vVc": {
+          "name": "柔韌",
+          "description": "閃避 +1"
+        }
+      }
+    },
+    "dvyQeUVRLc9y6rnt": {
+      "name": "苦骨護甲",
+      "actions": {
+        "IzM88FIxQ35P5VB2": {
+          "name": "韌性",
+          "description": "在你標記最後一個護甲格前，擲一顆 d6。結果為 6 時，不標記護甲格，仍將嚴重程度降低一個門檻。"
+        }
+      }
+    },
+    "K5WkjS0NGqHYmhU3": {
+      "name": "改良鎖子甲",
+      "effects": {
+        "JHupzYULxdQzFzuj": {
+          "name": "沉重",
+          "description": "閃避 -1"
+        }
+      }
+    },
+    "9f7RozpPTqrzJS1m": {
+      "name": "改良全身板甲",
+      "effects": {
+        "wstJ1aKKtmXgCwxB": {
+          "name": "極重",
+          "description": "閃避 -2；敏捷 -1"
+        }
+      }
+    },
+    "jphnMZjnS2FkOH3s": {
+      "name": "改良棉甲",
+      "effects": {
+        "BFwU3ErPaajUSMUz": {
+          "name": "柔韌",
+          "description": "閃避 +1"
+        }
+      }
+    },
+    "t91M61pSCMKStTNt": {
+      "name": "改良皮甲"
+    },
+    "tzZntboNtHL5C6VM": {
+      "name": "鐵木胸甲",
+      "effects": {
+        "P3aCN8PQgPXP4C9M": {
+          "name": "加固",
+          "description": "<p>當你標記最後一個護甲格時，你的傷害門檻 +2，直到你清除至少 1 個護甲格。</p>"
+        }
+      }
+    },
+    "nibfdNtp2PtxvbVz": {
+      "name": "皮甲"
+    },
+    "EsIN5OLKe9ZYFNXZ": {
+      "name": "傳奇鎖子甲",
+      "effects": {
+        "8Oa6Y375X8UpcPph": {
+          "name": "沉重",
+          "description": "閃避 -1"
+        }
+      }
+    },
+    "SXWjUR2aUR6bYvdl": {
+      "name": "傳奇全身板甲",
+      "effects": {
+        "zvzkRX2Uevemmbz4": {
+          "name": "極重",
+          "description": "閃避 -2；敏捷 -1"
+        }
+      }
+    },
+    "c6tMXz4rPf9ioQrf": {
+      "name": "傳奇棉甲",
+      "effects": {
+        "3AUNxBoj7mp1ziJQ": {
+          "name": "柔韌",
+          "description": "閃避 +1"
+        }
+      }
+    },
+    "Tptgl5WOj76TyFn7": {
+      "name": "傳奇皮甲"
+    },
+    "AQzU2RsqS5V5bd1v": {
+      "name": "莫內特斗篷",
+      "effects": {
+        "3n4O7PyAWMEFdr5p": {
+          "name": "魔法",
+          "description": "你不能標記護甲格來降低物理傷害。"
+        }
+      }
+    },
+    "tN8kAeBvNKM3EBFo": {
+      "name": "野玫瑰護甲",
+      "actions": {
+        "QRTnCYxJfuJHdnyV": {
+          "name": "希望",
+          "description": "當你將消耗 1 點希望時，可以改為標記一個護甲格。"
+        }
+      }
+    },
+    "P4qAEDJUoNLgVRsA": {
+      "name": "強固符文",
+      "actions": {
+        "37KLF2bim9nRdPTU": {
+          "name": "痛楚",
+          "description": "每當你標記一個護甲格時，必須標記 1 點壓力。"
+        }
+      }
+    },
+    "tHlBUDQC24YMZqd6": {
+      "name": "魯恩坦浮空護甲",
+      "actions": {
+        "Nn33zCIcWe6LQMDH": {
+          "name": "移形",
+          "description": "當你成為攻擊目標時，可以標記一個護甲格，使對你的攻擊擲骰具有劣勢。"
+        }
+      }
+    },
+    "8X16lJQ3xltTwynm": {
+      "name": "救主鎖子甲",
+      "effects": {
+        "rkrqlwqtR9REgRx7": {
+          "name": "阻礙",
+          "description": "所有角色屬性與閃避 -1"
+        }
+      }
+    },
+    "QjwsIhXKqnlvRBMv": {
+      "name": "尖刺板甲",
+      "effects": {
+        "V8CcTcVAIxHq8KNd": {
+          "name": "尖銳",
+          "description": "對近接距離內的一個目標攻擊成功時，將 d4 加入傷害擲骰。"
+        }
+      }
+    },
+    "PSW3BxCGmtLeWOxM": {
+      "name": "泰瑞斯軟甲",
+      "actions": {
+        "Ch6IhuPewBeseGez": {
+          "name": "安靜",
+          "description": "你為了安靜移動而進行的擲骰獲得 +2 加值。"
+        }
+      }
+    },
+    "OvzgUTYy2RCN85vV": {
+      "name": "維瑞塔斯蛋白石護甲",
+      "actions": {
+        "sY3W5JYspN5Du5ag": {
+          "name": "尋真",
+          "description": "當靠近距離內另一個生物說謊時，這件護甲會發光。"
+        }
+      }
+    }
+  },
+  "folders": {
+    "Tier 1": "位階 1",
+    "Tier 2": "位階 2",
+    "Tier 3": "位階 3",
+    "Tier 4": "位階 4"
+  }
+}

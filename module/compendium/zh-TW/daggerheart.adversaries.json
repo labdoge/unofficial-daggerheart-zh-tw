@@ -1,0 +1,5565 @@
+{
+  "label": "敵手",
+  "entries": {
+    "bfhVWMBUh61b9J6n": {
+      "name": "精銳士兵",
+      "description": "<p>一名穿著護甲的侍從，或是渴望晉升的老練平民。</p>",
+      "motivesAndTactics": "爭取榮耀、維持秩序、締結同盟",
+      "attackName": "長矛",
+      "items": {
+        "ojiIZHBd0sMLxSUE": {
+          "name": "支援",
+          "description": "<p><strong>標記 1 點壓力</strong>，移動到一名盟友的近接距離內，並對非常靠近距離內的一個目標進行一次標準攻擊。成功時，造成 <strong>2d10+2</strong> 物理傷害，且該盟友可以清除 1 點壓力。</p>",
+          "actions": {
+            "XquYMA2xJZUKSmXQ": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "zcfyEY29yWqJtZbl": {
+          "name": "附庸忠誠",
+          "description": "<p>當 @Lookup[@name] 位於一名騎士或其他貴族的非常靠近距離內，且該角色將承受傷害時，你可以標記 1 點壓力，移動到其近接距離內並代替其承受該傷害。</p>",
+          "actions": {
+            "dwpQNx63V6hL1mXZ": {
+              "name": "標記壓力"
+            }
+          }
+        }
+      }
+    },
+    "mhcVkVFrzIJ18FDm": {
+      "name": "海盜打手",
+      "description": "<p>一名肌肉厚實、滿身刺青，拳頭像甜瓜般大的海盜。</p>",
+      "motivesAndTactics": "掠奪、劫掠、砸碎、恐嚇",
+      "attackName": "巨拳",
+      "experiences": {
+        "x0b01e8D0dZ3NIyR": {
+          "name": "水手"
+        }
+      },
+      "items": {
+        "uzlxE1Cxm9GGmrNs": {
+          "name": "清空甲板",
+          "description": "<p>對非常靠近距離內的一個目標發動攻擊。成功時，<strong>標記 1 點壓力</strong>，移動到該目標的近接距離內，造成 <strong>3d4</strong> 物理傷害，並將目標擊退到靠近距離。</p>",
+          "actions": {
+            "uJl1NJQ55yd9oCwz": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "Zz5ITZOmPdtoLaUH": {
+          "name": "花劍客",
+          "description": "<p>當 @Lookup[@name] 因近接距離內的一次攻擊標記 2 HP 或更少時，攻擊者必須標記 1 點壓力。</p>",
+          "actions": {
+            "xg3K78wfOhg8oCd3": {
+              "name": "壓力傷害"
+            }
+          }
+        }
+      }
+    },
+    "XcAGOSmtCFLT1unN": {
+      "name": "纏結荊棘",
+      "description": "<p>一團有生命、會吸血的風滾草。</p>",
+      "motivesAndTactics": "合併、吸乾、纏住",
+      "attackName": "荊刺",
+      "items": {
+        "KBMf7oBfFSHoafKN": {
+          "name": "吸取並增殖",
+          "description": "<p>當 @Lookup[@name] 的攻擊使一個目標標記 HP，且靠近距離內有三個或更多 @Lookup[@name] 嘍囉時，你可以將這些嘍囉合併成一個 @UUID[Compendium.daggerheart.adversaries.Actor.PKSXFuaIHUCoH63A]{纏結荊棘群集群}。該集群的 HP 等同於被合併的嘍囉數量。</p>",
+          "actions": {
+            "g1OQ5xlMHFWsoktd": {
+              "name": "召喚"
+            }
+          }
+        },
+        "WiobzuyvJ46zfsOv": {
+          "name": "集群攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並進行一次共同攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將這些傷害合併計算。</p>",
+          "actions": {
+            "V58Ry90tvIjvfDTZ": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "jH1VMpj4dCUhKVCJ": {
+          "name": "嘍囉 (4)",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 4 點傷害，便額外擊敗一個該攻擊距離內且攻擊會成功命中的嘍囉。</p>"
+        }
+      }
+    },
+    "PKSXFuaIHUCoH63A": {
+      "name": "纏結荊棘群",
+      "description": "<p>一叢有生命、會吸血的風滾草，每一團都有大葫蘆般大小。</p>",
+      "motivesAndTactics": "消化、纏住、使其動彈不得",
+      "attackName": "荊刺",
+      "experiences": {
+        "WWznKZbYf1O4dcNS": {
+          "name": "偽裝"
+        }
+      },
+      "effects": {
+        "ki4vrzrFcEYtGeJu": {
+          "name": "集群"
+        }
+      },
+      "items": {
+        "2HlelvCZA00izcQa": {
+          "name": "碾碎",
+          "description": "<p><strong>標記 1 點壓力</strong>，對一個帶有 3 個或更多荊棘指示物的目標造成 <strong>2d6+8</strong> 直接物理傷害。</p>",
+          "actions": {
+            "CiA4K6py0eW6eihU": {
+              "name": "傷害"
+            }
+          }
+        },
+        "JRSGc3ozDnKCAvCj": {
+          "name": "纏累",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，給予目標一個荊棘指示物。若目標有任何荊棘指示物，他們處於被縛。若目標有 3 個或更多荊棘指示物，他們也處於脆弱。所有荊棘指示物都可以透過成功進行一次靈巧擲骰（12 + 荊棘指示物數量），或對該集群造成重傷或更高傷害來移除。若透過靈巧擲骰移除目標身上的荊棘指示物，則在近接距離內生成數量等同於所移除指示物數量的 @Lookup[@name] 嘍囉。</p>",
+          "actions": {
+            "Cdw2XxA5NhAQhQse": {
+              "name": "給予指示物"
+            }
+          },
+          "effects": {
+            "PdkhaTw2j15KJwBf": {
+              "name": "纏累",
+              "description": "<p>若目標有任何荊棘指示物，他們處於被縛。若目標有 3 個或更多荊棘指示物，他們也處於脆弱。所有荊棘指示物都可以透過成功進行一次靈巧擲骰（12 + 荊棘指示物數量），或對該集群造成重傷或更高傷害來移除。若透過靈巧擲骰移除目標身上的荊棘指示物，則在近接距離內生成數量等同於所移除指示物數量的纏結荊棘嘍囉。</p>"
+            }
+          }
+        },
+        "4dSzqtYvH385r9Ng": {
+          "name": "集群",
+          "description": "<p>當 @Lookup[@name] 已標記一半或更多 HP 時，其標準攻擊改為造成 <strong>@Lookup[@system.attack.altDamageFormula]</strong> 物理傷害。</p>"
+        }
+      }
+    },
+    "0NxCSugvKQ4W8OYZ": {
+      "name": "邪教熟手",
+      "description": "<p>一名操使陰影與恐懼的老練法師。</p>",
+      "motivesAndTactics": "討好上位者、阻礙敵人、揭露知識",
+      "attackName": "覆滿符文的短杖",
+      "experiences": {
+        "Lt65O6BraCDSG6A9": {
+          "name": "墮落者知識"
+        },
+        "zUrYeLaTh26XK19W": {
+          "name": "儀式"
+        }
+      },
+      "items": {
+        "kCffzM8rX8NEr9d2": {
+          "name": "衰弱爆裂",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，對距離內的一個目標進行一次標準攻擊。成功時，目標必須標記 1 點壓力。</p>",
+          "actions": {
+            "TQv3o9sRnlDNbPyu": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "x6FbcrfOscb3er6P": {
+          "name": "恐懼即燃料",
+          "description": "<p>每個場景兩次，當一名 PC 擲出恐懼失敗時，清除 1 點壓力。</p>",
+          "actions": {
+            "3tibqB97ooJesxf0": {
+              "name": "清除壓力"
+            }
+          }
+        },
+        "JpSrduK3vjd9h098": {
+          "name": "陰影鐐銬",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇遙遠距離內的一點。該點靠近距離內的所有目標都會被煙霧鎖鏈<em>被縛</em>，直到他們成功通過力量或本能擲骰掙脫。被此特性被縛的目標必須消耗 1 點希望才能進行行動擲骰。</p>",
+          "actions": {
+            "g4RDHrY0AEYXjH52": {
+              "name": "消耗恐懼"
+            }
+          },
+          "effects": {
+            "lNH6srSPyEprXZ4o": {
+              "name": "陰影鐐銬",
+              "description": "<p>你被煙霧鎖鏈<em>被縛</em>，直到成功通過力量或本能擲骰掙脫。被此特性被縛的目標必須消耗 1 點希望才能進行行動擲骰。</p>"
+            }
+          }
+        },
+        "IHWDn097sRgjlZXO": {
+          "name": "墮落者裹幕",
+          "description": "<p><strong>標記 1 點壓力</strong>，將靠近距離內一名盟友裹入防護裹幕，直到 @Lookup[@name] 標記其最後 1 HP。受到防護時，目標對所有傷害具有抗性。</p>",
+          "actions": {
+            "8yRj7EpEI4PlKNhl": {
+              "name": "防護"
+            }
+          },
+          "effects": {
+            "U9lWz1LgeAiK5L85": {
+              "name": "墮落者裹幕",
+              "description": "<p>對所有傷害具有抗性，直到該熟手標記其最後 1 HP。</p>"
+            }
+          }
+        }
+      }
+    },
+    "RXkZTwBRi4dJ3JE5": {
+      "name": "墮落軍閥：不敗冠軍",
+      "description": "<p><em>唯有最令人畏懼者，才有機會畏懼之物。</em></p>",
+      "motivesAndTactics": "散布無情死亡、懲罰反抗者、不惜一切確保勝利",
+      "attackName": "碎心之劍",
+      "experiences": {
+        "94xNhHTol94phqUY": {
+          "name": "征服"
+        },
+        "FNgjrxzFVeMzwMtZ": {
+          "name": "歷史"
+        },
+        "hxCjuOCUqJpKRER8": {
+          "name": "威嚇"
+        }
+      },
+      "items": {
+        "55P7ZijSbQeVHCw4": {
+          "name": "褻瀆法陣",
+          "description": "<p><em>倒數 (1d8)</em>。當 @Lookup[@name] 第一次被聚焦時，啟動倒數。當倒數觸發時，啟動一個覆蓋 @Lookup[@name] 遙遠距離內某個區域的魔法法陣。該區域內的目標處於脆弱，直到離開法陣。對 @Lookup[@name] 造成致命傷即可移除此法陣。</p>",
+          "actions": {
+            "mHeYZ8e8MbkGz22d": {
+              "name": "法陣",
+              "description": "<p>啟動一個覆蓋 @Lookup[@name] 遙遠距離內某個區域的魔法法陣。該區域內的目標處於脆弱，直到離開法陣。對 @Lookup[@name] 造成致命傷即可移除此法陣。</p>"
+            },
+            "4x13WyksHU0u0j20": {
+              "name": "啟動倒數",
+              "description": "<p><em>倒數 (1d8)</em>。當 @Lookup[@name] 第一次被聚焦時，啟動倒數。</p>"
+            }
+          },
+          "effects": {
+            "KlTKlZXjdXQ9v6qB": {
+              "name": "褻瀆法陣",
+              "description": "<p>你處於<em>脆弱</em>，直到你離開法陣。</p>"
+            }
+          }
+        },
+        "tQRotPLi3eokgUdM": {
+          "name": "末日使者",
+          "description": "<p>當一個目標因 @Lookup[@name] 的攻擊標記 HP 時，該目標遙遠距離內的所有 PC 各失去 1 點希望。</p>",
+          "actions": {
+            "liwKSCTmQqZasAf6": {
+              "name": "失去希望"
+            }
+          }
+        },
+        "AP7W9ruUCdTHO69S": {
+          "name": "無盡軍團",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，召喚數量等同於 PC 數量兩倍的 @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{墮落突擊隊}。這些突擊隊出現在遙遠距離處。</p>",
+          "actions": {
+            "SrU7qbh8LcOgfozT": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "zypNlBVfuaHVw1M4": {
+          "name": "衰敗護甲",
+          "description": "<p>當 @Lookup[@name] 承受傷害時，將該傷害降低 <strong>1d10</strong>。</p>",
+          "actions": {
+            "REOzNvunSAU3UcEx": {
+              "name": "擲 d10"
+            }
+          }
+        },
+        "ReWtcLE5akrSauI1": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "i1Wmh6Mok4Qsur00": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "ct5vhSsNP25arggo": {
+          "name": "不懈 (3)",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦三次。照常消耗恐懼來聚焦他們。</p>",
+          "actions": {
+            "BoDTEH8Y6i9G1d4R": {
+              "name": "聚焦：不懈"
+            }
+          }
+        },
+        "t8yOkGWmPgQ6EbIr": {
+          "name": "碎裂打擊",
+          "description": "<p><strong>標記 1 點壓力</strong>，對非常靠近距離內的所有目標進行一次標準攻擊。@Lookup[@name] 成功對抗的 PC 會失去數量等同於其因本次攻擊所標記 HP 的希望。</p>",
+          "actions": {
+            "t1GhGnEhNYyJ7p2U": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "10YIQl0lvCJXZLfX": {
+      "name": "骷髏戰士",
+      "description": "<p>一具沾滿泥土、手持鏽蝕刀刃的骷髏。</p>",
+      "motivesAndTactics": "裝死、圍攻、竊取皮膚",
+      "attackName": "劍",
+      "items": {
+        "ouvJweENF1kLYcOT": {
+          "name": "只剩骨頭",
+          "description": "<p>@Lookup[@name] 對物理傷害具有抗性。</p>",
+          "effects": {
+            "zTepuF1Z5OObQdSi": {
+              "name": "只剩骨頭",
+              "description": "<p>該戰士對物理傷害具有抗性。</p>"
+            }
+          }
+        },
+        "hYl31ThCmZdc0MFa": {
+          "name": "不肯死透",
+          "description": "<p>當 @Lookup[@name] 被擊敗時，你可以聚焦他們並擲一顆 <strong>d6</strong>。結果為 6 時，若戰場上還有其他敵手，@Lookup[@name] 以未標記 HP 的狀態重新成形。</p>",
+          "actions": {
+            "QnuFrptj8oARaA3i": {
+              "name": "使用",
+              "description": "<p>當該戰士被擊敗時，你可以聚焦他們並擲一顆 <strong>d6</strong>。結果為 6 時，若戰場上還有其他敵手，該戰士以未標記 HP 的狀態重新成形。</p>"
+            }
+          }
+        }
+      }
+    },
+    "0ts6CGd93lLqGZI5": {
+      "name": "弓手中隊",
+      "description": "<p>一群受過訓練、持有巨弓的弓手。</p>",
+      "motivesAndTactics": "保持隊形、存活、齊射",
+      "attackName": "長弓",
+      "effects": {
+        "bq8hTzQoCXmA3xad": {
+          "name": "集群"
+        }
+      },
+      "items": {
+        "Wuf5y9tJ88BwzLv2": {
+          "name": "集中齊射",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，以遙遠距離內的一點為目標。對該點靠近距離內的所有目標，具有優勢地進行一次攻擊。@Lookup[@name] 成功對抗的目標承受 <strong>1d10+4</strong> 物理傷害。</p>",
+          "actions": {
+            "uG7Hl2DqaT69aNs1": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "uPwtE9d63PHtQitG": {
+          "name": "集群",
+          "description": "<p>當 @Lookup[@name] 已標記一半或更多 HP 時，其標準攻擊改為造成 <strong>@Lookup[@system.attack.altDamageFormula]</strong> 物理傷害。</p>"
+        },
+        "ayGHTtyjSuIR4BrV": {
+          "name": "壓制射擊",
+          "description": "<p><strong>標記 1 點壓力</strong>，以遙遠距離內的一點為目標。直到下一次擲出帶有恐懼為止，移動到該點靠近距離內的生物必須進行敏捷反應擲骰。失敗時，承受 <strong>2d6+3</strong> 物理傷害。成功時，承受一半傷害。</p>",
+          "actions": {
+            "mH6mmJIMM1fwzePt": {
+              "name": "敏捷擲骰"
+            }
+          }
+        }
+      }
+    },
+    "1fkLQXVtmILqfJ44": {
+      "name": "微型紅色黏液怪",
+      "description": "<p>一小團會移動、半透明且如火燃燒的紅色黏液。</p>",
+      "motivesAndTactics": "燃燒、偽裝",
+      "attackName": "黏液附肢",
+      "items": {
+        "zsUMP2qNmNpVHwk0": {
+          "name": "燃燒",
+          "description": "<p>當近接距離內的一個生物對 @Lookup[@name] 造成傷害時，該生物承受 <strong>1d6</strong> 直接魔法傷害。</p>",
+          "actions": {
+            "cHaEnBwinVKmoS9s": {
+              "name": "傷害",
+              "description": "<p>當近接距離內的一個生物對該黏液怪造成傷害時，該生物承受 <strong>1d6</strong> 直接魔法傷害。</p>"
+            }
+          }
+        }
+      }
+    },
+    "eArAPuB38CNR0ZIM": {
+      "name": "火山龍：熔火災厄",
+      "description": "<p><em>因傷口而狂怒，巨龍迸裂成熔融岩漿。</em></p>",
+      "motivesAndTactics": "以熔岩澆灌、焚盡、擊退入侵者、重新站位",
+      "attackName": "熔岩覆爪",
+      "experiences": {
+        "vHEB38ko8sY3S0ox": {
+          "name": "自上方狩獵"
+        }
+      },
+      "items": {
+        "qYFoyDSdZ5X2h245": {
+          "name": "灰燼復仇",
+          "description": "<p>當 @Lookup[@name] 標記其最後 1 HP 時，將其替換為 @UUID[Compendium.daggerheart.adversaries.Actor.pMuXGCSOQaxpi5tb]{灰燼暴君}，並立即聚焦該敵手。</p>",
+          "actions": {
+            "cFqFjemAfAjB0OB0": {
+              "name": "變形"
+            }
+          }
+        },
+        "Tw3PBsg0Vo74N3pm": {
+          "name": "龜裂鱗片",
+          "description": "<p>當 @Lookup[@name] 承受傷害時，擲數量等同於已標記 HP 的 d6。每有一顆結果為 4 或更高，你獲得 1 點恐懼。</p>"
+        },
+        "NuksKUrbf4yj4vR2": {
+          "name": "噴發",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，使熔岩從 @Lookup[@name] 的鱗片下噴發，令非常靠近距離內的區域充滿熔融岩漿。該區域內所有目標都必須成功通過敏捷反應擲骰，否則承受 <strong>4d6+6</strong> 物理傷害，並被擊退到靠近距離。此區域會持續保持為岩漿。@Lookup[@name] 以外的生物進入該區域，或在該區域內行動時，必須標記 6 HP。</p>",
+          "actions": {
+            "OpwKa8tQQoaEIZiS": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "3VdQdUDULZCQPvLZ": {
+          "name": "熔岩噴濺",
+          "description": "<p>當 @Lookup[@name] 因非常靠近距離內的一次攻擊承受致命傷時，熔融血液會從傷口噴湧而出，對攻擊者造成 <strong>2d10+4</strong> 直接物理傷害。</p>",
+          "actions": {
+            "WtrAv8peQ71OBoO1": {
+              "name": "傷害"
+            }
+          }
+        },
+        "DVtxHnbvNDz2POSD": {
+          "name": "不懈 (3)",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦三次。照常消耗恐懼來聚焦他們。</p>",
+          "actions": {
+            "ngzXlah4Lv3eK6i5": {
+              "name": "聚焦：不懈"
+            }
+          }
+        },
+        "bpjpHxf6tj4i3H4r": {
+          "name": "碎裂威勢",
+          "description": "<p><strong>標記 1 點壓力</strong>，對非常靠近距離內的一個目標發動攻擊。成功時，目標承受 <strong>4d8+1</strong> 物理傷害、失去 1 點希望，並被擊退到靠近距離。@Lookup[@name] 清除 1 點壓力。</p>",
+          "actions": {
+            "YNw3E6309te5JPoM": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "2mK8kxfp2WBUeBri": {
+          "name": "火山吐息",
+          "description": "<p>當 @Lookup[@name] 承受重傷時，擲一顆 <strong>d10</strong>。結果為 8 或更高時，@Lookup[@name] 朝面前遙遠距離內噴吐一股熔岩。該區域內所有目標都必須進行敏捷反應擲骰。失敗的目標承受 <strong>2d10+4</strong> 物理傷害、標記 <strong>1d4</strong> 點壓力，並處於脆弱直到其清除 1 點壓力。成功的目標承受一半傷害，並必須標記 1 點壓力。</p>",
+          "actions": {
+            "OhrssSQhmciZt1Rm": {
+              "name": "擲 d10",
+              "description": "<p>當 @Lookup[@name] 承受重傷時，擲一顆 <strong>d10</strong>。結果為 8 或更高時，@Lookup[@name] 朝面前遙遠距離內噴吐一股熔岩。</p>"
+            },
+            "LBNvfABGWcrygpQM": {
+              "name": "反應擲骰",
+              "description": "<p>該區域內所有目標都必須進行敏捷反應擲骰。失敗的目標承受 <strong>2d10+4</strong> 物理傷害、標記 <strong>1d4</strong> 點壓力，並處於脆弱直到其清除 1 點壓力。成功的目標承受一半傷害，並必須標記 1 點壓力。</p>"
+            }
+          },
+          "effects": {
+            "xmzA6NC9zrulhzQs": {
+              "name": "火山吐息",
+              "description": "<p><em>脆弱</em>，直到你清除 1 點壓力。</p>"
+            }
+          }
+        }
+      }
+    },
+    "hxZ0sgoFJubh5aj6": {
+      "name": "墮落軍閥：碎界者",
+      "description": "<p><em>一位墮落神祇，籠罩在狂怒與怨恨之中，承載著數千年摧折英雄意志的經驗。</em></p>",
+      "motivesAndTactics": "腐化、支配、懲罰、擊潰弱者",
+      "attackName": "倒刺長鞭",
+      "experiences": {
+        "xmyO4KEYcwlFc0Xk": {
+          "name": "征服"
+        },
+        "DKyCdPkOjtgaCsjU": {
+          "name": "歷史"
+        },
+        "v1rgbqkBK4goqrl3": {
+          "name": "威嚇"
+        }
+      },
+      "items": {
+        "48tIwFQr64IQ5LaY": {
+          "name": "吞噬一切的狂怒",
+          "description": "<p><em>倒數（遞減 8）</em>。當 @Lookup[@name] 第一次被聚焦時，啟動倒數。當倒數觸發時，創造一股具現狂怒的洪流，將血肉從骨頭上撕裂。遙遠距離內所有目標都必須進行風度反應擲骰。失敗的目標承受 <strong>2d6+10</strong> 直接魔法傷害。成功的目標承受一半傷害。每有一個 HP 因此傷害被標記，就在標記該 HP 的目標非常靠近距離內召喚一個 @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{墮落突擊隊}。若倒數的最大值曾遞減至 0，@Lookup[@name] 標記所有剩餘 HP，且遙遠距離內所有目標都必須標記所有剩餘 HP 並進行死亡行動。</p>",
+          "actions": {
+            "rgy5wXyXJWh6uWxC": {
+              "name": "反應擲骰",
+              "description": "<p>當倒數觸發時，創造一股具現狂怒的洪流，將血肉從骨頭上撕裂。遙遠距離內所有目標都必須進行風度反應擲骰。失敗的目標承受 <strong>2d6+10</strong> 直接魔法傷害。成功的目標承受一半傷害。每有一個 HP 因此傷害被標記，就在標記該 HP 的目標非常靠近距離內召喚一個 @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{墮落突擊隊}。若倒數的最大值曾遞減至 0，@Lookup[@name] 標記所有剩餘 HP，且遙遠距離內所有目標都必須標記所有剩餘 HP 並進行死亡行動。</p>"
+            },
+            "8e3BHmOFLvRwPbTW": {
+              "name": "啟動倒數",
+              "description": "<p><em>倒數（遞減 8）</em>。當 @Lookup[@name] 第一次被聚焦時，啟動倒數。</p>"
+            }
+          }
+        },
+        "v74W0MUqVi9vPUEw": {
+          "name": "末日使者",
+          "description": "<p>當一個目標因 @Lookup[@name] 的攻擊標記 HP 時，該目標遙遠距離內的所有 PC 都必須失去 1 點希望。</p>",
+          "actions": {
+            "WEBPJCbXfBeyHFJ4": {
+              "name": "失去希望"
+            }
+          }
+        },
+        "onaJxgnUtf0ZDyD4": {
+          "name": "噴火板甲",
+          "description": "<p>當 @Lookup[@name] 承受傷害時，將該傷害降低 <strong>2d10</strong>。</p>",
+          "actions": {
+            "djEIhnCsuCUdwC0m": {
+              "name": "擲 2d10"
+            }
+          }
+        },
+        "RscRTl8U8u6WcwAB": {
+          "name": "我從未嘗過敗績",
+          "description": "<p>當 @Lookup[@name] 標記其最後 1 HP 時，將其替換為 @UUID[Compendium.daggerheart.adversaries.Actor.RXkZTwBRi4dJ3JE5]{墮落軍閥：不敗冠軍}，並立即聚焦該敵手。</p>"
+        },
+        "feb6vTfDsi1yQLpn": {
+          "name": "不懈 (2)",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦兩次。照常消耗恐懼來聚焦他們。</p>",
+          "actions": {
+            "9IHzeKjP35M5jj3b": {
+              "name": "聚焦：不懈"
+            }
+          }
+        },
+        "PVLjJaQLH3LK3svk": {
+          "name": "折磨鞭擊",
+          "description": "<p><strong>標記 1 點壓力</strong>，對非常靠近距離內的所有目標進行一次標準攻擊。當一個目標使用護甲降低本次攻擊的傷害時，他們必須標記 2 個護甲格。</p>",
+          "actions": {
+            "zMVhUekP8pcyQGFR": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "1zuyof1XuIfi3aMG": {
+      "name": "鋸齒刀狙擊手",
+      "description": "<p>一名瘦長的強盜，從掩護中以短弓出擊。</p>",
+      "motivesAndTactics": "伏擊、躲藏、牟利、重新站位",
+      "attackName": "短弓",
+      "experiences": {
+        "GLqSqPJcyKHQYMtO": {
+          "name": "潛行"
+        }
+      },
+      "items": {
+        "adPXzpvLREjN3len": {
+          "name": "無形打擊",
+          "description": "<p>若 @Lookup[@name] 對一個目標進行成功的標準攻擊時處於<em>隱匿</em>，他們造成 <strong>1d10+4</strong> 物理傷害，而非標準傷害。</p>",
+          "actions": {
+            "2eX7P0wSfbKKu8dJ": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "3aAS2Qm3R6cgaYfE": {
+      "name": "石怨魂",
+      "description": "<p>一名潛行獵手，像悄行的山獅，身體由板岩灰的石頭構成。</p>",
+      "motivesAndTactics": "保衛領地、孤立獵物、潛行跟蹤",
+      "attackName": "撕咬與利爪",
+      "experiences": {
+        "lRo2QTdqPE3kwCHW": {
+          "name": "石感"
+        }
+      },
+      "items": {
+        "9Z0i0uURfBMVIapJ": {
+          "name": "雪崩咆哮",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，在洞穴中咆哮並引發塌方。靠近距離內所有目標都必須成功通過敏捷反應擲骰 (14)，否則承受 <strong>2d10</strong> 物理傷害。瓦礫可以透過進展倒數 (8) 清除。</p>",
+          "actions": {
+            "4UGEEuK9XY8leCBV": {
+              "name": "反應擲骰"
+            },
+            "UurIzyyMRAJc2DUX": {
+              "name": "啟動倒數",
+              "description": "<p>瓦礫可以透過<em>進展倒數 (8)</em> 清除。</p>"
+            }
+          }
+        },
+        "faM1UzclP0X3ZrkJ": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "IIZPctjF4MJkWs4b": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "tQgxiSS48TJ3X1Dl": {
+          "name": "岩石伏擊",
+          "description": "<p>處於<em>隱匿</em>時，<strong>標記 1 點壓力</strong>，躍入非常靠近距離內一個目標的近接距離。目標必須成功通過敏捷或本能反應擲骰 (15)，否則承受 <strong>2d8</strong> 物理傷害並暫時被縛。</p>",
+          "actions": {
+            "E8C2Nd4mwcGTXoXb": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "6UgMuuJ8ZygbCsDh": {
+              "name": "岩石伏擊"
+            }
+          }
+        },
+        "SL5JOOefJEeWJCSz": {
+          "name": "石行者",
+          "description": "<p>@Lookup[@name] 可以像穿過空氣一樣輕易穿過石頭與泥土。位於石頭或泥土中時，他們處於隱匿，並對所有傷害免疫。</p>"
+        }
+      }
+    },
+    "2UeZ0tEe7AzgSJNd": {
+      "name": "壯碩殭屍",
+      "description": "<p>一具大型屍體，因腐敗而腫脹並充滿怒意。</p>",
+      "motivesAndTactics": "碾碎、破壞、拋撒碎石、猛砸",
+      "attackName": "猛砸",
+      "experiences": {
+        "BKNynHS8sUlJSt9P": {
+          "name": "附帶傷害"
+        },
+        "Kq5ZfACqF0EIjKIq": {
+          "name": "投擲"
+        }
+      },
+      "items": {
+        "LP7xVLMTkJsmiIvl": {
+          "name": "撕裂兩半",
+          "description": "<p>對一個被 @Lookup[@name]<em>被縛</em>的目標，具有優勢地進行一次標準攻擊。成功時，該攻擊造成直接傷害。</p>",
+          "actions": {
+            "qCcWw60cPZnEWbpG": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "69reUZ5tv3splqyO": {
+          "name": "撕扯裂開",
+          "description": "<p>當 @Lookup[@name] 的標準攻擊成功時，你可以<strong>標記 1 點壓力</strong>，使目標暫時被縛，並迫使其標記 2 點壓力。</p>",
+          "actions": {
+            "xV1z3dk9c7jIkk7v": {
+              "name": "傷害"
+            }
+          },
+          "effects": {
+            "CjMrSdL6kgD8mKRQ": {
+              "name": "撕扯裂開"
+            }
+          }
+        },
+        "yBaLF9DwPH2GSRKf": {
+          "name": "緩慢",
+          "description": "<p>當你聚焦 @Lookup[@name]，且其數值區上沒有指示物時，他們尚不能行動。在其數值區上放置一個指示物，並描述他們正在準備做什麼。當你聚焦 @Lookup[@name]，且其數值區上有指示物時，清除該指示物，且他們可以行動。</p>"
+        }
+      }
+    },
+    "5s8wSvpyC5rxY5aD": {
+      "name": "巨人新兵",
+      "description": "<p>一名穿著借來護甲的巨人戰士。</p>",
+      "motivesAndTactics": "痛擊、謀生、壓倒、恐嚇",
+      "attackName": "戰鎚",
+      "items": {
+        "FMgB28X1LammRInU": {
+          "name": "集群攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並進行一次共同攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將這些傷害合併計算。</p>",
+          "actions": {
+            "wez1xgy9vScux9wi": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "OB05ek8TQpauEjCQ": {
+          "name": "嘍囉 (7)",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 7 點傷害，便額外擊敗一個該攻擊距離內且攻擊會成功命中的嘍囉。</p>"
+        }
+      }
+    },
+    "ladm7wykhZczYzrQ": {
+      "name": "火山龍：黑曜捕食者",
+      "description": "<p><em>一頭巨大的有翼生物，覆有黑曜石鱗片，爪子鋒利得不可思議。</em></p>",
+      "motivesAndTactics": "守衛巢穴、俯衝轟炸、飛行、狩獵、威嚇",
+      "attackName": "黑曜爪",
+      "experiences": {
+        "f1s2ZDASAlkUVnYT": {
+          "name": "自上方狩獵"
+        }
+      },
+      "items": {
+        "8bMOItTuL7PfAYcJ": {
+          "name": "雪崩尾擊",
+          "description": "<p><strong>標記 1 點壓力</strong>，對靠近距離內的所有目標發動攻擊。@Lookup[@name] 成功對抗的目標承受 <strong>4d6+4</strong> 物理傷害並被擊倒。</p>",
+          "actions": {
+            "23y0BoufIgNq62j9": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "qtIaAZDW8QsjILgb": {
+              "name": "雪崩尾擊",
+              "description": "<p><em>脆弱</em>，直到你下一次擲出帶有希望。</p>"
+            }
+          }
+        },
+        "5wLxyaWJuUhkx1EX": {
+          "name": "俯衝轟炸",
+          "description": "<p>若 @Lookup[@name] 正在飛行，標記 1 點<strong>壓力</strong>，選擇遙遠距離內的一點。移動到該點，並對非常靠近距離內的所有目標發動攻擊。@Lookup[@name] 成功對抗的目標承受 <strong>2d10+6</strong> 物理傷害，且必須標記 1 點壓力並失去 1 點希望。</p>",
+          "actions": {
+            "OpAT9nxlbgvnhdBg": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "5llfnRwO7mfzDFgT": {
+          "name": "噴發狂怒",
+          "description": "<p>當 @Lookup[@name] 標記其最後 1 HP 時，將其替換為 @UUID[Compendium.daggerheart.adversaries.Actor.eArAPuB38CNR0ZIM]{熔火災厄}，並立即聚焦該敵手。</p>",
+          "actions": {
+            "OxGkCGgIl4vGFufD": {
+              "name": "變形"
+            }
+          }
+        },
+        "oN5za5NKi2qAXJ0e": {
+          "name": "飛行中",
+          "description": "<p>飛行期間，@Lookup[@name] 的難度獲得 +3 加值。</p>",
+          "effects": {
+            "8o8yG73ZfrZ3hb5i": {
+              "name": "飛行中",
+              "description": "<p>飛行期間，黑曜捕食者的難度獲得 +3 加值。</p>"
+            }
+          }
+        },
+        "rh4cZ8EKTUmZ7Y6T": {
+          "name": "黑曜鱗片",
+          "description": "<p>@Lookup[@name] 對物理傷害具有抗性。</p>",
+          "effects": {
+            "Jr9SlkRnkroulYhy": {
+              "name": "黑曜鱗片",
+              "description": "<p>黑曜捕食者對物理傷害具有抗性。</p>"
+            }
+          }
+        },
+        "hnr2drwGFJAXRJLo": {
+          "name": "不懈 (2)",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦兩次。照常消耗恐懼來聚焦他們。</p>",
+          "actions": {
+            "XuhmupOVJj8ae6q0": {
+              "name": "聚焦：不懈"
+            }
+          }
+        }
+      }
+    },
+    "89yAh30vaNQOALlz": {
+      "name": "酸液掘地蟲",
+      "description": "<p>一隻馬匹大小的昆蟲，擁有挖掘爪與酸性血液。</p>",
+      "motivesAndTactics": "挖掘、拖走、進食、重新站位",
+      "attackName": "利爪",
+      "experiences": {
+        "pe7OIoJsqlpMXEvs": {
+          "name": "震動感知"
+        }
+      },
+      "items": {
+        "aNIVT5LKhwLyjKpI": {
+          "name": "酸液浴",
+          "description": "<p>當 @Lookup[@name] 承受致命傷時，靠近距離內的所有生物都被其酸性血液潑灑，承受 <strong>1d10</strong> 物理傷害。這次噴濺會使非常靠近距離內的地面覆滿血液，且 @Lookup[@name] 以外所有穿越其中的生物都承受 <strong>1d6</strong> 物理傷害。</p>",
+          "actions": {
+            "XbtTzOBvlTaxOKTy": {
+              "name": "噴濺"
+            },
+            "xpcp1ECTWF20kxve": {
+              "name": "酸液地面",
+              "description": "<p>這次噴濺會使非常靠近距離內的地面覆滿血液，且 @Lookup[@name] 以外所有穿越其中的生物都承受 <strong>1d6</strong> 物理傷害。</p>"
+            }
+          }
+        },
+        "ctXYwil2D1zfsekT": {
+          "name": "大地噴發",
+          "description": "<p><strong>標記 1 點壓力</strong>，使 @Lookup[@name] 破土而出。非常靠近距離內的所有生物都必須成功通過敏捷反應擲骰，否則被擊倒，使其脆弱直到下一次行動。</p>",
+          "actions": {
+            "4ppSeiTdbqnMzWAs": {
+              "name": "反應擲骰"
+            }
+          },
+          "effects": {
+            "9PsnogEPsp1OOK64": {
+              "name": "大地噴發"
+            }
+          }
+        },
+        "MFmGN6Tbf5GYxrQ9": {
+          "name": "不懈 (3)",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦三次。照常消耗恐懼來聚焦他們。</p>",
+          "actions": {
+            "3lGGgkxnzgUwHGIp": {
+              "name": "聚焦：不懈"
+            }
+          }
+        },
+        "UpFsnlbZkyvM2Ftv": {
+          "name": "噴吐酸液",
+          "description": "<p>對 @Lookup[@name] 面前靠近距離內的所有目標發動攻擊。@Lookup[@name] 成功對抗的目標承受 <strong>2d6</strong> 物理傷害，且必須標記一個護甲格但不獲得其好處（仍可使用護甲降低傷害）。若他們不能標記護甲格，則必須額外標記 1 HP，且你獲得 1 點恐懼。</p><p>@Template[type:inFront|range:c]</p>",
+          "actions": {
+            "yd10HwK6Wa3OEvv2": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "5tCkhnBByUIN5UdG": {
+      "name": "幽魂弓手",
+      "description": "<p>一名鬼魅般的戰士，持有乙太長弓；在其守護對象仍處脆弱時，無法離去。</p>",
+      "motivesAndTactics": "穿過固體物件、遠離混戰、重演舊戰",
+      "attackName": "長弓",
+      "experiences": {
+        "d0ynwl3Sk57JFfpw": {
+          "name": "古代知識"
+        }
+      },
+      "items": {
+        "qvJRjKrdr6MG05iJ": {
+          "name": "幽魂",
+          "description": "<p>@Lookup[@name] 對物理傷害具有抗性。<strong>標記 1 點壓力</strong>，穿過固體物件移動最多靠近距離。</p>",
+          "actions": {
+            "kkKfo1gwetxB3tFQ": {
+              "name": "標記壓力",
+              "description": "<p><strong>標記 1 點壓力</strong>，穿過固體物件移動最多靠近距離。</p>"
+            }
+          },
+          "effects": {
+            "xNkkl7nwKFkiB9Rv": {
+              "name": "幽魂",
+              "description": "<p>該弓手對物理傷害具有抗性。</p>"
+            }
+          }
+        },
+        "0h4IVmCgWXyQngAw": {
+          "name": "選定目標",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，對遙遠距離內、且位於至少兩名其他 PC 非常靠近距離內的一名 PC 發動攻擊。成功時，目標承受 <strong>2d8+12</strong> 物理傷害。</p>",
+          "actions": {
+            "KahJnM94QQfy6oMK": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "pMuXGCSOQaxpi5tb": {
+      "name": "火山龍：灰燼暴君",
+      "description": "<p><em>從未有敵人膽敢如此傷害這頭巨龍。當熔岩沉降，一切都如巨龍過去的敵人般被碾成灰燼。</em></p>",
+      "motivesAndTactics": "窒息、飛行、威嚇、殺戮或被殺",
+      "attackName": "爪與牙",
+      "experiences": {
+        "wOdWWjFaanbmRXYg": {
+          "name": "自上方狩獵"
+        }
+      },
+      "items": {
+        "uWiyaJPXcoW06pOM": {
+          "name": "末日亂舞",
+          "description": "<p><em>倒數 (1d12)</em>。<strong>消耗 1 點恐懼</strong>以啟動。當一名 PC 擲出帶有恐懼時，倒數推進。當倒數觸發時，@Lookup[@name] 劇烈翻騰，造成環境傷害（例如地震、雪崩或牆壁坍塌）。遙遠距離內所有目標都必須進行力量反應擲骰。失敗的目標承受 2d10+10 物理傷害，並被瓦礫被縛，直到成功通過力量擲骰掙脫。成功的目標承受一半傷害。若 @Lookup[@name] 在此倒數啟動期間被擊敗，其臨死掙扎造成的毀滅會立刻觸發倒數。</p>",
+          "actions": {
+            "OznXxmwiPwzuFPQZ": {
+              "name": "反應擲骰",
+              "description": "<p>當倒數觸發時，@Lookup[@name] 劇烈翻騰，造成環境傷害（例如地震、雪崩或牆壁坍塌）。遙遠距離內所有目標都必須進行力量反應擲骰。失敗的目標承受 2d10+10 物理傷害，並被瓦礫被縛，直到成功通過力量擲骰掙脫。成功的目標承受一半傷害。若 @Lookup[@name] 在此倒數啟動期間被擊敗，其臨死掙扎造成的毀滅會立刻觸發倒數。</p>"
+            },
+            "rZ7IwBnDzw7VmBT6": {
+              "name": "啟動倒數",
+              "description": "<p><em>倒數 (1d12)</em>。<strong>消耗 1 點恐懼</strong>以啟動。當一名 PC 擲出帶有恐懼時，倒數推進。</p>"
+            }
+          },
+          "effects": {
+            "YUjdwrEZ4zn7WR9X": {
+              "name": "末日亂舞",
+              "description": "<p>你被瓦礫<em>被縛</em>，直到成功通過力量擲骰掙脫。</p>"
+            }
+          }
+        },
+        "ggCol5LQ2ZpeQjly": {
+          "name": "灰燼雲",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，砸擊地面並在遙遠距離內揚起灰燼。位於灰燼雲中時，目標的行動擲骰具有劣勢。灰燼雲會在下一次敵手被聚焦時消散。</p>",
+          "actions": {
+            "UrD4A68IBJgyfvvt": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "LeOYwp1GhN59NIHa": {
+          "name": "灰歸灰",
+          "description": "<p>當一名 PC 在 @Lookup[@name] 靠近距離內擲骰失敗時，他們失去 1 點希望，且你獲得 1 點恐懼。若該 PC 無法失去希望，他們必須標記 1 HP。</p>",
+          "actions": {
+            "q6gbeIrGMII6IeiM": {
+              "name": "失去希望"
+            }
+          }
+        },
+        "8d4bCyFvNq3NymUK": {
+          "name": "困獸",
+          "description": "<p><strong>標記 1 點壓力</strong>，而不是消耗 1 點恐懼來聚焦 @Lookup[@name]。</p>",
+          "actions": {
+            "nIBoqkOFWx0vpbnj": {
+              "name": "標記壓力",
+              "description": "<p><strong>標記 1 點壓力</strong>，而不是消耗 1 點恐懼來聚焦灰燼暴君。</p>"
+            }
+          }
+        },
+        "AXhSVGL33i0j6DAw": {
+          "name": "絕望暴衝",
+          "description": "<p><strong>標記 1 點壓力</strong>，對靠近距離內的所有目標發動攻擊。@Lookup[@name] 成功對抗的目標承受 <strong>2d20+2</strong> 物理傷害，被擊退到其原本所在位置的靠近距離，並必須標記 1 點壓力。</p>",
+          "actions": {
+            "3glUQAcsLBcCumnS": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "jOojMjb779Kea1ZV": {
+          "name": "受傷雙翼",
+          "description": "<p>飛行期間，@Lookup[@name] 的難度獲得 +1 加值。</p>",
+          "effects": {
+            "zCi90lgFAaA7yrJG": {
+              "name": "受傷雙翼",
+              "description": "<p>飛行期間，灰燼暴君的難度獲得 +1 加值。</p>"
+            }
+          }
+        },
+        "saz3Vr0xgfAl10tU": {
+          "name": "不懈 (4)",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦四次。照常消耗恐懼來聚焦他們。</p>",
+          "actions": {
+            "cvhKUhLycuEeloKH": {
+              "name": "聚焦：不懈"
+            }
+          }
+        }
+      }
+    },
+    "4nqv3ZwJGjnmic8j": {
+      "name": "克拉肯",
+      "description": "<p>一頭傳說中的海中巨獸，比最大的蓋倫帆船還要龐大，擁有佈滿吸盤的觸手與駭人的巨口。</p>",
+      "motivesAndTactics": "吞食、碾碎、溺斃、擒抱",
+      "attackName": "觸手",
+      "experiences": {
+        "auixJ5ypouNbU5iu": {
+          "name": "游泳"
+        }
+      },
+      "items": {
+        "eksa3E2ecBgdib6h": {
+          "name": "沸水衝擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，朝最多遙遠距離的一條線上任意數量目標噴出沸水。所有目標都必須成功通過敏捷反應擲骰，否則承受 <strong>4d6+9</strong> 物理傷害。若目標標記護甲格來降低傷害，也必須標記 1 點壓力。</p>",
+          "actions": {
+            "pHZUiZRSj4FuG0uK": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "vz2BWhispgR7mSWF": {
+          "name": "擒抱並溺斃",
+          "description": "<p>對靠近距離內的一個目標進行攻擊擲骰。成功時，<strong>標記 1 點壓力</strong>，用觸手抓住目標並將其拖入水下。目標處於<em>被縛</em>與<em>脆弱</em>，直到成功通過力量擲骰掙脫，或 @Lookup[@name] 承受重傷或更高傷害。以此方式處於<em>被縛</em>與<em>脆弱</em>時，目標進行行動擲骰時必須標記 1 點壓力。</p>",
+          "actions": {
+            "SX2Y4OapGEawl17j": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "Xes6ZIE01CCN67KF": {
+              "name": "擒抱並溺斃",
+              "description": "<p>你處於<em>被縛</em>與<em>脆弱</em>，直到成功通過力量擲骰掙脫，或克拉肯承受重傷或更高傷害。以此方式處於<em>被縛</em>與<em>脆弱</em>時，你進行行動擲骰時必須標記 1 點壓力。</p>"
+            }
+          }
+        },
+        "z01hq9CKFTupyRwT": {
+          "name": "眾多觸手",
+          "description": "<p>當 @Lookup[@name] 已標記 7 HP 或更少時，其標準攻擊可以對距離內兩個目標發動。</p>"
+        },
+        "m4aybzb8tXWHelDU": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "hXQtIGmSaWKMOuFB": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "1YxbPc8C0X64w1JN": {
+          "name": "不懈 (3)",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦三次。照常消耗恐懼來聚焦他們。</p>",
+          "actions": {
+            "420LQBs27zQTAXfY": {
+              "name": "聚焦：不懈"
+            }
+          }
+        }
+      }
+    },
+    "2nXz4ilAY4xuhKLm": {
+      "name": "蹣跚殭屍",
+      "description": "<p>一具被賦予動能的屍體，步伐搖晃，只受飢餓驅使。</p>",
+      "motivesAndTactics": "吞食、飢餓、群起圍攻敵人、撕碎血肉",
+      "attackName": "撕咬",
+      "items": {
+        "iiOjamlZIuhpDC8W": {
+          "name": "駭人",
+          "description": "<p>因 @Lookup[@name] 的攻擊而標記 HP 的目標，也必須標記 1 點壓力。</p>",
+          "actions": {
+            "JUw16Jag9uTfBmKZ": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "IpUWqXjwP2Lp5Zhs": {
+          "name": "多到難以應付",
+          "description": "<p>當 @Lookup[@name] 位於一個生物的近接距離內，且至少另一個 @Lookup[@name] 位於靠近距離內時，所有對該生物的攻擊都具有優勢。</p>"
+        }
+      }
+    },
+    "65cSO3EQEh6ZH6Xk": {
+      "name": "幽魂隊長",
+      "description": "<p>一名鬼魅般的指揮官，率領部隊跨越死亡繼續作戰。</p>",
+      "motivesAndTactics": "穿過固體物件、重整部隊、重演舊戰",
+      "attackName": "長弓",
+      "experiences": {
+        "iDVbPwS24jkuGF8B": {
+          "name": "古代知識"
+        }
+      },
+      "items": {
+        "JU93RyfAB5XhZ6FN": {
+          "name": "幽魂",
+          "description": "<p>@Lookup[@name] 對物理傷害具有抗性。<strong>標記 1 點壓力</strong>，穿過固體物件移動最多靠近距離。</p>",
+          "actions": {
+            "k7RuXErgCsEBmhmk": {
+              "name": "標記壓力",
+              "description": "<p><strong>標記 1 點壓力</strong>，穿過固體物件移動最多靠近距離。</p>"
+            }
+          },
+          "effects": {
+            "kZhvwDvfcYQ10reO": {
+              "name": "幽魂",
+              "description": "<p>該隊長對物理傷害具有抗性。</p>"
+            }
+          }
+        },
+        "X0vtV30ACVVZ6NfF": {
+          "name": "堅守陣線",
+          "description": "<p>當 @Lookup[@name] 的幽魂盟友被迫進行反應擲骰時，你可以<strong>標記 1 點壓力</strong>，使那些盟友的該次擲骰獲得 +2 加值。</p>",
+          "actions": {
+            "aRg1bcPGUn69GPyB": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "b9wn9oVMne8E1OYx": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "tZKpqKdehnPxRsOc": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "7YVe4DfEWMNLXNvu": {
+          "name": "無盡戰役",
+          "description": "<p><strong>消耗 2 點恐懼</strong>，使最多 [[/r 1d4+1]] 名已被擊敗的幽魂盟友，在其最初出現的位置返回戰鬥（沒有標記 HP 或壓力）。</p>",
+          "actions": {
+            "eHmbN4aPLUuEoDQt": {
+              "name": "消耗恐懼"
+            }
+          }
+        }
+      }
+    },
+    "7ai2opemrclQe3VF": {
+      "name": "王國騎士",
+      "description": "<p>一名勳章加身的士兵，穿著重甲並騎乘強健坐騎。</p>",
+      "motivesAndTactics": "衝垮敵人、追求榮耀、展現支配",
+      "attackName": "長劍",
+      "experiences": {
+        "EvssVXZXBdTiin7U": {
+          "name": "古代知識"
+        },
+        "uTh4UDSemwMxZ3wk": {
+          "name": "上流社會"
+        },
+        "5KpTT5V80T3kNwHG": {
+          "name": "戰術"
+        }
+      },
+      "items": {
+        "djKDZawLnGF1zkbY": {
+          "name": "騎兵衝鋒",
+          "description": "<p>若 @Lookup[@name] 正騎乘坐騎，移動最多遙遠距離並對一個目標進行一次標準攻擊。成功時，造成 <strong>2d8+4</strong> 物理傷害，且目標必須標記 1 點壓力。</p>",
+          "actions": {
+            "Mb079uPkaZgpo9y3": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "5ag5tOemPJToOoUq": {
+          "name": "騎士",
+          "description": "<p>當 @Lookup[@name] 騎乘坐騎時，其難度獲得 +2 加值。當其承受致命傷時，會被擊落坐騎並失去此好處，直到下一次被聚焦。</p>",
+          "effects": {
+            "w8wLcSsTiTU3mS7e": {
+              "name": "騎士",
+              "description": "<p>當該騎士騎乘坐騎時，其難度獲得 +2 加值。</p>"
+            }
+          }
+        },
+        "RoxNNIn0m9rHQDH8": {
+          "name": "為了王國！",
+          "description": "<p><strong>標記 1 點壓力</strong>，聚焦 <strong>[[/r 1d4+1]]</strong> 名盟友。以此方式被聚焦期間，他們發動的攻擊造成一半傷害。</p>",
+          "actions": {
+            "V5fLHHdTOita6u9f": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "ErWO4lqni81aRo7k": {
+          "name": "重甲",
+          "description": "<p>當 @Lookup[@name] 承受物理傷害時，將其降低 3。</p>",
+          "effects": {
+            "xZjvrNRRjskY3n3j": {
+              "name": "重甲",
+              "description": "<p>當該騎士承受物理傷害時，將其降低 3。</p>"
+            }
+          }
+        }
+      }
+    },
+    "3tqCjDwJAQ7JKqMb": {
+      "name": "低級惡魔",
+      "description": "<p>一個來自下方環界、渾身猩紅的生物，對所有凡人充滿狂怒。</p>",
+      "motivesAndTactics": "反覆無常地行動、圍堵目標、享受痛苦、折磨",
+      "attackName": "利爪",
+      "items": {
+        "kD9kO92V7t3IqZu8": {
+          "name": "一切皆須倒下",
+          "description": "<p>當一名 PC 在 @Lookup[@name] 靠近距離內擲出恐懼失敗時，該 PC 失去 1 點希望。</p>",
+          "actions": {
+            "XQ7QebA0iGvMti4A": {
+              "name": "希望傷害"
+            }
+          }
+        },
+        "lA7vcvS7oGT9NTSy": {
+          "name": "地獄火",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，在遙遠距離內降下地獄火。該區域內所有目標都必須進行敏捷反應擲骰。失敗的目標承受 <strong>1d20+3</strong> 魔法傷害。成功的目標承受一半傷害。</p>",
+          "actions": {
+            "nOzLQ0NJzeB3vKiV": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "w400aHTlADxDihpt": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "Cmd4f2gfxgOZsN6f": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "bpLBGTW1DmXPgIcx": {
+          "name": "收割者",
+          "description": "<p>在為 @Lookup[@name] 的攻擊擲傷害前，你可以<strong>標記 1 點壓力</strong>，使該傷害擲骰獲得等同於 @Lookup[@name] 目前已標記 HP 數量的加值。</p>",
+          "actions": {
+            "vZq3iaJrMzLYbqQN": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "4xoydX3YwsLujuaI": {
+          "name": "無情（2）",
+          "description": "<p>@Lookup[@name] 可以在一次 GM 行動中被聚焦最多兩次。第二次行動時，將其難度降低 2。</p>",
+          "actions": {
+            "lfYFbb71wWaR8DJs": {
+              "name": "聚焦：無情"
+            }
+          }
+        }
+      }
+    },
+    "A0SeeDzwjvqOsyof": {
+      "name": "外界憎惡",
+      "description": "<p>對生命的混沌嘲弄，形體不斷變化。</p>",
+      "motivesAndTactics": "拆毀、吞噬、侵蝕",
+      "attackName": "巨大偽足",
+      "items": {
+        "yGeHxe8Loe21QSgH": {
+          "name": "混沌形體",
+          "description": "<p>當 @Lookup[@name] 攻擊時，擲 <strong>2d4</strong>，並將結果作為其攻擊調整值。</p>"
+        },
+        "CoWjh12FkhDGYIie": {
+          "name": "迷亂存在",
+          "description": "<p>當一個目標因 @Lookup[@name] 承受傷害時，該目標必須進行本能反應擲骰。失敗時，其下一次行動擲骰具有劣勢，且你獲得 1 點恐懼。</p>",
+          "actions": {
+            "4diIu0AzPjitQ94k": {
+              "name": "反應擲骰"
+            }
+          },
+          "effects": {
+            "rpkjVdlJYI5dB99B": {
+              "name": "迷亂存在",
+              "description": "<p>你的下一次行動擲骰具有劣勢。</p>"
+            }
+          }
+        },
+        "K3MQO1I42nmfM2F2": {
+          "name": "現實震盪",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，震動 @Lookup[@name] 遙遠距離內的現實邊緣。該區域內所有目標都必須成功通過知識反應擲骰，否則從現實鬆脫直到場景結束。當從現實鬆脫的目標消耗希望，或標記護甲格、HP 或壓力時，必須使消耗或標記的數量加倍。</p>",
+          "actions": {
+            "7apNSLz8m7sxyLhU": {
+              "name": "反應擲骰"
+            }
+          },
+          "effects": {
+            "edEZER9ImWicMwRb": {
+              "name": "從現實鬆脫",
+              "description": "<p>直到場景結束前，你從現實鬆脫。當你消耗希望，或標記護甲格、HP 或壓力時，必須使消耗或標記的數量加倍。</p>"
+            }
+          }
+        },
+        "u9dR2Qh3swHZalXj": {
+          "name": "非真形體",
+          "description": "<p>當 @Lookup[@name] 承受傷害時，將其降低 <strong>1d20</strong>。若 @Lookup[@name] 因一次成功攻擊標記 1 HP 或更少，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "ohpbyDEgSTVJ7qaF": {
+              "name": "擲 d20"
+            }
+          }
+        }
+      }
+    },
+    "8VZIgU12cB3cvlyH": {
+      "name": "巨人馭獸師",
+      "description": "<p>一名身披皮革、手持長鞭與巨弓的戰士。</p>",
+      "motivesAndTactics": "指揮、謀生、機動、壓制、保護動物夥伴",
+      "attackName": "長弓",
+      "experiences": {
+        "YbbqdLfMo5V5yA0J": {
+          "name": "動物馴養"
+        }
+      },
+      "items": {
+        "w1oHm0NoEavQgUzl": {
+          "name": "致命夥伴",
+          "description": "<p>每個場景兩次，召喚一個由 @Lookup[@name] 控制的熊、凶暴狼，或類似的位階 1 動物敵手。該敵手出現在靠近距離內，並立刻被聚焦。</p>",
+          "actions": {
+            "eSRUMqpQDPRG9leg": {
+              "name": "召喚"
+            }
+          }
+        },
+        "6ZrDjgnWufJohkp1": {
+          "name": "釘縛打擊",
+          "description": "<p>對一個目標進行一次標準攻擊。成功時，你可以<strong>標記 1 點壓力</strong>，將其釘在附近表面上。被釘住的目標處於<em>被縛</em>，直到其以一次成功的靈巧或力量擲骰掙脫。</p>",
+          "actions": {
+            "ErwQgU4dwBcmZIBX": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "vb1sZCOLwDNLsr3j": {
+              "name": "釘縛打擊",
+              "description": "<p>你處於<em>被縛</em>，直到你以一次成功的靈巧或力量擲骰掙脫。</p>"
+            }
+          }
+        },
+        "oUuUwtHMJidzLN6q": {
+          "name": "二者如一",
+          "description": "<p>當 @Lookup[@name] 被聚焦時，你也可以聚焦一個目前由其控制的位階 1 動物敵手。</p>"
+        }
+      }
+    },
+    "4PfLnaCrOcMdb4dK": {
+      "name": "巨鼠",
+      "description": "<p>一隻貓一般大小、擅長覓食與求生的齧齒動物。</p>",
+      "motivesAndTactics": "挖洞、飢餓、覓食、消耗敵人",
+      "attackName": "利爪",
+      "experiences": {
+        "G0iclPpoGwevQcTC": {
+          "name": "敏銳感官"
+        }
+      },
+      "items": {
+        "fsaBlCjTdq1jM23G": {
+          "name": "集體攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "q8chow47nQLR9qeF": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "v3AcLcWrXy2rtW4Z": {
+          "name": "嘍囉（3）",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 3 點傷害，就額外擊敗一名位於該次攻擊可命中距離內、且攻擊結果足以命中的嘍囉。</p>"
+        }
+      }
+    },
+    "CP6iRfHdyFWniTHY": {
+      "name": "完美化殭屍",
+      "description": "<p>一具高大健壯的殭屍，力量與技巧都灌注了魔法。</p>",
+      "motivesAndTactics": "吞噬、追獵、殘害、恐嚇",
+      "attackName": "巨斧",
+      "items": {
+        "0viJMAsPBNLq2azj": {
+          "name": "可怖氣場",
+          "description": "<p>PC 不能消耗希望來對 @Lookup[@name] 使用特性。</p>"
+        },
+        "CKy2r6FguyTSO9Fm": {
+          "name": "完美打擊",
+          "description": "<p><strong>標記 1 點壓力</strong>，對非常靠近距離內的所有目標進行一次標準攻擊。@Lookup[@name] 攻擊成功的目標變為<em>脆弱</em>，直到其下一次休息。</p>",
+          "actions": {
+            "un9btM1mN53JHIgV": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "Q5eeh0B6qaXFS1Ck": {
+              "name": "完美打擊",
+              "description": "<p><em>脆弱</em>，直到你的下一次休息。</p>"
+            }
+          }
+        },
+        "hWxjmdc1O5J1otLM": {
+          "name": "老練趁隙者",
+          "description": "<p>當另一個敵手對 @Lookup[@name] 非常靠近距離內的一個目標造成傷害時，你可以<strong>消耗 1 點恐懼</strong>，將 @Lookup[@name] 的標準攻擊傷害加入該傷害擲骰。</p>",
+          "actions": {
+            "To2z7XQItxcMxKBp": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "xyz5d7QISdB5X5ey": {
+          "name": "恐怖駭人",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，遙遠距離內所有 PC 失去 1 點希望，且你獲得 1 點恐懼。</p>",
+          "actions": {
+            "dquYnt5qiHZfnyD9": {
+              "name": "失去希望"
+            }
+          }
+        }
+      }
+    },
+    "OsLG2BjaEdTZUJU9": {
+      "name": "墮落突擊兵",
+      "description": "<p>一個受詛咒的靈魂，被束縛於墮落者的意志之下。</p>",
+      "motivesAndTactics": "碾碎、支配、換取解脫、懲罰",
+      "attackName": "受詛之斧",
+      "items": {
+        "eW1Z3TTGlgvbgdCD": {
+          "name": "厄運靈光",
+          "description": "<p>當一名 PC 因 @Lookup[@name] 的攻擊而標記 HP 時，該 PC 失去 1 點希望。</p>",
+          "actions": {
+            "HcGa2nD0WziA0lFP": {
+              "name": "失去希望"
+            }
+          }
+        },
+        "gC4whvt2r9Tfso9Y": {
+          "name": "集體攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "G0DVft7h55pBnwJA": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "yvyAJTEyCDsDXgkb": {
+          "name": "嘍囉（12）",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 12 點傷害，就額外擊敗一名位於該次攻擊可命中距離內、且攻擊結果足以命中的嘍囉。</p>"
+        }
+      }
+    },
+    "OMQ0v6PE8s1mSU0K": {
+      "name": "巨鷹",
+      "description": "<p>一隻巨大的猛禽，利爪沾滿鮮血。</p>",
+      "motivesAndTactics": "獵捕獵物、保持機動、果斷出擊",
+      "attackName": "利爪與鳥喙",
+      "items": {
+        "MabIQE1Kjn60j08J": {
+          "name": "致命俯衝",
+          "description": "<p><strong>標記 1 點壓力</strong>，攻擊遙遠距離內的一個目標。成功時，造成 <strong>2d10+2</strong> 物理傷害，並擊倒該目標，使其處於<em>脆弱</em>，直到其下一次行動。</p>",
+          "actions": {
+            "KwsxjI3jBzmxgkPu": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "m6qqQZxukDPVcGdQ": {
+              "name": "致命俯衝",
+              "description": "<p><em>脆弱</em>，直到你下一次行動。</p>"
+            }
+          }
+        },
+        "jY0ynjYvbS6E3NgJ": {
+          "name": "致命拋落",
+          "description": "<p>飛行時，@Lookup[@name] 可以放開其抓住的被縛目標。被放開時，該目標不再被縛，但開始墜落。若該目標的墜落未在 PC 的下一次行動期間被阻止，落地時承受 <strong>2d20</strong> 物理傷害。</p>",
+          "actions": {
+            "1tO018UgL0VG51ti": {
+              "name": "傷害"
+            }
+          }
+        },
+        "wdNrstuoh4MFShYG": {
+          "name": "飛行",
+          "description": "<p>飛行時，@Lookup[@name] 的難度獲得 +3 加值。</p>",
+          "effects": {
+            "odAyKY0BSAkcO3Dd": {
+              "name": "飛行中",
+              "description": "<p>飛行時，該巨鷹的難度獲得 +3 加值。</p>"
+            }
+          }
+        },
+        "NEOQ0E9AGSSIDm4v": {
+          "name": "掠升",
+          "description": "<p>攻擊非常靠近距離內的一個目標。成功時，造成 <strong>2d4+3</strong> 物理傷害，且該目標必須成功通過敏捷反應擲骰，否則被 @Lookup[@name] 的巨大利爪暫時<em>被縛</em>。若目標被縛，@Lookup[@name] 會立刻抓著目標升空，到達戰場上方非常遙遠距離。</p>",
+          "actions": {
+            "NtgA9EQPF2Rdb9KK": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "Sd34xywRqiF5w9sX": {
+              "name": "掠升"
+            }
+          }
+        }
+      }
+    },
+    "5Lh1T0zaT8Pkr2U2": {
+      "name": "鋸齒刀盜匪",
+      "description": "<p>一名身披斗篷的狡詐罪犯，帶著幫派標誌性的鋸齒刀。</p>",
+      "motivesAndTactics": "逃脫、牟利、偷竊、投擲煙霧",
+      "attackName": "匕首",
+      "experiences": {
+        "ASrtgt4pTDvoXehG": {
+          "name": "竊賊"
+        }
+      },
+      "items": {
+        "5VPb3OJDv6Q5150r": {
+          "name": "攀爬者",
+          "description": "<p>@Lookup[@name] 攀爬時就像奔跑一樣輕鬆。</p>"
+        },
+        "V7haVmSLm6vTeffc": {
+          "name": "從上方襲擊",
+          "description": "<p>當 @Lookup[@name] 從目標上方進行標準攻擊並成功時，其造成 <strong>1d10+1</strong> 物理傷害，而非標準傷害。</p>",
+          "actions": {
+            "X7xdCLY7ySMpaTHe": {
+              "name": "傷害"
+            }
+          }
+        }
+      }
+    },
+    "PELRry1vqjBzSAlr": {
+      "name": "墮落術士",
+      "description": "<p>一名強大的法師，受其生前締結的交易束縛。</p>",
+      "motivesAndTactics": "攫取、挫傷士氣、支配、折磨",
+      "attackName": "腐化法杖",
+      "experiences": {
+        "mLFLSWUgJIUIzrUi": {
+          "name": "古代知識"
+        }
+      },
+      "items": {
+        "s15sNyb3JYMzBLIU": {
+          "name": "燎原烈焰",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，釋放吞噬一切的火風暴，並攻擊靠近距離內的所有目標。@Lookup[@name] 攻擊成功的目標承受 <strong>2d10+6</strong> 直接魔法傷害。</p>",
+          "actions": {
+            "v7zZo52Dnj1e1i2G": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "ecp9o8t1dQFXGsse": {
+          "name": "夢魘圖景",
+          "description": "<p><strong>標記 1 點壓力</strong>，將遙遠距離內的一個目標困在其最深恐懼構成的強大幻象中。受困期間，該目標處於<em>被縛</em>與<em>脆弱</em>，直到其以一次成功的本能擲骰掙脫，並結束這兩個狀態。</p>",
+          "actions": {
+            "mXWOpXcYALYqicTw": {
+              "name": "標記壓力"
+            }
+          },
+          "effects": {
+            "Q99saHj6NOY2PSXf": {
+              "name": "夢魘圖景",
+              "description": "<p>你處於<em>被縛</em>與<em>脆弱</em>，直到你以一次成功的本能擲骰掙脫，並結束這兩個狀態。</p>"
+            }
+          }
+        },
+        "gwSgBhkcekCGvXxz": {
+          "name": "罪疚枷鎖",
+          "description": "<p><em>倒數（循環 2d6）</em>。當 @Lookup[@name] 第一次進入聚焦時，啟動倒數。倒數觸發時，遙遠距離內所有目標都變為脆弱，並必須標記 1 點壓力，因為他們重歷自己最大的悔恨。目標可以以一次成功的風度或力量擲骰，從悔恨中掙脫。當一名 PC 掙脫失敗時，失去 1 點希望。</p>",
+          "actions": {
+            "7b0FkpAnWz9a5EWx": {
+              "name": "標記壓力",
+              "description": "<p>倒數觸發時，遙遠距離內所有目標都變為脆弱，並必須標記 1 點壓力，因為他們重歷自己最大的悔恨。目標可以以一次成功的風度或力量擲骰，從悔恨中掙脫。當一名 PC 掙脫失敗時，失去 1 點希望。</p>"
+            },
+            "11PtfoxbgOXxNlkG": {
+              "name": "啟動倒數",
+              "description": "<p><em>倒數（循環 2d6）</em>。當 @Lookup[@name] 第一次進入聚焦時，啟動倒數。</p>"
+            }
+          },
+          "effects": {
+            "pWDg0MADoohKu40O": {
+              "name": "罪疚枷鎖",
+              "description": "<p>你處於<em>脆弱</em>，直到你以一次成功的風度或力量擲骰從悔恨中掙脫。若你掙脫失敗，失去 1 點希望。</p>"
+            }
+          }
+        },
+        "C74czwNeWF5vS1DZ": {
+          "name": "滑溜",
+          "description": "<p>當 @Lookup[@name] 因攻擊承受傷害時，其可以傳送最多遙遠距離。</p>"
+        }
+      }
+    },
+    "8mJYMpbLTb8qIOrr": {
+      "name": "蛇髮妖",
+      "description": "<p>一名蛇首、覆鱗的人形生物，持有鍍金弓，因自己的安寧遭擾而怒不可遏。</p>",
+      "motivesAndTactics": "逼入死角、打帶跑、石化、尋求復仇",
+      "attackName": "灼日短弓",
+      "experiences": {
+        "eKUUFzoQT0trztAH": {
+          "name": "潛行"
+        }
+      },
+      "items": {
+        "9SO2ov36lFH2YV0S": {
+          "name": "蛇群冠冕",
+          "description": "<p>使用 @Lookup[@name] 的護衛蛇群，對近接距離內的一個目標進行一次攻擊擲骰。成功時，標記 1 點壓力，造成 <strong>2d10+4</strong> 物理傷害，且該目標必須標記 1 點壓力。</p>",
+          "actions": {
+            "ryfj8eiYYNGJPtBg": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "IRIaFxFughjXVu0Y": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "V6tkBYSjOt1LZCkp": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "047o6OtNlUwLG1H1": {
+          "name": "石化凝視",
+          "description": "<p>當 @Lookup[@name] 因靠近距離內的攻擊承受傷害時，你可以<strong>消耗 1 點恐懼</strong>，迫使攻擊者進行本能反應擲骰。失敗時，攻擊者開始化為石頭，標記 1 HP，並開始石化倒數（4）。每當 @Lookup[@name] 被攻擊時，此倒數減少。倒數觸發時，目標必須進行死亡行動。若 @Lookup[@name] 被擊敗，所有石化倒數結束。</p>",
+          "actions": {
+            "ySkX0wOpEFqtgeD9": {
+              "name": "消耗恐懼"
+            },
+            "ywZTs3D8ClT7tAsa": {
+              "name": "啟動倒數",
+              "description": "<p>失敗時，攻擊者開始化為石頭，標記 1 HP，並開始石化倒數（4）。每當 @Lookup[@name] 被攻擊時，此倒數減少。倒數觸發時，目標必須進行死亡行動。若 @Lookup[@name] 被擊敗，所有石化倒數結束。</p>"
+            }
+          }
+        },
+        "OqE6hBijxAkn5gIm": {
+          "name": "無情（2）",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦兩次。照常消耗恐懼來聚焦它。</p>",
+          "actions": {
+            "GSYD7y0ywAqyKUfm": {
+              "name": "聚焦：無情"
+            }
+          }
+        },
+        "NepVGKOo1lHYjA1F": {
+          "name": "灼日箭",
+          "description": "<p>當 @Lookup[@name] 的標準攻擊成功時，目標發光直到場景結束，且不能變為<em>隱匿</em>。對發光目標進行的攻擊擲骰具有優勢。</p>",
+          "actions": {
+            "fnTd5BjBAK46vRRk": {
+              "name": "發光"
+            }
+          },
+          "effects": {
+            "bYBrgiSwHwYfQyjn": {
+              "name": "發光",
+              "description": "<p>你發光直到場景結束，且不能變為<em>隱匿</em>。對你進行的攻擊擲骰具有優勢。</p>"
+            }
+          }
+        }
+      }
+    },
+    "5YgEajn0wa4i85kC": {
+      "name": "海盜劫掠隊",
+      "description": "<p>一群海上惡棍，以劫掠隊伍行動。</p>",
+      "motivesAndTactics": "圍攻、掠奪、突襲",
+      "attackName": "彎刀",
+      "experiences": {
+        "a2aFr2x2FEZp7dFx": {
+          "name": "水手"
+        }
+      },
+      "effects": {
+        "OU05YZwFQffawtna": {
+          "name": "集群"
+        }
+      },
+      "items": {
+        "Q7DRbWjHl64CNwag": {
+          "name": "集群",
+          "description": "<p>當 @Lookup[@name] 已標記其 HP 的一半或更多時，其標準攻擊改為造成 <strong>@Lookup[@system.attack.altDamageFormula]</strong> 物理傷害。</p>"
+        },
+        "N401rF937fLXMuMA": {
+          "name": "花劍客",
+          "description": "<p>當 @Lookup[@name] 因近接距離內的攻擊標記 2 HP 或更少時，攻擊者必須標記 1 點壓力。</p>",
+          "actions": {
+            "ejadA9jjMnVNVczS": {
+              "name": "壓力傷害"
+            }
+          }
+        }
+      }
+    },
+    "VENwg7xEFcYObjmT": {
+      "name": "聖化士兵",
+      "description": "<p>信眾的靈魂，被神聖武裝高舉而起。</p>",
+      "motivesAndTactics": "服從、機動制敵、懲罰、成群壓上",
+      "attackName": "劍與盾",
+      "items": {
+        "6CvDtMEazJ35y2AA": {
+          "name": "神聖飛行",
+          "description": "<p>@Lookup[@name] 飛行時，<strong>消耗 1 點恐懼</strong>，即可在採取行動前移動最多遙遠距離，而非靠近距離。</p>",
+          "actions": {
+            "aCRmnQ5n7FrbQykj": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "ZpypjDbaurs1YSFb": {
+          "name": "集體攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "irZGPKPpGLA6sP2y": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "3QmaqgI6imRUvb7M": {
+          "name": "嘍囉（13）",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 13 點傷害，就額外擊敗一名位於該次攻擊可命中距離內、且攻擊結果足以命中的嘍囉。</p>"
+        }
+      }
+    },
+    "6l1a3Fazq8BoKIcc": {
+      "name": "骷髏殘骨",
+      "description": "<p>一堆喀啦作響的骨頭。</p>",
+      "motivesAndTactics": "散架、壓倒敵人、裝死、竊取皮膚",
+      "attackName": "骨爪",
+      "items": {
+        "wl9KKEpVWDBu62hU": {
+          "name": "集體攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "6rdwJKwsSCO4R0Ty": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "g9GQ9cMPNETxKXOz": {
+          "name": "嘍囉（4）",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 4 點傷害，就額外擊敗一名位於該次攻擊可命中距離內、且攻擊結果足以命中的嘍囉。</p>"
+        }
+      }
+    },
+    "8zlynOhnVA59KpKT": {
+      "name": "間諜",
+      "description": "<p>一名熟練的諜報探員，總能出現在恰好的地方偷聽祕密。</p>",
+      "motivesAndTactics": "突襲後逃、偽裝外貌、竊聽",
+      "attackName": "匕首",
+      "experiences": {
+        "EhtLh4vyQvoZaL83": {
+          "name": "諜報"
+        }
+      },
+      "items": {
+        "UvgVDn0YjISLdKE4": {
+          "name": "牆上之耳",
+          "description": "<p>當一名 PC 或一群人正在討論敏感事項時，你可以<strong>標記 1 點壓力</strong>，揭示 @Lookup[@name] 也在場景中並正在觀察他們。若 @Lookup[@name] 逃離場景並回報發現，你獲得 <strong>1d4</strong> 點恐懼。</p>",
+          "actions": {
+            "Ml8nt7SPNFc2iQno": {
+              "name": "標記壓力"
+            },
+            "qCA2hTMIYGW0FhGy": {
+              "name": "獲得恐懼",
+              "description": "<p>若 @Lookup[@name] 逃離場景並回報發現，你獲得 <strong>1d4</strong> 點恐懼。</p>"
+            }
+          }
+        },
+        "csCWQuSqic5ckHeO": {
+          "name": "蒐集祕密",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，描述 @Lookup[@name] 如何知道場景中一名 PC 的祕密。</p>",
+          "actions": {
+            "iq5KzP5hgA4377fO": {
+              "name": "消耗恐懼"
+            }
+          }
+        }
+      }
+    },
+    "WPEOIGfclNJxWb87": {
+      "name": "大死靈法師",
+      "description": "<p>一名正在腐朽的法師，披著深色破爛長袍。</p>",
+      "motivesAndTactics": "腐化、衰朽、逃走以再戰、復活死者",
+      "attackName": "死靈衝擊",
+      "experiences": {
+        "aVeeI6FLlefju6FP": {
+          "name": "禁忌知識"
+        },
+        "XffQuZmRCeu0asqS": {
+          "name": "世紀智慧"
+        }
+      },
+      "items": {
+        "4EECsXzHFG0RoIg0": {
+          "name": "衰朽射線",
+          "description": "<p><strong>標記 2 點壓力</strong>，使遙遠距離內所有目標進行力量反應擲骰。失敗的目標承受 <strong>2d20+12</strong> 魔法傷害，且你獲得 1 點恐懼。成功的目標承受一半傷害。若目標標記 2 HP 或更多，也必須<strong>標記 2 點壓力</strong>，並變為<em>脆弱</em>，直到其擲出帶有希望。</p>",
+          "actions": {
+            "vaXLESD4sRkQ3Ahn": {
+              "name": "反應擲骰"
+            },
+            "ME8AMAjgTAChHa3C": {
+              "name": "獲得恐懼"
+            }
+          },
+          "effects": {
+            "KGdf2eqcXkdigg0u": {
+              "name": "衰朽射線",
+              "description": "<p><em>脆弱</em>，直到你擲出帶有希望。</p>"
+            }
+          }
+        },
+        "jNmMyq5QI2HNgffy": {
+          "name": "死亡之舞",
+          "description": "<p><strong>標記 1 點壓力</strong>，聚焦 <strong>1d4</strong> 名盟友。以此方式被聚焦期間，他們發動的攻擊造成一半傷害；若你消耗 1 點恐懼，則造成完整傷害。</p>",
+          "actions": {
+            "wi2DDvBhlg6sxQoc": {
+              "name": "聚焦盟友"
+            }
+          }
+        },
+        "k4MSykLRoW3qp7Lk": {
+          "name": "今天還不行，親愛的們",
+          "description": "<p>當 @Lookup[@name] 已標記 7 HP 或更多時，你可以<strong>消耗 1 點恐懼</strong>，使其傳送到安全地點恢復。一名 PC 若成功通過本能擲骰，可以追蹤傳送魔法抵達其目的地。</p>",
+          "actions": {
+            "DX8WPeLVrRBB2CdM": {
+              "name": "本能擲骰"
+            }
+          }
+        },
+        "XxXOrFovbCz9zFxR": {
+          "name": "打開死亡之門",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，召喚一個 @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp]{殭屍軍團}，其出現在靠近距離內並立刻進入聚焦。</p>",
+          "actions": {
+            "qSuWxC8xQOhnbBx9": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "FKcuCo0v2U7fVkqq": {
+          "name": "你的生命屬於我",
+          "description": "<p><em>倒數（循環 2d6）</em>。當 @Lookup[@name] 已標記 6 HP 或更多時，啟動倒數。倒數觸發時，對靠近距離內的一個目標造成 <strong>2d10+6</strong> 直接魔法傷害。接著，@Lookup[@name] <strong>清除若干壓力或 HP</strong>，數量等同於該目標因此次攻擊標記的 HP 數量。</p>",
+          "actions": {
+            "YzepYov9vEMcBPU1": {
+              "name": "傷害",
+              "description": "<p>對靠近距離內的一個目標造成 <strong>2d10+6</strong> 直接魔法傷害。接著，@Lookup[@name] <strong>清除若干壓力或 HP</strong>，數量等同於該目標因此次攻擊標記的 HP 數量。</p>"
+            },
+            "LXhwkNCDFeUric8D": {
+              "name": "啟動倒數",
+              "description": "<p><em>倒數（循環 2d6）</em>。當 @Lookup[@name] 已標記 6 HP 或更多時，啟動倒數。</p>"
+            }
+          }
+        }
+      }
+    },
+    "71qKDLKO3CsrNkdy": {
+      "name": "熊",
+      "description": "<p>一頭有著厚實毛皮與強力爪子的巨熊。</p>",
+      "motivesAndTactics": "攀爬、保衛領地、猛擊、追蹤",
+      "attackName": "利爪",
+      "experiences": {
+        "5ASmWCwf7HMplPDT": {
+          "name": "伏擊者"
+        },
+        "rjs6ek5OZP8inYqu": {
+          "name": "敏銳感官"
+        }
+      },
+      "items": {
+        "zgR0MEqyobKp2yXr": {
+          "name": "撕咬",
+          "description": "<p><strong>標記 1 點壓力</strong>，攻擊近接距離內的一個目標。成功時，造成 <strong>3d4+10</strong> 物理傷害，且目標處於<em>被縛</em>，直到其以一次成功的力量擲骰掙脫。</p>",
+          "actions": {
+            "PXL3e51eBYZ4O2lb": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "U50Ccm9emMqAxma6": {
+              "name": "撕咬",
+              "description": "<p>你處於<em>被縛</em>，直到你以一次成功的力量擲骰掙脫。</p>"
+            }
+          }
+        },
+        "4hJbq9WCwJn78frt": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "ZQHGR0IweeWBLokB": {
+              "name": "獲得恐懼",
+              "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>"
+            }
+          }
+        },
+        "2fXzhh2qil8dw3vw": {
+          "name": "壓倒性力量",
+          "description": "<p>因 @Lookup[@name] 的標準攻擊而標記 HP 的目標，會被擊退到非常靠近距離。</p>"
+        }
+      }
+    },
+    "99TqczuQipBmaB8i": {
+      "name": "徵召兵",
+      "description": "<p>一名訓練不足、被強迫參戰的平民。</p>",
+      "motivesAndTactics": "服從命令、圍攻、求生",
+      "attackName": "長矛",
+      "items": {
+        "MWfKUGzT1YBmLvpn": {
+          "name": "集體攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "FCeTuf71gCzRiO5N": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "DgzY4TV3FrxDvhhY": {
+          "name": "嘍囉（6）",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 6 點傷害，就額外擊敗一名位於該次攻擊可命中距離內、且攻擊結果足以命中的嘍囉。</p>"
+        }
+      }
+    },
+    "7X5q7a6ueeHs5oA9": {
+      "name": "骷髏弓手",
+      "description": "<p>一具脆弱的骷髏，持有短弓與箭矢。</p>",
+      "motivesAndTactics": "射穿分心的目標、裝死、竊取皮膚",
+      "attackName": "短弓",
+      "items": {
+        "4w20xpEo6L1fgro3": {
+          "name": "致命射擊",
+          "description": "<p>攻擊遙遠距離內一個處於脆弱的目標。成功時，<strong>標記 1 點壓力</strong>，造成 <strong>3d4+8</strong> 物理傷害。</p>",
+          "actions": {
+            "nKmxl3D7g4p7Zcub": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "6mL2FQ9pQdfoDNzG": {
+          "name": "趁隙者",
+          "description": "<p>當兩名或更多敵手位於一個生物的非常靠近距離內時，@Lookup[@name] 對該生物造成的所有傷害加倍。</p>",
+          "effects": {
+            "O03vYbyNLO3YPZGo": {
+              "name": "趁隙者",
+              "description": "<p>當兩名或更多敵手位於一個生物的非常靠近距離內時，骷髏弓手對該生物造成的所有傷害加倍。</p>"
+            }
+          }
+        }
+      }
+    },
+    "YhJrP7rTBiRdX5Fp": {
+      "name": "殭屍軍團",
+      "description": "<p>一大群不死者，即使血肉腐爛仍然強而有力。</p>",
+      "motivesAndTactics": "吞食腦袋、撕碎血肉、包圍",
+      "attackName": "不死之手",
+      "effects": {
+        "9D6SteWlhbfMPhvt": {
+          "name": "集群"
+        }
+      },
+      "items": {
+        "FYwMzXwULePzFyYJ": {
+          "name": "集群",
+          "description": "<p>當 @Lookup[@name] 已標記其 HP 的一半或更多時，其標準攻擊改為造成 <strong>@Lookup[@system.attack.altDamageFormula]</strong> 物理傷害。</p>"
+        },
+        "d5Vilu9cUub1O6TD": {
+          "name": "壓倒",
+          "description": "<p>當 @Lookup[@name] 因近接距離內的攻擊承受輕度傷害時，你可以<strong>標記 1 點壓力</strong>，對攻擊者進行一次具有優勢的標準攻擊。</p>",
+          "actions": {
+            "TJ9DhHRuqK5X5Zx5": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "fCYLZKeTn0YSpVDI": {
+          "name": "無情（2）",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦兩次。照常消耗恐懼來聚焦它。</p>",
+          "actions": {
+            "IACoLeO6VmnK0qkW": {
+              "name": "聚焦：無情"
+            }
+          }
+        },
+        "o1qQhASA882Fn9HN": {
+          "name": "不屈",
+          "description": "<p>@Lookup[@name] 對物理傷害具有抗性。</p>",
+          "effects": {
+            "D1lCoe9WVr6vYuD9": {
+              "name": "不屈",
+              "description": "<p>該軍團對物理傷害具有抗性。</p>"
+            }
+          }
+        }
+      }
+    },
+    "8KWVLWXFhlY2kYx0": {
+      "name": "玻璃蛇",
+      "description": "<p>一條透明巨首蛇，所到之處都會留下玻璃碎片軌跡。</p>",
+      "motivesAndTactics": "攀爬、進食、保持距離、驚嚇",
+      "attackName": "玻璃毒牙",
+      "items": {
+        "Efa6t9Ow8b1DRyZV": {
+          "name": "撕甲碎片",
+          "description": "<p>當攻擊者在近接距離內對 @Lookup[@name] 攻擊成功時，該攻擊者必須標記一個護甲格但不獲得其好處（仍可使用護甲來降低傷害）。若無法標記護甲格，則必須額外標記 1 HP。</p>",
+          "actions": {
+            "H1nUSOudbtha1lnC": {
+              "name": "護甲傷害"
+            }
+          }
+        },
+        "Ro9XCeXsTOT9SXyo": {
+          "name": "旋身蛇擊",
+          "description": "<p><strong>標記 1 點壓力</strong>，攻擊非常靠近距離內的所有目標。@Lookup[@name] 攻擊成功的目標承受 <strong>1d6+1</strong> 物理傷害。</p>",
+          "actions": {
+            "2UzeQYL5HeyF3zwh": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "LR5XHauNtWcl18CY": {
+          "name": "噴吐者",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，加入一顆 <strong>d6</strong> 噴吐骰。當 @Lookup[@name] 進入聚焦時，擲此骰。結果為 5 或更高時，@Lookup[@name] 前方遙遠距離內所有目標都必須成功通過敏捷反應擲骰，否則承受 <strong>1d4</strong> 物理傷害。@Lookup[@name] 可以在此 GM 回合第二次進入聚焦。</p>",
+          "actions": {
+            "yx5fjMLLwSnvSbqs": {
+              "name": "消耗恐懼",
+              "description": "<p><strong>消耗 1 點恐懼</strong>，加入一顆 <strong>d6</strong> 噴吐骰。</p>"
+            },
+            "Ds6KlQKZCOhh5OMT": {
+              "name": "噴吐攻擊",
+              "description": "<p>@Lookup[@name] 前方遙遠距離內所有目標都必須成功通過敏捷反應擲骰，否則承受 <strong>1d4</strong> 物理傷害。</p>"
+            },
+            "xccwknU2xHUwQSdn": {
+              "name": "擲 d6",
+              "description": "<p>當 @Lookup[@name] 進入聚焦時，擲噴吐骰。結果為 5 或更高時，進行一次噴吐攻擊。</p>"
+            }
+          },
+          "effects": {
+            "Mchd23xNQ4nSWw9X": {
+              "name": "噴吐骰",
+              "description": "<p>你擁有一顆 <strong>d6</strong> 噴吐骰。當玻璃蛇進入聚焦時，擲此骰。結果為 5 或更高時，玻璃蛇前方遙遠距離內所有目標都必須成功通過敏捷反應擲骰，否則承受 <strong>1d4</strong> 物理傷害。玻璃蛇可以在此 GM 回合第二次進入聚焦。</p>"
+            }
+          }
+        }
+      }
+    },
+    "befIqd5IYKg6eUz2": {
+      "name": "厄運神諭者",
+      "description": "<p>一名高大的不朽者，也是命運的化身，受詛咒而只能看見惡劣結果。</p>",
+      "motivesAndTactics": "改變環境、譴責、挫傷士氣、拋到一旁",
+      "attackName": "心靈攻擊",
+      "experiences": {
+        "xbRa5L8BW3nCmroz": {
+          "name": "無垠知識"
+        }
+      },
+      "items": {
+        "IPoWZmSQ2kgWek5T": {
+          "name": "不祥知識",
+          "description": "<p>當 @Lookup[@name] 看見一個凡人生物時，會立刻知道其個人夢魘之一。</p>"
+        },
+        "QoFecwKWBFzrk4Wp": {
+          "name": "宣告命運",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，向遙遠距離內的一個目標展現其個人夢魘的幻象。該目標必須進行知識反應擲骰。失敗時，失去所有希望並承受 <strong>2d20+4</strong> 直接魔法傷害。成功時，承受一半傷害並失去 1 點希望。</p>",
+          "actions": {
+            "IiSgpy6Axfqo9f9V": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "A4yI2RENCuLk6mg9": {
+          "name": "召喚折磨者",
+          "description": "<p>每日一次，<strong>消耗 2 點恐懼</strong>，召喚 <strong>2d4</strong> 名與一名 PC 的個人夢魘相關、位階 2 或更低的嘍囉。它們出現在相對於該 PC 的靠近距離內。</p>",
+          "actions": {
+            "71UnFo3CBBPtbao3": {
+              "name": "擲 2d4"
+            }
+          }
+        },
+        "mKSk2GBYLoATQlVT": {
+          "name": "恐怖駭人",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，遙遠距離內所有 PC 失去 1 點希望，且你獲得 1 點恐懼。</p>",
+          "actions": {
+            "VjdSO1lAdTIAlofM": {
+              "name": "失去希望"
+            }
+          }
+        },
+        "kuxTMjy8lOmNSa8e": {
+          "name": "復仇命運",
+          "description": "<p>當 @Lookup[@name] 因非常靠近距離內的攻擊而標記 HP 時，你可以<strong>標記 1 點壓力</strong>，將攻擊者擊退到遙遠距離並造成 <strong>2d10+4</strong> 物理傷害。</p>",
+          "actions": {
+            "vJ7kARKL5H87T1BY": {
+              "name": "傷害"
+            }
+          }
+        },
+        "8xbzF3kIC6vPF9ya": {
+          "name": "四壁逼近",
+          "description": "<p>當一個生物在 @Lookup[@name] 非常遙遠距離內擲骰失敗時，必須標記 1 點壓力。</p>",
+          "actions": {
+            "u9iEsvV5ktvOxNp5": {
+              "name": "標記壓力"
+            }
+          }
+        }
+      }
+    },
+    "BK4jwyXSRx7IOQiO": {
+      "name": "賽蓮",
+      "description": "<p>一名半魚人，有著閃爍鱗片與無法抗拒的嗓音。</p>",
+      "motivesAndTactics": "吞噬、引誘獵物、以歌聲制伏",
+      "attackName": "張顎撕咬",
+      "experiences": {
+        "Tt1Q4CuzohevsgKo": {
+          "name": "曲目庫"
+        }
+      },
+      "items": {
+        "Zc3PFPTgKRX03Fx6": {
+          "name": "著迷聽眾",
+          "description": "<p>若 @Lookup[@name] 對一個因其歌聲而入迷的目標進行標準攻擊，該攻擊造成 <strong>2d10+1</strong> 傷害，而非其標準傷害。</p>",
+          "actions": {
+            "FxWbdt0hRNv2k9Pm": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "Ks3HpB4W1l5FqR7p": {
+          "name": "魅惑之歌",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，唱出影響靠近距離內所有目標的歌曲。目標必須成功通過本能反應擲骰，否則入迷，直到其標記 2 點壓力為止。其他位於該目標靠近距離內的 @Lookup[@name]，可以各自<strong>標記 1 點壓力</strong>，使該反應擲骰的難度獲得 +1 加值。入迷時，目標不能行動且處於<em>脆弱</em>。</p>",
+          "actions": {
+            "FY8K8Nsg0TKAWok8": {
+              "name": "反應擲骰"
+            }
+          },
+          "effects": {
+            "xrm5786ckKbMYHjn": {
+              "name": "入迷",
+              "description": "<p>入迷時，你不能行動且處於<em>脆弱</em>。</p>"
+            }
+          }
+        }
+      }
+    },
+    "8Zkqk1jU09nKL2fy": {
+      "name": "洞穴食人魔",
+      "description": "<p>一名巨大的類人生物，將所有有知覺的生命都視為食物。</p>",
+      "motivesAndTactics": "咬斷頭顱、大快朵頤、撕下肢體、踐踏、投擲敵人",
+      "attackName": "棍棒",
+      "experiences": {
+        "7GpgCWSe6hNwnOO7": {
+          "name": "投擲"
+        }
+      },
+      "items": {
+        "szu5YYQ6klkDbqAT": {
+          "name": "碎骨者",
+          "description": "<p>@Lookup[@name] 的攻擊造成直接傷害。</p>"
+        },
+        "zGvaBYJPOOnQVQEn": {
+          "name": "巨石冰雹",
+          "description": "<p><strong>標記 1 點壓力</strong>，拿起重物並投向 @Lookup[@name] 前方遙遠距離內的所有目標。對這些目標進行一次攻擊。@Lookup[@name] 攻擊成功的目標承受 <strong>1d10+2</strong> 物理傷害。若其成功命中多於一個目標，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "3p1qfHy5uHe4H2hB": {
+              "name": "投擲"
+            },
+            "pmeromzI4eQOilbp": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "ynuyMl1sMQYINfcQ": {
+          "name": "蓄勢",
+          "description": "<p>你必須<strong>消耗 1 點恐懼</strong>才能聚焦 @Lookup[@name]。被聚焦期間，其可以對距離內所有目標發動標準攻擊。</p>",
+          "actions": {
+            "UoZ6vXRXvWYjpJpZ": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "Qxkddj6nQc4RDExW": {
+          "name": "狂暴怒火",
+          "description": "<p>當 @Lookup[@name] 標記 2 HP 或更多時，其可以狂暴衝撞。將 @Lookup[@name] 移動到靠近距離內一點，並對其路徑上的所有目標造成 <strong>2d6+3</strong> 直接物理傷害。</p>",
+          "actions": {
+            "PtTu9bnCJKMySBSV": {
+              "name": "傷害"
+            }
+          }
+        }
+      }
+    },
+    "ChwwVqowFw8hJQwT": {
+      "name": "失敗實驗體",
+      "description": "<p>一場出錯的魔法死靈實驗，使其扭曲且笨拙。</p>",
+      "motivesAndTactics": "吞食、獵捕、追蹤",
+      "attackName": "撕咬與利爪",
+      "experiences": {
+        "e3LDEyTI4bAQgRKI": {
+          "name": "模仿者"
+        }
+      },
+      "items": {
+        "g0h3Zo6xqgfSlyxi": {
+          "name": "踉蹌突撲",
+          "description": "<p><strong>標記 1 點壓力</strong>，將 @Lookup[@name] 作為一次額外 GM 行動聚焦，而非消耗恐懼。</p>",
+          "actions": {
+            "i3FANnO1t9AzJdTp": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "1fE6xo8yIOmZkGNE": {
+          "name": "壓倒",
+          "description": "<p>當 @Lookup[@name] 攻擊的目標，其非常靠近距離內有其他敵手時，@Lookup[@name] 造成雙倍傷害。</p>",
+          "effects": {
+            "eGB9G0ljYCcdGbOx": {
+              "name": "壓倒",
+              "description": "<p>當失敗實驗體攻擊的目標，其非常靠近距離內有其他敵手時，失敗實驗體造成雙倍傷害。</p>"
+            }
+          }
+        },
+        "nCIGFPFOKzyznL0O": {
+          "name": "扭曲耐力",
+          "description": "<p>@Lookup[@name] 對物理傷害具有抗性。</p>",
+          "effects": {
+            "3QLH2EEtcUEZolFz": {
+              "name": "扭曲耐力",
+              "description": "<p>該實驗體對物理傷害具有抗性。</p>"
+            }
+          }
+        }
+      }
+    },
+    "kabueAo6BALApWqp": {
+      "name": "聖化弓手",
+      "description": "<p>持有聖化弓的靈體士兵。</p>",
+      "motivesAndTactics": "集火、服從、重新站位、齊射",
+      "attackName": "聖化長弓",
+      "items": {
+        "Ye35DuZroQfeFoNw": {
+          "name": "神聖齊射",
+          "description": "<p><strong>標記 1 點壓力</strong>，對最多三個目標進行一次標準攻擊。</p>",
+          "actions": {
+            "pQLfy0I6sZhgAoIm": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "FGJTAeL38zTVd4fA": {
+          "name": "懲罰罪者",
+          "description": "<p>@Lookup[@name] 對被高階神使標記為有罪的目標造成雙倍傷害。</p>",
+          "effects": {
+            "ID85zoIa5GfhNMti": {
+              "name": "懲罰罪者",
+              "description": "<p>聖化弓手對被高階神使標記為有罪的目標造成雙倍傷害。</p>"
+            }
+          }
+        }
+      }
+    },
+    "ms6nuOl3NFkhPj1k": {
+      "name": "外界腐化者",
+      "description": "<p>一團變幻不定、無固定形體的物質，彷彿由彩色光芒構成。</p>",
+      "motivesAndTactics": "混淆、分散注意、壓倒",
+      "attackName": "腐蝕偽足",
+      "items": {
+        "gBLVvHbyekmIUITD": {
+          "name": "吐出現實漂渣",
+          "description": "<p><strong>標記 1 點壓力</strong>，向靠近距離內所有目標噴出被吞噬現實中半消化的碎片。目標必須成功通過知識反應擲骰，否則標記 2 點壓力。</p>",
+          "actions": {
+            "6vX6VHpXX7OiGSWH": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "Z4R768thOzKWzqOo": {
+          "name": "摧志之觸",
+          "description": "<p>當一名 PC 因 @Lookup[@name] 承受傷害時，該 PC 失去 1 點希望。</p>",
+          "actions": {
+            "q2PUiGoUQqsMghtW": {
+              "name": "失去希望"
+            }
+          }
+        }
+      }
+    },
+    "EtLJiTsilPPZvLUX": {
+      "name": "王室顧問",
+      "description": "<p>一名高階廷臣，能影響當地貴族的耳目。</p>",
+      "motivesAndTactics": "逢迎討好、捏造證據、密謀",
+      "attackName": "魔杖",
+      "experiences": {
+        "ivvhwc5gzTaSW3hY": {
+          "name": "行政"
+        },
+        "fqQ0uTRen2S6WNR7": {
+          "name": "廷臣"
+        }
+      },
+      "items": {
+        "lG6vMc0zUbijpvCM": {
+          "name": "耳語操弄",
+          "description": "<p><strong>標記 1 點壓力</strong>，以耳語影響近接距離內的一名 NPC。該目標對一件事情的看法會轉向 @Lookup[@name] 偏好的方向，除非這與目標的動機直接衝突。</p>",
+          "actions": {
+            "JNFTnARlTAKermLx": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "XFpF0FfTdqCjbHHF": {
+          "name": "毀滅性反駁",
+          "description": "<p>一名 PC 若以 @Lookup[@name] 為目標進行行動擲骰且結果低於 17，必須標記 1 點壓力。</p>",
+          "actions": {
+            "gtM7UPq6xHgJHPPp": {
+              "name": "壓力傷害"
+            }
+          }
+        },
+        "iwNrNBbvm3RMgSw5": {
+          "name": "替罪羊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，說服一群人或一名重要人物，讓他們相信某個人或團體必須為目標面臨的某個問題負責。該目標會敵視替罪羊，直到有人以一次成功的風度擲骰（17）說服目標相信其清白。</p><p>[[/dr trait=presence difficulty=17]]</p>",
+          "actions": {
+            "6oaHwUVWTmF362vI": {
+              "name": "消耗恐懼"
+            }
+          }
+        }
+      }
+    },
+    "8yUj2Mzvnifhxegm": {
+      "name": "年輕樹精",
+      "description": "<p>一名專橫的樹人，領導其森林的防衛。</p>",
+      "motivesAndTactics": "指揮、滋養、修剪不受歡迎者",
+      "attackName": "鐮刀",
+      "experiences": {
+        "lSUwWxW8jsQ2xho5": {
+          "name": "領導"
+        }
+      },
+      "items": {
+        "4f79icB7Dd1xLEZQ": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "9MGyAjWtLbDz8Znu": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "i8NoUGUTNY2C5NhC": {
+          "name": "荊棘囚籠",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，在非常靠近距離內的一個目標周圍形成囚籠，並使其被縛，直到其以一次成功的力量擲骰脫困。當一個生物對囚籠進行行動擲骰時，必須標記 1 點壓力。</p>",
+          "actions": {
+            "cXOjhfMgKh2yD1mc": {
+              "name": "消耗恐懼"
+            }
+          },
+          "effects": {
+            "k8LzBWRZo6VPqvpH": {
+              "name": "荊棘囚籠",
+              "description": "<p>你處於<em>被縛</em>，直到你以一次成功的力量擲骰脫困。當一個生物對囚籠進行行動擲骰時，必須標記 1 點壓力。</p>"
+            }
+          }
+        },
+        "lXhVuh31S2N4NVPG": {
+          "name": "森林之聲",
+          "description": "<p><strong>標記 1 點壓力</strong>，聚焦 <strong>1d4</strong> 名盟友；這些盟友必須位於一個他們無需移動即可攻擊之目標的距離內。成功時，他們的攻擊造成一半傷害。</p>",
+          "actions": {
+            "0VOUNQKNjwlLhnRW": {
+              "name": "聚焦盟友"
+            }
+          }
+        }
+      }
+    },
+    "MYXmTx2FHcIjdfYZ": {
+      "name": "幼年閃爍飛蟲",
+      "description": "<p>一隻馬匹大小的昆蟲，有著虹彩鱗片與水晶般的翅膀，移動快到肉眼難辨。</p>",
+      "motivesAndTactics": "收集閃亮物品、獵捕、俯衝",
+      "attackName": "翼斬",
+      "items": {
+        "EjfM83eVCdcVGC3c": {
+          "name": "幻覺吐息",
+          "description": "<p>倒數（循環 1d6）。當 @Lookup[@name] 第一次承受傷害時，啟動倒數。倒數觸發時，@Lookup[@name] 對其前方最多遙遠距離內所有目標吐出幻覺氣體。目標必須成功通過本能反應擲骰，否則被恐懼幻覺折磨。若 @Lookup[@name] 知道目標的恐懼，該目標在此擲骰上具有劣勢。失敗的目標必須標記 1 點壓力並失去 1 點希望。</p>",
+          "actions": {
+            "USEkCakSzYcZbBwY": {
+              "name": "反應擲骰"
+            },
+            "n8ZuLjwTf2FJ7V6n": {
+              "name": "啟動倒數",
+              "description": "<p>倒數（循環 1d6）。當 @Lookup[@name] 第一次承受傷害時，啟動倒數。</p>"
+            }
+          }
+        },
+        "Bt7MqMkPpPpzWksK": {
+          "name": "心智之舞",
+          "description": "<p><strong>標記 1 點壓力</strong>，創造一場魔法眩目的展演，擒住附近敵人的心智。靠近距離內所有目標都必須進行本能反應擲骰。每有一個目標失敗，你獲得 1 點恐懼，且 @Lookup[@name] 得知該目標的一個恐懼。</p>",
+          "actions": {
+            "0wL3ieMrXEb2gcxe": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "PHHEvM6IDFFZ8LSl": {
+          "name": "無雙精準",
+          "description": "<p>在 @Lookup[@name] 發動攻擊前，擲一顆 d6。結果為 4 或更高時，該目標對此次攻擊的閃避減半。</p>",
+          "actions": {
+            "RrKQktP8MI4YQR5k": {
+              "name": "擲 d6"
+            }
+          },
+          "effects": {
+            "pZUEkMkCus4U7h8W": {
+              "name": "無雙精準",
+              "description": "<p>你對此次攻擊的閃避減半。</p>"
+            }
+          }
+        },
+        "6SnqNCeSEY7Q2tSI": {
+          "name": "無情（3）",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦三次。照常消耗恐懼來聚焦它。</p>",
+          "actions": {
+            "FgoP6tlMUxnv5k4Z": {
+              "name": "聚焦：無情"
+            }
+          }
+        }
+      }
+    },
+    "moJhHgKqTKPS2WYS": {
+      "name": "外界奴僕",
+      "description": "<p>一個隱約類人的形體，已被剝奪記憶與身分。</p>",
+      "motivesAndTactics": "摧毀、噁心敵人、迷亂、威嚇",
+      "attackName": "利爪與牙齒",
+      "items": {
+        "7DWNmxZvp1Fm3aq3": {
+          "name": "集體攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "6VKv71tPUIGGIfkZ": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "1jaA64hZ2OMdSPYK": {
+          "name": "嘍囉（13）",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 13 點傷害，就額外擊敗一名位於該次攻擊可命中距離內、且攻擊結果足以命中的嘍囉。</p>"
+        }
+      }
+    },
+    "9rVlbJVrDNn1x7PS": {
+      "name": "紅色黏液怪",
+      "description": "<p>一團會移動的半透明火紅黏液。</p>",
+      "motivesAndTactics": "偽裝、吞噬並增殖、點燃、縱火",
+      "attackName": "黏液附肢",
+      "experiences": {
+        "0QeViWJm5MdiJ9GL": {
+          "name": "偽裝"
+        }
+      },
+      "items": {
+        "QGQTLWXIMMLUvm7c": {
+          "name": "蔓延之火",
+          "description": "<p>@Lookup[@name] 的正常移動只能移動到非常靠近距離內。其會點燃碰觸到的任何易燃物。</p>"
+        },
+        "JU9uVwZSM0ItnZRq": {
+          "name": "點燃",
+          "description": "<p>攻擊非常靠近距離內的一個目標。成功時，目標承受 <strong>1d8</strong> 魔法傷害，並處於著火，直到其以一次成功的靈巧擲骰（14）撲滅火焰。著火時，目標每當進行行動擲骰，就承受 <strong>1d4</strong> 魔法傷害。</p>",
+          "actions": {
+            "b4g8XUIKLhxDlUPy": {
+              "name": "攻擊"
+            },
+            "6xYE9Zi8ce6bYjV8": {
+              "name": "著火傷害",
+              "description": "<p>著火時，目標每當進行行動擲骰，就承受 <strong>1d4</strong> 魔法傷害。</p>"
+            }
+          },
+          "effects": {
+            "9UBLk9M87VIUziAQ": {
+              "name": "著火",
+              "description": "<p>你處於<em>著火</em>，直到你以一次成功的靈巧擲骰（14）撲滅火焰。處於<em>著火</em>時，你每當進行行動擲骰，就承受 <strong>1d4</strong> 魔法傷害。</p><p>[[/dr trait=finesse difficulty=14]]</p>"
+            }
+          }
+        },
+        "M9gAcPrgKfSg9Tjb": {
+          "name": "分裂",
+          "description": "<p>當 @Lookup[@name] 已標記 3 HP 或更多時，你可以<strong>消耗 1 點恐懼</strong>，使其分裂成兩個 @UUID[Compendium.daggerheart.adversaries.Actor.1fkLQXVtmILqfJ44]{微型紅色黏液怪}（沒有標記 HP 或壓力）。立刻聚焦這兩者。</p>",
+          "actions": {
+            "BMEr77hDxaQyYBna": {
+              "name": "消耗恐懼"
+            }
+          }
+        }
+      }
+    },
+    "9x2xY9zwc3xzbXo5": {
+      "name": "深根防衛者",
+      "description": "<p>一名魁梧的蔬植人，有著能抓握的藤蔓。</p>",
+      "motivesAndTactics": "伏擊、抓取、保護、猛擊",
+      "attackName": "藤蔓",
+      "experiences": {
+        "8ThlnO2VRVTMnfzP": {
+          "name": "巨大"
+        }
+      },
+      "items": {
+        "rreGFW5TbhUoZf2T": {
+          "name": "抓取拖行",
+          "description": "<p>攻擊靠近距離內的一個目標。成功時，<strong>消耗 1 點恐懼</strong>，將其拉入近接距離，造成 <strong>1d6+2</strong> 物理傷害，並使其<em>被縛</em>，直到 @Lookup[@name] 承受致命傷。</p>",
+          "actions": {
+            "nQ3vXrrKBizZoaDt": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "F3E7fiz01AbF2kr5": {
+              "name": "抓取拖行",
+              "description": "<p>你處於<em>被縛</em>，直到防衛者承受致命傷。</p>"
+            }
+          }
+        },
+        "0DSCzAFXy0hV4afJ": {
+          "name": "震地猛擊",
+          "description": "<p>猛擊地面，將非常靠近距離內所有目標擊退到遙遠距離。每個以此方式被擊退的目標都必須標記 1 點壓力。</p>",
+          "actions": {
+            "55hCZsJQhJNcZ0lX": {
+              "name": "壓力傷害"
+            }
+          }
+        }
+      }
+    },
+    "NoRZ1PqB8N5wcIw0": {
+      "name": "惡魔獵犬群",
+      "description": "<p>不自然的獵犬，體內由地獄火照亮。</p>",
+      "motivesAndTactics": "製造恐懼、吞食血肉、取悅主人",
+      "attackName": "利爪與尖牙",
+      "experiences": {
+        "hJHaPH3178AFdAgT": {
+          "name": "氣味追蹤"
+        }
+      },
+      "effects": {
+        "dPZ7PwvTERjtG92P": {
+          "name": "集群"
+        }
+      },
+      "items": {
+        "WEbHwamS5ZBphiKq": {
+          "name": "恐懼嚎叫",
+          "description": "<p><strong>標記 1 點壓力</strong>，使非常靠近距離內所有目標失去 1 點希望。若目標無法失去希望，則改為必須標記 2 點壓力。</p>",
+          "actions": {
+            "XyLlX9RWSxciZ7oV": {
+              "name": "失去希望"
+            }
+          }
+        },
+        "NXzJLDoJBJqCXlOm": {
+          "name": "集群",
+          "description": "<p>當 @Lookup[@name] 已標記其 HP 的一半或更多時，其標準攻擊改為造成 <strong>@Lookup[@system.attack.altDamageFormula]</strong> 物理傷害。</p>"
+        },
+        "3mOBJE5c3cP2cGP1": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "BApDkAKPfyBkqrKY": {
+              "name": "獲得恐懼"
+            }
+          }
+        }
+      }
+    },
+    "r1mbfSSwKWdcFdAU": {
+      "name": "高階神使",
+      "description": "<p>一名神聖勇士，率領聖化戰士大軍執行其神祇的意志。</p>",
+      "motivesAndTactics": "執行教義、飛行、宣告審判、懲戒",
+      "attackName": "聖劍",
+      "experiences": {
+        "2PulxNtd34IsD5XC": {
+          "name": "神聖知識"
+        }
+      },
+      "items": {
+        "2AB3ouMpy2wWnGQm": {
+          "name": "神聖飛行",
+          "description": "<p>@Lookup[@name] 飛行時，<strong>消耗 1 點恐懼</strong>，即可在採取行動前移動最多遙遠距離，而非靠近距離。</p>",
+          "actions": {
+            "ZgspQLiGhuKURA1T": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "Vrb8dIJcOJ3ClwO5": {
+          "name": "神光射線",
+          "description": "<p><strong>標記 1 點壓力</strong>，將一絲神性反射為灼熱光束，命中非常遙遠距離內最多二十個目標。目標必須進行風度反應擲骰；若被標記為有罪，則具有劣勢。失敗的目標承受 <strong>4d6+12</strong> 魔法傷害。成功的目標承受一半傷害。</p>",
+          "actions": {
+            "HwC75gazlN0k30AL": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "FilEB21L5q9XxKE1": {
+          "name": "審判",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，使一個目標在神使的神祇眼中成為有罪，直到 @Lookup[@name] 被擊敗。處於有罪時，目標在帶有希望的結果中不會獲得希望。當 @Lookup[@name] 對一個有罪目標的標準攻擊成功時，其造成致命傷，而非標準傷害。@Lookup[@name] 同一時間只能標記一個目標。</p>",
+          "actions": {
+            "ErGJWtFIXFPgKtek": {
+              "name": "使目標有罪"
+            }
+          },
+          "effects": {
+            "O8G0oOf9f3qzNOAT": {
+              "name": "有罪",
+              "description": "<p>處於有罪時，你在帶有希望的結果中不會獲得希望。</p>"
+            }
+          }
+        },
+        "jUu058IZwt4u2goM": {
+          "name": "無情（3）",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦三次。照常消耗恐懼來聚焦它。</p>",
+          "actions": {
+            "7oqXSF66R2GlB17O": {
+              "name": "聚焦：無情"
+            }
+          }
+        },
+        "9LpLXpQBfQryJA60": {
+          "name": "我等合一",
+          "description": "<p>每個場景一次，<strong>消耗 1 點恐懼</strong>，聚焦遙遠距離內所有其他敵手。以此方式被聚焦期間，他們發動的攻擊造成一半傷害。</p>",
+          "actions": {
+            "j6DmU9dtob5QStxY": {
+              "name": "消耗恐懼"
+            }
+          }
+        }
+      }
+    },
+    "TLzY1nDw0Bu9Ud40": {
+      "name": "電鰻群",
+      "description": "<p>一群會包圍並電擊獵物的鰻魚。</p>",
+      "motivesAndTactics": "避開大型掠食者、電擊獵物、撕裂",
+      "attackName": "電擊咬擊",
+      "effects": {
+        "xoal60Ed3Ih7saBJ": {
+          "name": "集群"
+        }
+      },
+      "items": {
+        "1mNlXMyCQNg4P3n3": {
+          "name": "集群",
+          "description": "<p>當 @Lookup[@name] 已標記其 HP 的一半或更多時，其標準攻擊改為造成 <strong>@Lookup[@system.attack.altDamageFormula]</strong> 物理傷害。</p>"
+        },
+        "u5NL1eUJeAkIEpgt": {
+          "name": "麻痺電擊",
+          "description": "<p><strong>標記 1 點壓力</strong>，對非常靠近距離內所有目標進行一次標準攻擊。每有一個目標標記 HP，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "L4Rpg7fnFuxpD3im": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "Al3w2CgjfdT3p9ma": {
+      "name": "商人",
+      "description": "<p>一名衣著講究的商販，對財務利益有敏銳眼光。</p>",
+      "motivesAndTactics": "低買高賣、創造需求、哄抬價格、追求利潤",
+      "attackName": "棍棒",
+      "experiences": {
+        "5cbm0DMiWxo6300c": {
+          "name": "精明談判者"
+        }
+      },
+      "items": {
+        "3Fwj28UxUcdMifoi": {
+          "name": "差別待遇",
+          "description": "<p>一名 PC 若對 @Lookup[@name] 進行風度擲骰並成功，購物時可獲得折扣。一名 PC 若對 @Lookup[@name] 進行風度擲骰並失敗，必須支付更高價格，且之後對 @Lookup[@name] 進行的風度擲骰具有劣勢。</p>"
+        },
+        "Ksdgov6mYg7Og2ys": {
+          "name": "推拖刁難",
+          "description": "<p>當一名 PC 對 @Lookup[@name] 進行風度擲骰且結果為 14 或更低時，必須標記 1 點壓力。</p>",
+          "actions": {
+            "sTHDvAggf1nUX4Ai": {
+              "name": "壓力傷害"
+            }
+          }
+        }
+      }
+    },
+    "B4LZcGuBAHzyVdzy": {
+      "name": "持刃衛兵",
+      "description": "<p>一名著甲衛兵，持有塗上聚落色彩的劍與盾。</p>",
+      "motivesAndTactics": "逮捕、關閉城門、熬過一天、壓制",
+      "attackName": "長劍",
+      "experiences": {
+        "ptgh1mGd4XGIjaAO": {
+          "name": "在地知識"
+        }
+      },
+      "items": {
+        "9gizFt9ovKL05DXu": {
+          "name": "拘押",
+          "description": "<p>攻擊非常靠近距離內的一個目標。成功時，<strong>標記 1 點壓力</strong>，使目標被縛，直到其以一次成功的攻擊、靈巧擲骰或力量擲骰掙脫。</p>",
+          "actions": {
+            "TK5R00afB1RIA6gp": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "LmzztuktRkwOCy1a": {
+              "name": "拘押",
+              "description": "<p>你處於<em>被縛</em>，直到你以一次成功的攻擊、靈巧擲骰或力量擲骰掙脫。</p>"
+            }
+          }
+        },
+        "qEn4baWgkjKtmILp": {
+          "name": "盾牆",
+          "description": "<p>試圖移動到 @Lookup[@name] 非常靠近距離內的生物，必須成功通過敏捷擲骰。若其他 @Lookup[@name] 與第一名衛兵並肩排成一列，且每名衛兵都位於列中另一名衛兵的近接距離內，難度提高，數值等同於該列衛兵總數。</p>",
+          "actions": {
+            "3lbeEeJdjzPn0MoG": {
+              "name": "阻擋"
+            }
+          }
+        }
+      }
+    },
+    "UFVGl1osOsJTneLf": {
+      "name": "幽魂守衛",
+      "description": "<p>一名鬼魅般的戰士，持有長矛與劍，因職責而停留世間。</p>",
+      "motivesAndTactics": "穿過固體物件、保護寶藏、重演舊戰",
+      "attackName": "長矛",
+      "experiences": {
+        "FQ7N6K9KcOSREEDX": {
+          "name": "古代知識"
+        }
+      },
+      "items": {
+        "x3g1lM5S1W7DAKIc": {
+          "name": "幽魂",
+          "description": "<p>@Lookup[@name] 對物理傷害具有抗性。<strong>標記 1 點壓力</strong>，穿過固體物件移動最多靠近距離。</p>",
+          "actions": {
+            "X1JlwWqyYHjahbpA": {
+              "name": "標記壓力",
+              "description": "<p><strong>標記 1 點壓力</strong>，穿過固體物件移動最多靠近距離。</p>"
+            }
+          },
+          "effects": {
+            "QDXyAMk33kJGe6hU": {
+              "name": "幽魂",
+              "description": "<p>該守衛對物理傷害具有抗性。</p>"
+            }
+          }
+        },
+        "L48tQmj5O3s2pjBn": {
+          "name": "幽魂之刃",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，攻擊非常靠近距離內的一個目標。成功時，造成 <strong>2d10+6</strong> 物理傷害，且目標必須標記 1 點壓力。</p>",
+          "actions": {
+            "AdfULyYsj9YPcCj6": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "C0OMQqV7pN6t7ouR": {
+      "name": "鋸齒刀跟班",
+      "description": "<p>一名穿著簡樸、持有小匕首的竊賊，急於證明自己。</p>",
+      "motivesAndTactics": "逃脫、牟利、投擲煙霧",
+      "attackName": "匕首",
+      "experiences": {
+        "tNLKSFvNBTfjwujs": {
+          "name": "竊賊"
+        }
+      },
+      "items": {
+        "1k5TmQIAunM7Bv32": {
+          "name": "集體攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "ferZO3BuiP9zU46m": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "hfP30YIlYDW9wkHe": {
+          "name": "嘍囉（3）",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 3 點傷害，就額外擊敗一名位於該次攻擊可命中距離內、且攻擊結果足以命中的嘍囉。</p>"
+        }
+      }
+    },
+    "Vy02IhGhkJLuezu4": {
+      "name": "商業男爵",
+      "description": "<p>一名成就卓著的商人，指揮著龐大的事業。</p>",
+      "motivesAndTactics": "濫用權力、聚集資源、調動手下",
+      "attackName": "刺劍",
+      "experiences": {
+        "lL8dfULiYdmPhNI0": {
+          "name": "貴族"
+        },
+        "gamLW8KZ5thFYf4v": {
+          "name": "貿易"
+        }
+      },
+      "items": {
+        "7dxToUpxOyISXXde": {
+          "name": "人人都有價碼",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，針對一個目標想要或需要的東西，向其提出危險交易。若用於 PC，該 PC 必須進行風度反應擲骰（17）。失敗時，該 PC 必須標記 2 點壓力，否則接受交易。</p>",
+          "actions": {
+            "T7N9rDCaB5VOm6AY": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "QnDvERcyaq3XLCjF": {
+          "name": "金錢買得到的最佳打手",
+          "description": "<p>每個場景一次，<strong>標記 1 點壓力</strong>，召喚 1d4+1 名位階 1 敵手，出現在遙遠距離內，替 @Lookup[@name] 執行意志。</p>",
+          "actions": {
+            "9NA6vgfsv0y2tX9v": {
+              "name": "標記壓力"
+            }
+          }
+        }
+      }
+    },
+    "CBBuEXAlLKFMJdjg": {
+      "name": "廷臣",
+      "description": "<p>一名野心勃勃、穿著浮誇的社交名流。</p>",
+      "motivesAndTactics": "抹黑、獲取寵信、周旋、密謀",
+      "attackName": "匕首",
+      "experiences": {
+        "omqadwvxPY4xsd7K": {
+          "name": "名流"
+        }
+      },
+      "items": {
+        "LYNaKEYcYMgvF4Rf": {
+          "name": "嘲諷",
+          "description": "<p><strong>標記 1 點壓力</strong>，說出嘲弄言語，迫使靠近距離內的一個目標進行風度反應擲骰（14），看其是否能保全面子。失敗時，該目標必須標記 2 點壓力，且處於脆弱直到場景結束。</p>",
+          "actions": {
+            "Yi3rvjj0Umqt5Z8j": {
+              "name": "標記壓力"
+            }
+          },
+          "effects": {
+            "YNMhgBZW8ndrCjIp": {
+              "name": "嘲諷"
+            }
+          }
+        },
+        "Ux42ELBBuSYwm4yW": {
+          "name": "替罪羊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>並指定一名 PC 為目標。@Lookup[@name] 說服一群人或一名重要人物，讓其相信該目標是目前衝突或不幸的成因。</p>",
+          "actions": {
+            "IwuFowlcXyjvfOxp": {
+              "name": "消耗恐懼"
+            }
+          }
+        }
+      }
+    },
+    "YmVAkdNsyuXWTtYp": {
+      "name": "鯊魚",
+      "description": "<p>一頭大型水生掠食者，總是不停移動。</p>",
+      "motivesAndTactics": "尋找血腥味、孤立獵物、鎖定弱者",
+      "attackName": "利齒巨口",
+      "items": {
+        "LBKPfi8XktBAwbrt": {
+          "name": "血染水中",
+          "description": "<p>當 @Lookup[@name] 靠近距離內的一個生物因另一個生物的攻擊而標記 HP 時，你可以<strong>標記 1 點壓力</strong>，立刻聚焦 @Lookup[@name]，將其移動到該目標的近接距離內並進行一次標準攻擊。</p>",
+          "actions": {
+            "sE9KRd9siZeYHPhb": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "zT4AOW20LPlDoncy": {
+          "name": "撕裂咬擊",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，目標必須標記一個護甲格但不獲得其好處（仍可使用護甲來降低傷害）。若無法標記護甲格，則必須額外標記 1 HP。</p>",
+          "actions": {
+            "a0gC7uWycUB2NgKS": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "w46d3D2gXUIJh2GH": {
+          "name": "恐怖駭人",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，遙遠距離內所有 PC 失去 1 點希望，且你獲得 1 點恐懼。</p>",
+          "actions": {
+            "NoEb6qR3ktIu9kRJ": {
+              "name": "失去希望"
+            }
+          }
+        }
+      }
+    },
+    "YnObCleGjPT7yqEc": {
+      "name": "巨人鬥士",
+      "description": "<p>一名格外肌肉發達的巨人，揮舞著比人類還大的戰鎚。</p>",
+      "motivesAndTactics": "謀生、壓倒敵人、猛擊、推倒",
+      "attackName": "戰鎚",
+      "experiences": {
+        "NMxJpVBxCUuIVcvq": {
+          "name": "入侵"
+        }
+      },
+      "items": {
+        "ro8AtBdgklyyuydK": {
+          "name": "攻城槌",
+          "description": "<p><strong>標記 1 點壓力</strong>，讓 @Lookup[@name] 衝向靠近距離內一個其合理可粉碎的無生命物體（例如牆、推車或市集攤位）並將其摧毀。該物體非常靠近距離內所有目標都必須成功通過敏捷反應擲骰，否則因碎片承受 <strong>2d4+3</strong> 物理傷害。</p>",
+          "actions": {
+            "zns57MqnZ6M1d4r0": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "kKBbEAffbHxmHo15": {
+          "name": "血腥報復",
+          "description": "<p>當 @Lookup[@name] 因非常靠近距離內的攻擊而標記 2 HP 或更多時，你可以對攻擊者進行一次標準攻擊。成功時，@Lookup[@name] 造成 <strong>2d6+15</strong> 物理傷害，而非其標準傷害。</p>",
+          "actions": {
+            "D53yjFXoP5uFXe9M": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "B0EniYxyLvjJSqYb": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "U2AfyadkJluHXA4r": {
+              "name": "獲得恐懼"
+            }
+          }
+        }
+      }
+    },
+    "CBKixLH3yhivZZuL": {
+      "name": "鋸齒刀碎膝者",
+      "description": "<p>一名氣勢逼人的鬥士，攜帶一根大棍棒。</p>",
+      "motivesAndTactics": "擒抱、威嚇、牟利、偷竊",
+      "attackName": "棍棒",
+      "experiences": {
+        "VMCCn7A9eLU1PMz7": {
+          "name": "竊賊"
+        },
+        "HXPw1dnHO0ckLOBS": {
+          "name": "露骨威脅"
+        }
+      },
+      "items": {
+        "Sa4Nt0eoDjirBKGf": {
+          "name": "按倒他們",
+          "description": "<p>攻擊近接距離內的一個目標。成功時，目標不承受傷害，但處於被縛與<em>脆弱</em>。目標可以以一次成功的力量擲骰掙脫並清除這兩個狀態；若 @Lookup[@name] 承受重度或更高傷害，目標也會自動脫困。</p>",
+          "actions": {
+            "uMNSQzNPVPhHT34T": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "d7sB1Qa1kJMnglqu": {
+              "name": "按倒他們"
+            }
+          }
+        },
+        "vipYd2zMFs0i4Ock": {
+          "name": "我抓住他們了",
+          "description": "<p>被 @Lookup[@name] <em>被縛</em>的生物，承受其他敵手攻擊時受到雙倍傷害。</p>"
+        }
+      }
+    },
+    "ZxWaWPdzFIUPNC62": {
+      "name": "交際名媛",
+      "description": "<p>一名手腕高明的操弄者，也是社交藝術的大師。</p>",
+      "motivesAndTactics": "誘惑、周旋、確保贊助者",
+      "attackName": "匕首",
+      "experiences": {
+        "AOiKcHqVyMaJ3myX": {
+          "name": "操弄"
+        },
+        "Nuono4rS5iRVINjq": {
+          "name": "名流"
+        }
+      },
+      "items": {
+        "rSMUPC5GhR982ifg": {
+          "name": "灼熱一瞥",
+          "description": "<p>當靠近距離內的一名 PC 進行風度擲骰時，你可以<strong>標記 1 點壓力</strong>投以灼熱目光。若目標失敗，必須標記 2 點壓力，且處於<em>脆弱</em>，直到場景結束或其對 @Lookup[@name] 成功採取一次社交行動。若目標成功，仍必須標記 1 點壓力。</p>",
+          "actions": {
+            "dRtDCrAPLc1GYqBs": {
+              "name": "標記壓力"
+            }
+          },
+          "effects": {
+            "blcRqns0PHqiuPac": {
+              "name": "灼熱一瞥",
+              "description": "<p><em>脆弱</em>，直到場景結束或你對交際名媛成功採取一次社交行動。</p>"
+            }
+          }
+        }
+      }
+    },
+    "DscWkNVoHak6P4hh": {
+      "name": "低級火元素",
+      "description": "<p>一團活火，大小如同大型營火。</p>",
+      "motivesAndTactics": "包圍敵人、增長體型、威嚇、縱火",
+      "attackName": "元素衝擊",
+      "items": {
+        "3u6wvKPJAS2v5nWV": {
+          "name": "吞食引火物",
+          "description": "<p>每個場景三次，當 @Lookup[@name] 移動到極易燃物體上時，吞食它們以清除 1 HP 或 1 點壓力。</p>",
+          "actions": {
+            "CTWSVVisdgJgF7pd": {
+              "name": "治療 HP"
+            },
+            "e0fG0xtj6hOUp66o": {
+              "name": "治療"
+            }
+          }
+        },
+        "ESnu3I89BmUdBZEk": {
+          "name": "爆炸",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，爆發出熾烈爆炸。攻擊靠近距離內所有目標。元素攻擊成功的目標承受 <strong>1d8</strong> 魔法傷害，並被擊退到遙遠距離。</p>",
+          "actions": {
+            "JQgqyW8H7fugR7F0": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "kssnXljBaV31iX58": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "rPj1Wf22Kai3eBCv": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "c1jcZZD616J5Y4Mb": {
+          "name": "無情（2）",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦兩次。照常消耗恐懼來聚焦它。</p>",
+          "actions": {
+            "oFsBEbdXCpX9XLQy": {
+              "name": "聚焦：無情"
+            }
+          }
+        },
+        "7AXE86WNd68OySkD": {
+          "name": "焦土",
+          "description": "<p><strong>標記 1 點壓力</strong>，選擇遙遠距離內一點。該點非常靠近距離內的地面立刻燃起火焰。此區域內所有生物都必須進行敏捷反應擲骰。失敗的目標因火焰承受 <strong>2d8</strong> 魔法傷害。成功的目標承受一半傷害。</p>",
+          "actions": {
+            "x1VCkfcSYiPyg8fk": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "dNta0cUzr96xcFhf": {
+      "name": "刺客大師",
+      "description": "<p>一名老練殺手，有著威脅性的嗓音與致命利刃。</p>",
+      "motivesAndTactics": "伏擊、活著撤離、殺戮、準備所有情境",
+      "attackName": "鋸齒匕首",
+      "experiences": {
+        "DaD7YHe8aNVUddmp": {
+          "name": "指揮"
+        },
+        "sausRbmLbfV7TIb5": {
+          "name": "潛入"
+        }
+      },
+      "items": {
+        "PcNgHScmTd9l3exN": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "7EP5X5kodzMCBQZO": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "za6Qr0CjI9Kb4I0U": {
+          "name": "合擊如一",
+          "description": "<p><strong>標記 1 點壓力</strong>，聚焦數量等同於 @Lookup[@name] 未標記壓力的其他刺客。</p>",
+          "actions": {
+            "vKRDbD07bqR317Zv": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "s0WcpK43WN2ptqNc": {
+          "name": "隱微之刃",
+          "description": "<p>當 @Lookup[@name] 對一個<em>脆弱</em>目標的標準攻擊成功時，你可以<strong>消耗 1 點恐懼</strong>，造成致命傷，而非其標準傷害。</p>",
+          "actions": {
+            "tYkZ9BwjlOg61BhE": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "Pb3qWLBJmpOmoKq0": {
+          "name": "防不勝防",
+          "description": "<p>@Lookup[@name] 處於<em>隱匿</em>時，造成直接傷害。</p>",
+          "actions": {
+            "xFBE0jLf96fbCY7K": {
+              "name": "隱匿攻擊"
+            }
+          }
+        }
+      }
+    },
+    "EQTOAOUrkIvS2z88": {
+      "name": "拼接殭屍巨怪",
+      "description": "<p>一具高聳的屍體聚合體，以一體方式移動，肢體有軀幹大小，拳頭大如成年半身人。</p>",
+      "motivesAndTactics": "吸收屍體、亂揮、飢餓、恐嚇",
+      "attackName": "太多手臂",
+      "experiences": {
+        "rLPEhboQmaD7QV7T": {
+          "name": "威嚇"
+        },
+        "ejtjcqd5oW6eKnav": {
+          "name": "拆碎物品"
+        }
+      },
+      "items": {
+        "gw1Z2VazlRXYCiCK": {
+          "name": "再添一具",
+          "description": "<p>當 @Lookup[@name] 位於一具屍體的非常靠近距離內時，其可以將該屍體併入自身，清除 1 HP 與 1 點壓力。</p>",
+          "actions": {
+            "PfaFRZKFnHGg6mU4": {
+              "name": "治療"
+            }
+          }
+        },
+        "rEJ1kAfhHQZWhrZj": {
+          "name": "易毀",
+          "description": "<p>當 @Lookup[@name] 承受重度或更高傷害時，其額外標記 1 HP。</p>",
+          "actions": {
+            "Y8LQe5TzbdK2mOG9": {
+              "name": "標記 HP"
+            }
+          }
+        },
+        "0fn7rVLwBnyCyvTA": {
+          "name": "亂揮肢體",
+          "description": "<p>當 @Lookup[@name] 進行標準攻擊時，其可以攻擊非常靠近距離內所有目標。</p>"
+        },
+        "uTtQwNg46NAjgzuD": {
+          "name": "痛苦尖叫",
+          "description": "<p><strong>標記 1 點壓力</strong>，使遙遠距離內所有 PC 進行風度反應擲骰（13）。失敗的目標失去 1 點希望，且每有一個目標失敗，你獲得 1 點恐懼。成功的目標必須標記 1 點壓力。</p>",
+          "actions": {
+            "2NYC0D7wkBNrUAKl": {
+              "name": "標記壓力"
+            }
+          }
+        }
+      }
+    },
+    "dgH3fW9FTYLaIDvS": {
+      "name": "戰鬥魔方",
+      "description": "<p>一個立方體構裝體，六個面各有不同符文。</p>",
+      "motivesAndTactics": "改變戰術、踐踏敵人、偽裝等待",
+      "attackName": "猛擊",
+      "experiences": {
+        "5HUFAFDhoEmbqbgN": {
+          "name": "偽裝"
+        }
+      },
+      "items": {
+        "YvfzPyJbbv2ia6Yp": {
+          "name": "死亡震波",
+          "description": "<p>當 @Lookup[@name] 標記其最後一格 HP 時，驅動它的魔法會以力場爆炸的形式破裂。靠近距離內所有目標都必須成功通過本能反應擲骰，否則承受 <strong>2d8+1</strong> 魔法傷害。</p>",
+          "actions": {
+            "oCpv4zi9jtEpo0K1": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "IHQoqt39T772FVMs": {
+          "name": "火焰噴流",
+          "description": "<p>@Lookup[@name] 射向空中，旋轉並釋放火焰噴流。攻擊靠近距離內所有目標。@Lookup[@name] 攻擊成功的目標承受 <strong>2d8</strong> 物理傷害。</p>",
+          "actions": {
+            "hRAKaOdzQXLYBNVV": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "lqyN4CQop53BzarW": {
+          "name": "魔能光束",
+          "description": "<p>@Lookup[@name] 發射一道灼熱光束。攻擊遙遠距離內的一個目標。成功時，造成 <strong>2d10+2</strong> 魔法傷害。</p>",
+          "actions": {
+            "Co09oXMw0yBjGaws": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "ITzpRJr2jWK0Ksmp": {
+          "name": "過載",
+          "description": "<p>在為 @Lookup[@name] 的攻擊擲傷害前，你可以<strong>標記 1 點壓力</strong>，將一顆 <strong>d6</strong> 加入傷害擲骰。此外，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "3XOvKoYz4CqMNrU9": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "JCue4ko61bjhedXv": {
+          "name": "靈能尖鳴",
+          "description": "<p>@Lookup[@name] 釋放一群機械蜂，其嗡鳴震顫凡人的心智。靠近距離內所有目標都必須成功通過風度反應擲骰，否則承受 <strong>2d4+9</strong> 直接魔法傷害。</p>",
+          "actions": {
+            "3R3pGOUj4rHaUzPK": {
+              "name": "機械蜂！"
+            }
+          }
+        },
+        "ZqfLMjVkbUwDw4p6": {
+          "name": "隨機戰術",
+          "description": "<p>標記 1 點壓力並擲一顆 <strong>d6</strong>。@Lookup[@name] 使用對應招式：</p><ol><li><p><strong>魔能光束</strong></p></li><li><p><strong>火焰噴流</strong></p></li><li><p><strong>踐踏</strong></p></li><li><p><strong>電擊氣體</strong></p></li><li><p><strong>暈眩拍擊</strong></p></li><li><p><strong>靈能尖鳴</strong></p></li></ol>",
+          "actions": {
+            "FX9jwg5ZNjAWnti3": {
+              "name": "擲 d6"
+            }
+          }
+        },
+        "RSovCwuGrZ1mk5py": {
+          "name": "無情（2）",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦兩次。照常消耗恐懼來聚焦它。</p>",
+          "actions": {
+            "2JfPSV3pw6pv0BXd": {
+              "name": "聚焦：無情"
+            }
+          }
+        },
+        "3bPURmuwQs06fThQ": {
+          "name": "電擊氣體",
+          "description": "<p>@Lookup[@name] 噴出閃爍電光的銀色氣體。靠近距離內所有目標都必須成功通過靈巧反應擲骰，否則標記 3 點壓力。</p>",
+          "actions": {
+            "ky4OMl558J5wCbDp": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "ijIaKjroxq3xZd9Z": {
+          "name": "暈眩拍擊",
+          "description": "<p>@Lookup[@name] 跳起並以側面互相拍擊，製造小型音爆。非常靠近距離內所有目標都必須成功通過力量反應擲骰，否則處於<em>脆弱</em>，直到該魔方被擊敗。</p>",
+          "actions": {
+            "LQtopkrtSlCQ5MAr": {
+              "name": "反應擲骰"
+            }
+          },
+          "effects": {
+            "S7kJlhnV8Nexzi8l": {
+              "name": "暈眩拍擊",
+              "description": "<p><em>脆弱</em>，直到該魔方被擊敗。</p>"
+            }
+          }
+        },
+        "XtnByqUr9AuYU9Ip": {
+          "name": "踐踏",
+          "description": "<p>@Lookup[@name] 失控般四處衝射。攻擊靠近距離內所有 PC。@Lookup[@name] 攻擊成功的目標承受 <strong>1d6+5</strong> 物理傷害，並處於脆弱，直到其下一次擲出帶有希望。</p>",
+          "actions": {
+            "IOgPMu12Xnn33TfG": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "9NQcCXMhjyBReJRd": {
+              "name": "被踐踏",
+              "description": "<p><em>脆弱</em>，直到你下一次擲出帶有希望。</p>"
+            }
+          }
+        }
+      }
+    },
+    "G62k4oSkhkoXEs2D": {
+      "name": "低級樹人",
+      "description": "<p>一棵會行走的幼樹，挺身保衛自己的森林。</p>",
+      "motivesAndTactics": "碾碎、壓倒敵人、保護",
+      "attackName": "爪狀枝條",
+      "items": {
+        "K08WlZwGqzEo4idT": {
+          "name": "集體攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "xFlhxnQWmVvDqQ55": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "gOgqATDRzPP7Jzbh": {
+          "name": "嘍囉（5）",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 5 點傷害，就額外擊敗一名位於該次攻擊可命中距離內、且攻擊結果足以命中的嘍囉。</p>"
+        }
+      }
+    },
+    "h5RuhzGL17dW5FBT": {
+      "name": "刺客毒師",
+      "description": "<p>一名狡詐惡棍，精於毒藥與伏擊。</p>",
+      "motivesAndTactics": "預判、收取報酬、殺戮、污染食物與水",
+      "attackName": "淬毒飛匕",
+      "experiences": {
+        "t4LUkxg9fu3go5h4": {
+          "name": "潛入"
+        }
+      },
+      "items": {
+        "of6g4piugKzTI4dv": {
+          "name": "刺客毒師",
+          "description": "<p>若 @Lookup[@name] 處於<em>隱匿</em>，其攻擊具有優勢。</p>",
+          "effects": {
+            "qT5nh7OcQ6aGdiWS": {
+              "name": "憑空而出",
+              "description": "<p>若刺客處於<em>隱匿</em>，其攻擊具有優勢。</p>"
+            }
+          }
+        },
+        "lAmiK8wVxjyHwKlp": {
+          "name": "煙霧燻殺",
+          "description": "<p>投下一枚煙霧彈，使靠近距離內空氣充滿煙霧，並讓此區域內所有目標暈頭轉向。暈頭轉向的目標下一次行動擲骰具有劣勢，然後清除該狀態。</p>",
+          "actions": {
+            "sp7RfJRQJsEUm09m": {
+              "name": "投下煙霧彈"
+            }
+          },
+          "effects": {
+            "yP4ot8VqS56RnxnE": {
+              "name": "暈頭轉向",
+              "description": "<p>暈頭轉向的目標下一次行動擲骰具有劣勢，然後清除該狀態。</p>"
+            }
+          }
+        },
+        "Fz2lnUEeBxsDpx0G": {
+          "name": "磨牙毒液",
+          "description": "<p>因 @Lookup[@name] 的攻擊而標記 HP 的目標處於脆弱，直到其清除 1 HP。</p>",
+          "actions": {
+            "L83tU1TgmqoH9SSn": {
+              "name": "塗抹毒液"
+            }
+          },
+          "effects": {
+            "2iBVUGHtGW3I9VIj": {
+              "name": "磨牙毒液",
+              "description": "<p><em>脆弱</em>，直到你清除 1 HP。</p>"
+            }
+          }
+        }
+      }
+    },
+    "jDmHqGvzg5wjgmxE": {
+      "name": "混沌骷髏",
+      "description": "<p>一顆漂浮的人形骷髏頭，由閃爍魔法賦予動能。</p>",
+      "motivesAndTactics": "咯咯笑、吞食魔法、服侍創造者",
+      "attackName": "能量衝擊",
+      "items": {
+        "m6uPm4vujrUjSFPw": {
+          "name": "浮空",
+          "description": "<p>@Lookup[@name] 漂浮在離地數尺處，且不會處於<em>被縛</em>。</p>",
+          "effects": {
+            "k6iaQVfMZhrpwYQj": {
+              "name": "浮空",
+              "description": "<p>該骷髏漂浮在離地數尺處，且不會處於<em>被縛</em>。</p>"
+            }
+          }
+        },
+        "Zn25zBr96y1hrmnr": {
+          "name": "魔法爆裂",
+          "description": "<p><strong>標記 1 點壓力</strong>，攻擊靠近距離內所有目標。@Lookup[@name] 攻擊成功的目標承受 <strong>2d6+4</strong> 魔法傷害。</p>",
+          "actions": {
+            "iF0PD1t3yovKMTfy": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "urXRi4bdBfvl8U6K": {
+          "name": "虹吸魔法",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，攻擊非常靠近距離內一名具有施法屬性的 PC。成功時，目標標記 <strong>1d4</strong> 點壓力，且 @Lookup[@name] 清除等量壓力。此外，成功時 @Lookup[@name] 可以立刻再次被聚焦。</p>",
+          "actions": {
+            "872Fq88Hitwc6f3W": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "LNVlf1BeqC3XyTrV": {
+          "name": "護咒",
+          "description": "<p>@Lookup[@name] 對魔法傷害具有抗性。</p>",
+          "effects": {
+            "4rj6PM0AGrrlbxSc": {
+              "name": "護咒",
+              "description": "<p>該骷髏對魔法傷害具有抗性。</p>"
+            }
+          }
+        }
+      }
+    },
+    "IIWV4ysJPFPnTP7W": {
+      "name": "巨蚊群",
+      "description": "<p>數十隻拳頭大小的蚊子，為了自保而一同飛行。</p>",
+      "motivesAndTactics": "飛離、騷擾、竊取血液",
+      "attackName": "口器",
+      "experiences": {
+        "4SUFXKZh33mFvNt9": {
+          "name": "偽裝"
+        }
+      },
+      "effects": {
+        "dQgcYTz5vmV25Y6G": {
+          "name": "集群"
+        }
+      },
+      "items": {
+        "BTlMLjG65KQs0Jk2": {
+          "name": "吸血者",
+          "description": "<p>當 @Lookup[@name] 的攻擊使一個目標標記 HP 時，你可以<strong>標記 1 點壓力</strong>，迫使該目標額外標記 1 HP。</p>",
+          "actions": {
+            "7ee6IhkKYDehjLmg": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "gxYV6iTMM1S9Vv5v": {
+          "name": "飛行",
+          "description": "<p>飛行時，@Lookup[@name] 的難度獲得 +2 加值。</p>",
+          "effects": {
+            "aATxfjeOzUYtKuU6": {
+              "name": "飛行中",
+              "description": "<p>飛行時，巨蚊群的難度獲得 +2 加值。</p>"
+            }
+          }
+        },
+        "9RduwBLYcBaiouYk": {
+          "name": "集群",
+          "description": "<p>當 @Lookup[@name] 已標記其 HP 的一半或更多時，其標準攻擊改為造成 <strong>@Lookup[@system.attack.altDamageFormula]</strong> 物理傷害。</p>"
+        }
+      }
+    },
+    "JRhrrEg5UroURiAD": {
+      "name": "弓手衛兵",
+      "description": "<p>一名高大的衛兵，持有長弓與箭袋，箭羽採用聚落色彩。</p>",
+      "motivesAndTactics": "逮捕、關閉城門、熬過一天、壓制",
+      "attackName": "長弓",
+      "experiences": {
+        "Gtr9I2G39GcXT2Si": {
+          "name": "在地知識"
+        }
+      },
+      "items": {
+        "DMtd1EXQPlPaoRmV": {
+          "name": "致跛射擊",
+          "description": "<p>攻擊遙遠距離內的一個目標。成功時，<strong>標記 1 點壓力</strong>，造成 <strong>1d12+3</strong> 物理傷害。若目標因此次攻擊標記 HP，則其敏捷擲骰具有劣勢，直到清除至少 1 HP。</p>",
+          "actions": {
+            "84rwldOFvTPrrHJJ": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "wGuxOLokMqdxVSOo": {
+              "name": "致跛射擊",
+              "description": "<p>你的敏捷擲骰具有劣勢，直到你清除至少 1 HP。</p>"
+            }
+          }
+        }
+      }
+    },
+    "mVV7a7KQAORoPMgZ": {
+      "name": "凡人獵手",
+      "description": "<p>一名穿著厚重皮外套的不死身影，眼神搜尋不止，態度隨意殘酷。</p>",
+      "motivesAndTactics": "吞食、獵捕、追蹤",
+      "attackName": "撕扯血肉",
+      "experiences": {
+        "4toM5Vvml5Z32OcG": {
+          "name": "尋血獵犬"
+        }
+      },
+      "items": {
+        "r1T70u9n3bRfUTX5": {
+          "name": "死鎖",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，以死靈死鎖詛咒非常靠近距離內的一個目標，直到場景結束。@Lookup[@name] 對死鎖目標發動的攻擊造成直接傷害。@Lookup[@name] 同一時間只能維持一個死鎖。</p>",
+          "actions": {
+            "LUNsI29woLk4m2wo": {
+              "name": "詛咒"
+            },
+            "zLKfwa8a2YBRLKAF": {
+              "name": "死鎖攻擊",
+              "description": "<p>@Lookup[@name] 對死鎖目標發動的攻擊造成直接傷害。</p>"
+            }
+          },
+          "effects": {
+            "YznseQP43jNrk07h": {
+              "name": "死鎖",
+              "description": "<p>獵手對死鎖目標發動的攻擊造成直接傷害。</p>"
+            }
+          }
+        },
+        "5AQTqW1GDidHfU3a": {
+          "name": "無可避免的死亡",
+          "description": "<p><strong>標記 1 點壓力</strong>，聚焦 <strong>1d4</strong> 名盟友。以此方式被聚焦期間，他們發動的攻擊造成一半傷害。</p>",
+          "actions": {
+            "wxOfNoEogH1EU0Jb": {
+              "name": "聚焦盟友"
+            }
+          }
+        },
+        "IOCG3J20wUHvyvvh": {
+          "name": "狂暴衝鋒",
+          "description": "<p><em>倒數（循環 1d6）</em>。當 @Lookup[@name] 第一次進入聚焦時，啟動倒數。倒數觸發時，將 @Lookup[@name] 沿直線移動到遙遠距離內一點，並攻擊其路徑上的所有目標。@Lookup[@name] 攻擊成功的目標承受 <strong>2d8+2</strong> 物理傷害。</p>",
+          "actions": {
+            "VjiFxuzfAaq5N1jy": {
+              "name": "攻擊",
+              "description": "<p>將 @Lookup[@name] 沿直線移動到遙遠距離內一點，並攻擊其路徑上的所有目標。@Lookup[@name] 攻擊成功的目標承受 <strong>2d8+2</strong> 物理傷害。</p><p>@Template[type:ray|range:f]</p>"
+            },
+            "BhA3vxCuMs4UbbQU": {
+              "name": "啟動倒數",
+              "description": "<p><em>倒數（循環 1d6）</em>。當 @Lookup[@name] 第一次進入聚焦時，啟動倒數。</p>"
+            }
+          }
+        },
+        "cID8rYBYealYs7mO": {
+          "name": "恐怖駭人",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，遙遠距離內所有 PC 失去 1 點希望，且你獲得 1 點恐懼。</p>",
+          "actions": {
+            "9T1g3FH38cnCRG8k": {
+              "name": "失去希望"
+            }
+          }
+        }
+      }
+    },
+    "MbBPIOxaxXYNApXz": {
+      "name": "鋸齒刀咒師",
+      "description": "<p>一名持杖盜匪，斗篷上裝飾著魔法器具，使用詛咒困擾敵人。</p>",
+      "motivesAndTactics": "指揮、施咒、牟利",
+      "attackName": "法杖",
+      "experiences": {
+        "B5VVVALfK4P1nbWo": {
+          "name": "魔法知識"
+        }
+      },
+      "items": {
+        "d8uVdKpTm9yw6TZS": {
+          "name": "混沌流變",
+          "description": "<p>攻擊非常靠近距離內最多三個目標。<strong>標記 1 點壓力</strong>，對 @Lookup[@name] 攻擊成功的目標造成 <strong>2d6+3</strong> 魔法傷害。</p>",
+          "actions": {
+            "HmvmqoMli6oC2y2a": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "Bl8L0RCGOgVUzuXo": {
+          "name": "詛咒",
+          "description": "<p>選擇遙遠距離內的一個目標，並暫時詛咒該目標。當目標處於受詛咒時，若其擲出帶有希望，你可以<strong>標記 1 點壓力</strong>，使該擲骰改為帶有恐懼。</p>",
+          "actions": {
+            "yzjCJyfGzZrEd0G3": {
+              "name": "使用"
+            }
+          },
+          "effects": {
+            "ihy3kvEGSOEKdNfT": {
+              "name": "詛咒",
+              "description": "<p>每當你擲出帶有希望時，咒師可以<strong>標記 1 點壓力</strong>，使該擲骰改為帶有恐懼。</p>"
+            }
+          }
+        }
+      }
+    },
+    "niBpVU7yeo5ccskE": {
+      "name": "蒙面竊賊",
+      "description": "<p>一名狡詐竊賊，身手矯健且愛好戲劇性演出。</p>",
+      "motivesAndTactics": "閃避、躲藏、偷取、牟利",
+      "attackName": "單刃劍",
+      "experiences": {
+        "qJDagILvDYZfo9nI": {
+          "name": "特技"
+        }
+      },
+      "items": {
+        "tP2DD751nOLxFVps": {
+          "name": "逃脫計畫",
+          "description": "<p><strong>標記 1 點壓力</strong>，揭示一個由 @Lookup[@name] 設置於戰場任意位置的套索陷阱。陷阱非常靠近距離內所有目標都必須成功通過敏捷反應擲骰（13），否則被拉離地面並倒吊起來。目標處於被縛與脆弱，直到其以一次成功的靈巧或力量擲骰（13）掙脫，並結束這兩個狀態。</p>",
+          "actions": {
+            "sq0q1l2Go4GduR3B": {
+              "name": "反應擲骰"
+            }
+          },
+          "effects": {
+            "zMut1PRphlwE0xOa": {
+              "name": "逃脫計畫",
+              "description": "<p>你處於<em>被縛</em>與<em>脆弱</em>，直到你以一次成功的靈巧或力量擲骰（13）掙脫，並結束這兩個狀態。</p><p>[[/dr trait=finesse difficulty=13]]<br />[[/dr trait=strength difficulty=13]]</p>"
+            }
+          }
+        },
+        "Cgk36WXthA9LwOYb": {
+          "name": "快手",
+          "description": "<p>攻擊近接距離內的一個目標。成功時，造成 <strong>1d8+2</strong> 物理傷害，且 @Lookup[@name] 從目標物品欄中偷走一件物品或消耗品。</p>",
+          "actions": {
+            "33xlM2ph77SSUfBs": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "noDdT0tsN6FXSmC8": {
+      "name": "戰法師",
+      "description": "<p>一名歷經戰火的法師，受過破壞魔法訓練。</p>",
+      "motivesAndTactics": "開發新法術、追求力量、擊潰陣形",
+      "attackName": "法杖",
+      "experiences": {
+        "OuRfGgT7o5CNerfK": {
+          "name": "魔法知識"
+        },
+        "Vqu9ggHbSdSXM0XA": {
+          "name": "策略規劃"
+        }
+      },
+      "items": {
+        "s2luvEVxJLZmOrdh": {
+          "name": "奧術砲擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，釋放精準的魔法爆破冰雹。場景中所有目標都必須進行敏捷反應擲骰。失敗的目標承受 <strong>2d12</strong> 魔法傷害。成功的目標承受一半傷害。</p>",
+          "actions": {
+            "DFHR8LtvjZjHP6BL": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "PUUz48dsObawcSgp": {
+          "name": "戰場傳送",
+          "description": "<p>在進行標準攻擊前或後，你可以<strong>標記 1 點壓力</strong>，傳送到遙遠距離內一個位置。</p>",
+          "actions": {
+            "39zC1I5DYozI47lP": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "PnQ0m0FLnpht7oE4": {
+          "name": "地裂噴發",
+          "description": "<p><strong>消耗 1 點恐懼</strong>並選擇遙遠距離內一點。該點周圍非常靠近範圍噴發成無法通行的地形。該區域內所有目標都必須進行敏捷反應擲骰（14）。失敗的目標承受 <strong>2d10</strong> 物理傷害，並被拋出該區域。成功的目標承受一半傷害且不會被移動。</p>",
+          "actions": {
+            "vnMq4NuQO6GYxWhM": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "dI2MGjC7NFAru1Gd": {
+          "name": "刷新守護球",
+          "description": "<p><strong>標記 1 點壓力</strong>，刷新 @Lookup[@name] 的「守護球」反應。</p>",
+          "actions": {
+            "FCuksmAGRC4061zm": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "9cPigHRcUfJC9gD8": {
+          "name": "守護球",
+          "description": "<p>當 @Lookup[@name] 因靠近距離內的攻擊承受傷害時，對攻擊者造成 <strong>2d6</strong> 魔法傷害。此反應不能再次使用，直到 @Lookup[@name] 以其「刷新守護球」行動刷新為止。</p>",
+          "actions": {
+            "2fHrpaZW9toi6nin": {
+              "name": "傷害"
+            }
+          }
+        }
+      }
+    },
+    "Nf0v43rtflV56V2T": {
+      "name": "殭屍群",
+      "description": "<p>一群蹣跚屍體，憑本能一同行動。</p>",
+      "motivesAndTactics": "吞食血肉、飢餓、撕咬",
+      "attackName": "撕咬",
+      "effects": {
+        "aWWZTlNS9zYoUay7": {
+          "name": "集群"
+        }
+      },
+      "items": {
+        "nNJGAhWu0IuS2ybn": {
+          "name": "集群",
+          "description": "<p>當 @Lookup[@name] 已標記其 HP 的一半或更多時，其標準攻擊改為造成 <strong>@Lookup[@system.attack.altDamageFormula]</strong> 物理傷害。</p>"
+        },
+        "jQmltra0ovHE33Nx": {
+          "name": "壓倒",
+          "description": "<p>當 @Lookup[@name] 因近接距離內的攻擊而標記 HP 時，你可以<strong>標記 1 點壓力</strong>，對攻擊者進行一次標準攻擊。</p>",
+          "actions": {
+            "0Im5AEgp8gJaVJHh": {
+              "name": "標記壓力"
+            }
+          }
+        }
+      }
+    },
+    "rM9qCIYeWg9I0B4l": {
+      "name": "牛頭怪破壞者",
+      "description": "<p>一名巨大的牛首菲爾博格，脾氣暴躁。</p>",
+      "motivesAndTactics": "吞食、以角衝撞、導航、壓制、追擊",
+      "attackName": "戰斧",
+      "items": {
+        "b2QvDYOq1nreI2uD": {
+          "name": "蠻牛衝鋒",
+          "description": "<p><strong>標記 1 點壓力</strong>，衝過靠近距離內的一群目標，並攻擊 @Lookup[@name] 路徑上的所有目標。@Lookup[@name] 攻擊成功的目標承受 <strong>2d6+8</strong> 物理傷害，並被擊退到非常遙遠距離。若目標撞上固體物件或另一個生物，額外承受 <strong>1d6</strong> 傷害（合併傷害）。</p>",
+          "actions": {
+            "8fgkb7U2pxNyiHrB": {
+              "name": "攻擊"
+            },
+            "fZ8jWUdMKBf5xSPO": {
+              "name": "碰撞傷害",
+              "description": "<p>若目標撞上固體物件或另一個生物，額外承受 <strong>1d6</strong> 傷害（合併傷害）。</p>"
+            }
+          }
+        },
+        "WxbHcbaeb6L7g8qN": {
+          "name": "角刺",
+          "description": "<p>攻擊非常靠近距離內的一個目標，並將牛頭怪移動到其近接距離內。成功時，造成 <strong>2d8</strong> 直接物理傷害。</p>",
+          "actions": {
+            "3yqz7Gj34KBWMjwt": {
+              "name": "攻擊",
+              "description": "<p>攻擊非常靠近距離內的一個目標，並將牛頭怪移動到其近接距離內。成功時，造成 <strong>2d8</strong> 直接物理傷害。</p>"
+            }
+          }
+        },
+        "RxTetAI1hmmxzJTg": {
+          "name": "蓄勢",
+          "description": "<p>你必須<strong>消耗 1 點恐懼</strong>才能聚焦 @Lookup[@name]。被聚焦期間，其可以對距離內所有目標發動標準攻擊。</p>",
+          "actions": {
+            "oVGqHl82zSjnlym3": {
+              "name": "消耗恐懼"
+            }
+          }
+        }
+      }
+    },
+    "OROJbjsqagVh7ECV": {
+      "name": "海盜船長",
+      "description": "<p>一名富有魅力的老練水手，戴著令人印象深刻的帽子，渴望突襲與掠奪。</p>",
+      "motivesAndTactics": "指揮、逼人走跳板、掠奪、突襲",
+      "attackName": "彎刀",
+      "experiences": {
+        "ndSzzasQ0JcMPJ6W": {
+          "name": "指揮官"
+        },
+        "N0jWLtKmD5Cy6CjY": {
+          "name": "水手"
+        }
+      },
+      "items": {
+        "V4EcsqMd70BTrDNu": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "78Qphxjbs7cOYsNf": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "brHnMc0TDiWVT4U6": {
+          "name": "絕不留情",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標；該目標近接距離內必須有三名或更多海盜。@Lookup[@name] 率領海盜對其拋出威脅，並許諾其將葬身水底。目標必須進行風度反應擲骰。失敗時，目標標記 <strong>1d4+1</strong> 點壓力。成功時，仍必須標記 1 點壓力。</p>",
+          "actions": {
+            "h2vM7jDTeFttVJKN": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "WGEGO0DSOs5cF0EL": {
+          "name": "援軍",
+          "description": "<p>每個場景一次，<strong>標記 1 點壓力</strong>，召喚一個 @UUID[Compendium.daggerheart.adversaries.Actor.5YgEajn0wa4i85kC]{海盜劫掠隊}，其出現在遙遠距離內。</p>",
+          "actions": {
+            "nuYk5WeLLpIKa69q": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "PsMA3x6giL8tixbf": {
+          "name": "花劍客",
+          "description": "<p>當 @Lookup[@name] 因近接距離內的攻擊標記 2 HP 或更少時，攻擊者必須標記 1 點壓力。</p>",
+          "actions": {
+            "xYphrI8GtMHHuT9a": {
+              "name": "壓力傷害"
+            }
+          }
+        }
+      }
+    },
+    "sLAccjvCWfeedbpI": {
+      "name": "守密者",
+      "description": "<p>一名隱祕領袖，與墮落諸神有直接管道。</p>",
+      "motivesAndTactics": "積聚強大力量、謀劃、掌控指揮",
+      "attackName": "符印法杖",
+      "experiences": {
+        "HZTsqb30wDBJANq9": {
+          "name": "脅迫"
+        },
+        "GU7IiEUi6m2ZN5ui": {
+          "name": "墮落知識"
+        }
+      },
+      "items": {
+        "Q28NPuSMccjzykib": {
+          "name": "墮落獵犬",
+          "description": "<p>每個場景一次，當 @Lookup[@name] 標記 2 HP 或更多時，你可以<strong>標記 1 點壓力</strong>，召喚一個 @UUID[Compendium.daggerheart.adversaries.Actor.NoRZ1PqB8N5wcIw0]{惡魔獵犬群}，其出現在靠近距離內並立刻被聚焦。</p>",
+          "actions": {
+            "tfmY6HYkkY27NBaF": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "O5Nn1Slv8RJJpNeT": {
+          "name": "主人的意志",
+          "description": "<p>當你聚焦遙遠距離內的一名盟友時，<strong>標記 1 點壓力</strong>以獲得 1 點恐懼。</p>",
+          "actions": {
+            "MUdqLSRIpEEk1Ujc": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "WLnguxRo9egh2hfX": {
+          "name": "把握時機",
+          "description": "<p><strong>消耗 2 點恐懼</strong>，聚焦 <strong>1d4</strong> 名盟友。以此方式被聚焦期間，他們發動的攻擊造成一半傷害。</p>",
+          "actions": {
+            "e6DmGF9vOv27BJ6f": {
+              "name": "聚焦盟友"
+            }
+          }
+        },
+        "4L7aM9NDLbjvuwI3": {
+          "name": "召喚儀式",
+          "description": "<p><em>倒數（6）</em>。當 @Lookup[@name] 第一次進入聚焦時，啟動倒數。當其標記 HP 時，依標記的 HP 數量減少此倒數。倒數觸發時，召喚一個 @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{低級惡魔}，其出現在靠近距離內。</p>",
+          "actions": {
+            "ZVXHY2fpomoKV7jG": {
+              "name": "啟動倒數",
+              "description": "<p><em>倒數（6）</em>。當 @Lookup[@name] 第一次進入聚焦時，啟動倒數。</p>"
+            },
+            "YReYG6DrWp4QGSij": {
+              "name": "召喚"
+            }
+          }
+        }
+      }
+    },
+    "Q9LaVTyXF9NF12C7": {
+      "name": "骷髏騎士",
+      "description": "<p>一具大型著甲骷髏，持有巨大刀刃。</p>",
+      "motivesAndTactics": "砍倒生者、竊取皮膚、大肆破壞",
+      "attackName": "鏽蝕巨劍",
+      "items": {
+        "WdVLwy9RNkVlZnCL": {
+          "name": "切入骨髓",
+          "description": "<p><strong>標記 1 點壓力</strong>，攻擊非常靠近距離內所有目標。@Lookup[@name] 攻擊成功的目標承受 <strong>1d8+2</strong> 物理傷害，且必須標記 1 點壓力。</p>",
+          "actions": {
+            "vMv4monku9LOSxUZ": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "STesKV2KB61PlwCh": {
+          "name": "挖好兩座墳",
+          "description": "<p>當 @Lookup[@name] 被擊敗時，其對非常靠近距離內的一個目標發動攻擊（優先選擇殺死它的生物）。成功時，目標承受 <strong>1d4+8</strong> 物理傷害，並失去 <strong>1d4</strong> 點希望。</p>",
+          "actions": {
+            "NtGhAVVOJF6ZGBRv": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "OZKEz4eK9h7zCbuf": {
+          "name": "恐怖駭人",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，靠近距離內所有 PC 失去 1 點希望，且你獲得 1 點恐懼。</p>",
+          "actions": {
+            "9EiPNrGzwLtuf9g0": {
+              "name": "希望傷害"
+            }
+          }
+        }
+      }
+    },
+    "G7jiltRjgvVhZewm": {
+      "name": "成年閃爍飛蟲",
+      "description": "<p>一隻有翼昆蟲，大小如同大型房屋，有著虹彩鱗片與快到無法追蹤的翅膀。</p>",
+      "motivesAndTactics": "收集閃亮物品、獵捕、築巢、俯衝",
+      "attackName": "翼斬",
+      "items": {
+        "fFOhhMl4SDUnYNNO": {
+          "name": "無情（4）",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦四次。照常消耗恐懼來聚焦它。</p>",
+          "actions": {
+            "poUhJdSkhjiVL2Vp": {
+              "name": "聚焦：無情"
+            }
+          }
+        },
+        "PrwC6RpsP12fPUwy": {
+          "name": "絕不失手",
+          "description": "<p>當 @Lookup[@name] 發動攻擊時，目標對該攻擊的閃避減半。</p>",
+          "actions": {
+            "VRGPnDhDpReXUZZF": {
+              "name": "閃避減半"
+            }
+          },
+          "effects": {
+            "ia0NUIOxE3RHb45P": {
+              "name": "絕不失手",
+              "description": "<p>當閃爍飛蟲發動攻擊時，目標對該攻擊的閃避減半。</p>"
+            }
+          }
+        },
+        "BuL6ndgaiJtjaM2T": {
+          "name": "旋風",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，旋轉並攻擊非常靠近距離內所有目標。@Lookup[@name] 攻擊成功的目標承受 <strong>3d8</strong> 直接物理傷害。</p>",
+          "actions": {
+            "RV1wKufKrMPN6MOo": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "bOTsfXr9yNIGkIzK": {
+          "name": "心智之舞",
+          "description": "<p><strong>標記 1 點壓力</strong>，創造一場魔法眩目的展演，擒住附近敵人的心智。靠近距離內所有目標都必須進行本能反應擲骰。每有一個目標失敗，你獲得 1 點恐懼，且 @Lookup[@name] 得知該目標的一個恐懼。</p>",
+          "actions": {
+            "GNwsDlCabx3fiG4g": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "49cIxZRFiAM6jDva": {
+          "name": "幻覺吐息",
+          "description": "<p><em>倒數（循環 1d6）</em>。當 @Lookup[@name] 第一次承受傷害時，啟動倒數。倒數觸發時，@Lookup[@name] 對其前方最多遙遠距離內所有目標吐出幻覺氣體。目標必須進行本能反應擲骰，否則被恐懼幻覺折磨。若 @Lookup[@name] 知道目標的恐懼，該目標在此擲骰上具有劣勢。失敗的目標失去 2 點希望，並承受 <strong>3d8+3</strong> 直接魔法傷害。</p>",
+          "actions": {
+            "YOyKyKGTUEWkMmJe": {
+              "name": "反應擲骰"
+            },
+            "lBhmLc33pcXzJHT3": {
+              "name": "啟動倒數",
+              "description": "<p><em>倒數（循環 1d6）</em>。當 @Lookup[@name] 第一次承受傷害時，啟動倒數。</p>"
+            }
+          }
+        },
+        "KLdLRKoJHBJlHwYe": {
+          "name": "超常反射",
+          "description": "<p>當 @Lookup[@name] 因靠近距離內的攻擊承受傷害時，你可以標記 1 點壓力，使其承受一半傷害。</p>",
+          "actions": {
+            "FocbilGTpvUjlb7m": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "WFRpSDZvqF0Upjoy": {
+          "name": "致命飛行",
+          "description": "<p>飛行時，@Lookup[@name] 可以在採取行動前移動最多遙遠距離，而非靠近距離。</p>"
+        }
+      }
+    },
+    "tyBOpLfigAhI9bU3": {
+      "name": "邪教尖牙",
+      "description": "<p>一名由職業殺手轉變而成的邪教徒。</p>",
+      "motivesAndTactics": "捕捉祭品、孤立獵物、晉升階級",
+      "attackName": "長刀",
+      "items": {
+        "ohASSruBxcvuItIK": {
+          "name": "獵殺落單者",
+          "description": "<p><strong>標記 1 點壓力</strong>，使近接距離內的一個目標進行本能反應擲骰。失敗時，目標必須標記 2 點壓力，並與 @Lookup[@name] 一起傳送到遙遠距離內的一處陰影，使其暫時脆弱。成功時，目標必須標記 1 點壓力。</p>",
+          "actions": {
+            "QjQ04SAwfjrxliNI": {
+              "name": "反應擲骰"
+            }
+          },
+          "effects": {
+            "LwWxRz7FTMA80VdA": {
+              "name": "獵殺落單者"
+            }
+          }
+        },
+        "vX5FHwLvFjuc4JC1": {
+          "name": "暗影擁抱",
+          "description": "<p>@Lookup[@name] 可以在垂直表面上攀爬與行走。<strong>標記 1 點壓力</strong>，即可從一處陰影移動到遙遠距離內的另一處陰影。</p>",
+          "actions": {
+            "hjuqvsMB7KNLNvjg": {
+              "name": "標記壓力"
+            }
+          }
+        }
+      }
+    },
+    "pnyjIGxxvurcWmTv": {
+      "name": "貪婪惡魔",
+      "description": "<p>一頭披著華貴斗篷的怪物，環狀犄角上裝飾著財寶。</p>",
+      "motivesAndTactics": "吞食、助長貪婪、散播不和",
+      "attackName": "飢餓巨口",
+      "experiences": {
+        "nXs1RXkwCvr3O9J0": {
+          "name": "操弄"
+        }
+      },
+      "items": {
+        "BKgv2D1IdI813R8k": {
+          "name": "金錢就是時間",
+          "description": "<p><strong>消耗 3 把金幣（或 1 點恐懼）</strong>，聚焦 [[/r 1d4+1]] 名盟友。</p>"
+        },
+        "qoQinutpe4Itohp0": {
+          "name": "金錢會說話",
+          "description": "<p>對 @Lookup[@name] 進行的攻擊具有劣勢，除非攻擊者消耗 1 把金幣。此 @Lookup[@name] 開始時擁有等同於 PC 數量的金幣把數。當目標因 @Lookup[@name] 的標準攻擊而標記 HP 時，可以每 1 HP 消耗 1 把金幣，代替標記 HP。PC 每因本特性消耗 1 把金幣，就為 @Lookup[@name] 增加 1 把金幣。</p>"
+        },
+        "ILocyy5hvyQXXjhs": {
+          "name": "數字必須往上",
+          "description": "<p>@Lookup[@name] 的攻擊擲骰獲得加值，數值等同於其擁有的金幣把數。</p>",
+          "effects": {
+            "iLeiOlUtWvYsgbDQ": {
+              "name": "數字必須往上",
+              "description": "<p>該惡魔的攻擊擲骰獲得加值，數值等同於其擁有的金幣把數。</p>"
+            }
+          }
+        }
+      }
+    },
+    "kE4dfhqmIQpNd44e": {
+      "name": "絕望惡魔",
+      "description": "<p>一頭披著斗篷的惡魔生物，四肢修長並滲出陰影。</p>",
+      "motivesAndTactics": "讓恐懼傳染、緊貼陰影、削弱決心",
+      "attackName": "瘴氣箭",
+      "experiences": {
+        "qRJvn5sBs24dY4FX": {
+          "name": "操弄"
+        }
+      },
+      "items": {
+        "2ESeh4tPhr6DI5ty": {
+          "name": "絕望深淵",
+          "description": "<p>@Lookup[@name] 對希望為 0 的 PC 造成雙倍傷害。</p>",
+          "effects": {
+            "nofxm1vGZ2TmceA2": {
+              "name": "絕望深淵",
+              "description": "<p>絕望惡魔對希望為 0 的 PC 造成雙倍傷害。</p>"
+            }
+          }
+        },
+        "7qjx1c4C1fUfvXnu": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "N0Xx6GnijLXIMGBw": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "dlMdfUjy2GaqgeOJ": {
+          "name": "你的朋友會辜負你",
+          "description": "<p>當一名 PC 恐懼失敗時，你可以<strong>標記 1 點壓力</strong>，使靠近距離內所有其他 PC 失去 1 點希望。</p>",
+          "actions": {
+            "urrp8SCFgqbmSTvm": {
+              "name": "失去希望"
+            }
+          }
+        },
+        "FC8PIf4BVkhmoJX8": {
+          "name": "你的掙扎毫無意義",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，壓垮遙遠距離內所有 PC 的精神。所有受影響目標將其希望骰替換為 <strong>d8</strong>，直到其擲出希望成功或下一次休息。</p>",
+          "actions": {
+            "n0RYO05pROFU6ov3": {
+              "name": "消耗恐懼"
+            }
+          },
+          "effects": {
+            "6WSx03mFbpbPWnOI": {
+              "name": "你的掙扎毫無意義",
+              "description": "<p>所有受影響目標將其希望骰替換為 <strong>d8</strong>，直到其擲出希望成功或下一次休息。</p>"
+            }
+          }
+        }
+      }
+    },
+    "2VN3BftageoTTIzu": {
+      "name": "傲慢惡魔",
+      "description": "<p>一頭完美美麗且極度殘酷的惡魔，持有閃耀長矛並穿著優雅長袍。</p>",
+      "motivesAndTactics": "居高臨下、過早宣告勝利、證明優越",
+      "attackName": "完美長矛",
+      "experiences": {
+        "MlEBcyaaPU8zLdzC": {
+          "name": "操弄"
+        }
+      },
+      "items": {
+        "r5EvkhhvvfNv8wZe": {
+          "name": "加倍或歸零",
+          "description": "<p>當遙遠距離內的一名 PC 擲骰失敗時，可以選擇重擲其恐懼骰並採用新結果。若其仍然失敗，標記 2 點壓力，且該惡魔清除 1 點壓力。</p>",
+          "actions": {
+            "nNfWqBgysVPtFh4w": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "kgPZs8Vx1FpQi2g1": {
+          "name": "恐怖駭人",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，遙遠距離內所有 PC 必須失去 1 點希望，且你獲得 1 點恐懼。</p>",
+          "actions": {
+            "v3XbljQeHEyfuSXz": {
+              "name": "失去希望"
+            }
+          }
+        },
+        "6BKWOTuxQWJd5RP5": {
+          "name": "邪惡之根",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，聚焦遙遠距離內另外兩個惡魔。</p>",
+          "actions": {
+            "ozGST8UY2MJnrd3w": {
+              "name": "聚焦惡魔"
+            }
+          }
+        },
+        "Y3W44ifKIcoYpONN": {
+          "name": "無可匹敵的技藝",
+          "description": "<p><strong>標記 1 點壓力</strong>，對靠近距離內的一個目標造成 @Lookup[@name] 的標準攻擊傷害。</p>",
+          "actions": {
+            "MYOD2VAfdVC6hMCs": {
+              "name": "傷害"
+            }
+          }
+        },
+        "FLp1dPSJz1ezY0gD": {
+          "name": "你相形見絀",
+          "description": "<p>當一名 PC 在 @Lookup[@name] 靠近距離內擲骰失敗時，必須標記 1 點壓力。</p>",
+          "actions": {
+            "kuCPWb9cu3pZdAhh": {
+              "name": "標記壓力"
+            }
+          }
+        }
+      }
+    },
+    "SxSOkM4bcVOFyjbo": {
+      "name": "嫉妒惡魔",
+      "description": "<p>一頭反覆無常的生物，四肢細長，欲望永不滿足。</p>",
+      "motivesAndTactics": "插手他人的成功、奪取屬於他人的東西、記仇",
+      "attackName": "心靈突襲",
+      "experiences": {
+        "sZFPDyoZwnRwPfT4": {
+          "name": "操弄"
+        }
+      },
+      "items": {
+        "KVyhgMJSSHTwRISA": {
+          "name": "該我了",
+          "description": "<p>當 @Lookup[@name] 因攻擊而標記 HP 時，<strong>消耗等同於 @Lookup[@name] 所標記 HP 數量的恐懼</strong>，使攻擊者標記相同數量的 HP。</p>"
+        },
+        "pSAupMWw1eYqm84z": {
+          "name": "競爭心",
+          "description": "<p>當靠近距離內的一個生物因另一個不同敵手承受傷害時，你可以<strong>標記 1 點壓力</strong>，將一顆 <strong>d4</strong> 加入該傷害擲骰。</p>",
+          "actions": {
+            "UU3H5aPQejOSoFZw": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "m8qmsssYQ3uFHkil": {
+          "name": "無防備心智",
+          "description": "<p>@Lookup[@name] 的標準攻擊造成直接傷害。</p>"
+        },
+        "589tCxFc8KZ3rdzP": {
+          "name": "你的就是我的",
+          "description": "<p>當一名 PC 在 @Lookup[@name] 非常靠近距離內承受致命傷時，你可以<strong>消耗 1 點恐懼</strong>，使該目標進行靈巧反應擲骰。失敗時，@Lookup[@name] 從該目標物品欄中奪取一件其選擇的物品或消耗品。</p>",
+          "actions": {
+            "3cGZ2CofM9HUlELH": {
+              "name": "反應擲骰"
+            }
+          }
+        }
+      }
+    },
+    "5lphJAgzoqZI3VoG": {
+      "name": "憤怒惡魔",
+      "description": "<p>一頭魁梧惡魔，有著巨石般大小的拳頭，由無盡怒火驅使。</p>",
+      "motivesAndTactics": "助長怒火、震懾競爭者、大肆破壞",
+      "attackName": "拳頭",
+      "experiences": {
+        "TXj5zJDR4aXjsZ9s": {
+          "name": "威嚇"
+        }
+      },
+      "items": {
+        "QDrOLKVWVjUnDPK3": {
+          "name": "怒火不止",
+          "description": "<p>@Lookup[@name] 的攻擊造成直接傷害。</p>"
+        },
+        "a33PW8UkziliowlR": {
+          "name": "戰慾",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，使遙遠距離內所有 PC 熱血沸騰。直到場景結束前，他們使用 d20 作為恐懼骰。</p>",
+          "actions": {
+            "jKvzbQT0vp66DDOH": {
+              "name": "消耗恐懼"
+            }
+          },
+          "effects": {
+            "gFeHLGgeRoDdd3VG": {
+              "name": "戰慾",
+              "description": "<p>直到場景結束前，你使用 d20 作為恐懼骰。</p>"
+            }
+          }
+        },
+        "2F75BO0xEU8Zlj7T": {
+          "name": "鮮血與靈魂",
+          "description": "<p><em>倒數（循環 6）</em>。當 @Lookup[@name] 視線內第一次發動攻擊時啟動。每當一名 PC 採取暴力行動時，此倒數減少。倒數觸發時，召喚 [[/r 1d4]] 個 @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{低級惡魔}，其出現在靠近距離內。</p>",
+          "actions": {
+            "szg3qA09aJUt9WKS": {
+              "name": "倒數",
+              "description": "<p><em>倒數（循環 6）</em>。當 @Lookup[@name] 視線內第一次發動攻擊時啟動。每當一名 PC 採取暴力行動時，此倒數減少。</p>"
+            },
+            "FlE6i0tbKEguF9wz": {
+              "name": "召喚"
+            }
+          }
+        },
+        "DjGydqLXT4rDa7Av": {
+          "name": "報復",
+          "description": "<p>當 @Lookup[@name] 因靠近距離內的攻擊承受傷害時，你可以<strong>標記 1 點壓力</strong>，對攻擊者進行一次標準攻擊。</p>",
+          "actions": {
+            "hxrdtBm4dYN7KGZm": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "tBWHW00epmMnkawe": {
+      "name": "凶暴蝙蝠",
+      "description": "<p>一隻寬翼寵物，對其吸血鬼主人無盡忠誠。</p>",
+      "motivesAndTactics": "俯衝轟炸、躲藏、保護領袖",
+      "attackName": "利爪與牙齒",
+      "experiences": {
+        "ti3Z1mq2M92KK4GJ": {
+          "name": "嗜血"
+        }
+      },
+      "items": {
+        "gx22MpD8fWoi8klZ": {
+          "name": "飛行",
+          "description": "<p>飛行時，@Lookup[@name] 的難度獲得 +3 加值。</p>",
+          "effects": {
+            "qZfNiqw1iAIxeuYg": {
+              "name": "飛行中",
+              "description": "<p>飛行時，該蝙蝠的難度獲得 +3 加值。</p>"
+            }
+          }
+        },
+        "BQPGgbNzKbNkGDJb": {
+          "name": "守護者",
+          "description": "<p>當一名吸血鬼盟友標記 HP 時，你可以<strong>標記 1 點壓力</strong>，飛入攻擊者的近接距離內，並對其進行一次具有優勢的攻擊。成功時，造成 <strong>2d6+2</strong> 物理傷害。</p>",
+          "actions": {
+            "wW7WGisUBzyxjsH2": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "o69lipskvBwGVhe4": {
+          "name": "尖嘯",
+          "description": "<p><strong>標記 1 點壓力</strong>，向 @Lookup[@name] 前方遙遠距離內所有目標發出高亢尖嘯。這些目標必須標記 <strong>1d4</strong> 點壓力。</p>",
+          "actions": {
+            "2ILfoiBoMyBCtBsL": {
+              "name": "標記壓力"
+            }
+          }
+        }
+      }
+    },
+    "wR7cFKrHvRzbzhBT": {
+      "name": "樹精",
+      "description": "<p>一名以人形樹木姿態存在的自然精魂。</p>",
+      "motivesAndTactics": "指揮、栽培、驅逐、守護森林",
+      "attackName": "落木短弓",
+      "experiences": {
+        "H8rksUtFoQJZWnef": {
+          "name": "森林知識"
+        }
+      },
+      "items": {
+        "i9HbArl09dX2BvzY": {
+          "name": "荊棘叢",
+          "description": "<p><strong>標記 1 點壓力</strong>，指定遙遠距離內一點。創造一片荊棘，覆蓋該點靠近距離內的區域。該區域內所有目標在行動時承受 <strong>2d6+2</strong> 物理傷害。目標必須成功通過靈巧擲骰，或以攻擊對 @Lookup[@name] 造成超過 20 點傷害，才能離開該區域。</p>",
+          "actions": {
+            "iCJdIs57hfh5Cb0u": {
+              "name": "標記壓力"
+            },
+            "cpZ5c9d3opSA4BN9": {
+              "name": "傷害",
+              "description": "<p>該區域內所有目標在行動時承受 <strong>2d6+2</strong> 物理傷害。</p>"
+            }
+          }
+        },
+        "yKWQLL3qsEZlQjyb": {
+          "name": "培育樹苗",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，培育三個 @UUID[Compendium.daggerheart.adversaries.Actor.o63nS0k3wHu6EgKP]{樹人幼苗嘍囉}，其出現在靠近距離內並立刻進入聚焦。</p>",
+          "actions": {
+            "R84DdS0OIx2cUt1w": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "z4JbqiHuxrWy6Cpu": {
+          "name": "萬物一體",
+          "description": "<p>當一名盟友在靠近距離內死亡時，你可以消耗 1 點恐懼，隨著倒下盟友的生命力回歸森林，清除 2 HP 與 2 點壓力。</p>",
+          "actions": {
+            "SrhuW3mfOuqg1ys6": {
+              "name": "消耗恐懼"
+            }
+          }
+        }
+      }
+    },
+    "P7h54ZePFPHpYwvB": {
+      "name": "元素火花",
+      "description": "<p>一點熾燃的元素火焰。</p>",
+      "motivesAndTactics": "爆破、吞噬、增加質量",
+      "attackName": "火焰爆發",
+      "items": {
+        "13OraSLq2YjpZqbm": {
+          "name": "集體攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "S3dYxRclyhYINRi8": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "ZwQ2W90hoMe3KFxk": {
+          "name": "嘍囉（9）",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 9 點傷害，就額外擊敗一名位於該次攻擊可命中距離內、且攻擊結果足以命中的嘍囉。</p>"
+        }
+      }
+    },
+    "dsfB3YhoL5SudvS2": {
+      "name": "高等土元素",
+      "description": "<p>一場由巨石與塵土構成的活體山崩，大小如同房屋。</p>",
+      "motivesAndTactics": "崩落、撞倒、猛擊",
+      "attackName": "巨石拳",
+      "items": {
+        "NnCkXIuATO0s3tSR": {
+          "name": "粉碎重擊",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，目標必須標記一個護甲格但不獲得其好處（仍可使用護甲來降低傷害）。若無法標記護甲格，則必須額外標記 1 HP。</p>",
+          "actions": {
+            "0sXciTiPc30v8czv": {
+              "name": "護甲傷害"
+            }
+          }
+        },
+        "PVdHySLhIJ8uDrmg": {
+          "name": "不動如山",
+          "description": "<p>會移動 @Lookup[@name] 的攻擊，使其移動距離級距減少兩級（例如，遙遠變為非常靠近）。當 @Lookup[@name] 承受物理傷害時，將其降低 7。</p>",
+          "effects": {
+            "7V7qMq9in3AArwiM": {
+              "name": "不動如山",
+              "description": "<p>當該元素承受物理傷害時，將其降低 7。</p>"
+            }
+          }
+        },
+        "ag7t5EW358M0qiSL": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "FPIpslusIeVQGdnb": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "q45DiEFlXqcXZ5hv": {
+          "name": "落石流",
+          "description": "<p><strong>標記 1 點壓力</strong>，創造一場落石流，以岩石掩埋 @Lookup[@name] 前方靠近距離內的土地。此區域內所有目標都必須進行敏捷反應擲骰（19）。失敗的目標承受 <strong>2d12+5</strong> 物理傷害，並處於脆弱，直到其下一次擲出帶有希望。成功的目標承受一半傷害。</p>",
+          "actions": {
+            "eLGIC3kVjLo8FEvy": {
+              "name": "反應擲骰"
+            }
+          },
+          "effects": {
+            "38MUzfbH64EMLVse": {
+              "name": "落石流",
+              "description": "<p><em>脆弱</em>，直到你下一次擲出帶有希望。</p>"
+            }
+          }
+        },
+        "Lrgpyfc067a2JHCF": {
+          "name": "遲緩",
+          "description": "<p>當你聚焦 @Lookup[@name]，且其數值區塊上沒有指示物時，其還不能行動。在其數值區塊上放置一個指示物，並描述其正在準備做什麼。當你聚焦 @Lookup[@name]，且其數值區塊上有指示物時，清除該指示物，且其可以行動。</p>"
+        }
+      }
+    },
+    "xIICT6tEdnA7dKDV": {
+      "name": "高等水元素",
+      "description": "<p>一股巨大的活體浪潮，會向敵人崩落而下。</p>",
+      "motivesAndTactics": "洪水傾瀉、分散、溺斃",
+      "attackName": "崩落浪潮",
+      "items": {
+        "bcwFQeuU6ZfIGjau": {
+          "name": "溺水擁抱",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，攻擊非常靠近距離內所有目標。@Lookup[@name] 攻擊成功的目標在開始溺水時處於<em>被縛</em>與<em>脆弱</em>。目標可以以一次成功的力量或本能擲骰掙脫，並結束這兩個狀態。</p>",
+          "actions": {
+            "ooYbiLrYjoWXIfe9": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "X8NF2OB23mSpDvlx": {
+              "name": "溺水擁抱",
+              "description": "<p>你在溺水時處於<em>被縛</em>與<em>脆弱</em>。你可以以一次成功的力量或本能擲骰掙脫，並結束這兩個狀態。</p>"
+            }
+          }
+        },
+        "BGE42W1XPd0vpimR": {
+          "name": "滿潮",
+          "description": "<p>當 @Lookup[@name] 的標準攻擊成功時，你可以<strong>標記 1 點壓力</strong>，將目標擊退到靠近距離。</p>",
+          "actions": {
+            "MXSyEGbaHeFgyOsB": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "B8ZrtRCZrwwwWJOE": {
+          "name": "水流噴射",
+          "description": "<p><strong>標記 1 點壓力</strong>，攻擊非常靠近距離內的一個目標。成功時，造成 <strong>2d4+7</strong> 物理傷害，且目標的下一次行動具有劣勢。失敗時，目標必須標記 1 點壓力。</p>",
+          "actions": {
+            "Gk5tcqshtwP4JsKS": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "WYqjt1tVqPEdVV5l": {
+              "name": "水流噴射",
+              "description": "<p>你的下一次行動具有劣勢。若失敗，你必須標記 1 點壓力。</p>"
+            }
+          }
+        }
+      }
+    },
+    "i2UNbRvgyoSs07M6": {
+      "name": "首領吸血鬼",
+      "description": "<p>一名迷人的不死者，身著貴族華服。</p>",
+      "motivesAndTactics": "創造奴僕、魅惑、指揮、飛行、威嚇",
+      "attackName": "刺劍",
+      "experiences": {
+        "qNsNf5Yms7m3ZVeF": {
+          "name": "貴族"
+        }
+      },
+      "items": {
+        "Oj6qkLG1N6uqQHcx": {
+          "name": "吸食追隨者",
+          "description": "<p>當 @Lookup[@name] 位於一名盟友的近接距離內時，可以使該盟友標記 1 HP。接著 @Lookup[@name] 清除 1 HP。</p>",
+          "actions": {
+            "tM6TBTtmCXTnIzen": {
+              "name": "清除 HP"
+            }
+          }
+        },
+        "6FsQf339qGHnz3ZF": {
+          "name": "汲命",
+          "description": "<p>當 @Lookup[@name] 被聚焦時，擲一顆 <strong>d8</strong>。結果為 6 或更高時，非常靠近距離內所有目標都必須標記 1 HP。</p>",
+          "actions": {
+            "DA8qT2omBcG4oryX": {
+              "name": "擲 d8"
+            }
+          }
+        },
+        "1RfqKn7gYbWbSl0A": {
+          "name": "看著我的眼睛",
+          "description": "<p>移動到 @Lookup[@name] 近接距離內的生物必須進行本能反應擲骰。失敗時，你獲得 <strong>[[/r 1d4]]</strong> 點恐懼。</p>",
+          "actions": {
+            "lOgkZTR1hybc6bnJ": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "c30Cc5mofs2arb9j": {
+          "name": "恐怖駭人",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，遙遠距離內所有 PC 失去 1 點希望，且你獲得 1 點恐懼。</p>",
+          "actions": {
+            "Rf2ZL3EjCzudonRb": {
+              "name": "失去希望"
+            }
+          }
+        },
+        "IWtpuQCuV82lOSry": {
+          "name": "獵殺開始",
+          "description": "<p><strong>消耗 2 點恐懼</strong>，召喚 [[/r 1d4]] 名 @UUID[Compendium.daggerheart.adversaries.Actor.WWyUp6Mxl1S3KYUG]{吸血鬼}，其出現在遙遠距離內並立刻進入聚焦。</p>",
+          "actions": {
+            "jGFOnU6PNdWU6iF4": {
+              "name": "消耗恐懼"
+            }
+          }
+        }
+      }
+    },
+    "6hbqmxDXFOzZJDk4": {
+      "name": "巨型綠色黏液怪",
+      "description": "<p>一團半透明綠色酸液，比多數人類更高。</p>",
+      "motivesAndTactics": "偽裝、悄悄逼近、包覆、增殖",
+      "attackName": "黏液附肢",
+      "experiences": {
+        "uZma4iqFtZCkqBlK": {
+          "name": "融入環境"
+        }
+      },
+      "items": {
+        "BQsVuuwFYByKwesR": {
+          "name": "酸性形體",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，目標必須標記一個護甲格但不獲得其好處（仍可使用護甲來降低傷害）。若無法標記護甲格，則必須額外標記 1 HP。</p>",
+          "actions": {
+            "gtT2oHSyZg9OHHJD": {
+              "name": "護甲傷害"
+            }
+          }
+        },
+        "pfXYuH7rtsyVjSXh": {
+          "name": "包覆",
+          "description": "<p>攻擊近接距離內的一個目標。成功時，@Lookup[@name] 包覆該目標，且目標必須標記 2 點壓力。被包覆時，目標每當進行行動擲骰，都必須額外標記 1 點壓力。當 @Lookup[@name] 承受致命傷時，所有被包覆的目標脫困並清除該狀態。</p>",
+          "actions": {
+            "hQBYPagz5yuTcCQq": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "EwZ8owroJxFpg81e": {
+              "name": "包覆",
+              "description": "<p>被包覆時，你每當進行行動擲骰，都必須額外標記 1 點壓力。當黏液怪承受致命傷時，所有被包覆的目標脫困並清除該狀態。</p>"
+            }
+          }
+        },
+        "k9VopaGHqefLVfUq": {
+          "name": "遲緩",
+          "description": "<p>當你聚焦 @Lookup[@name]，且其數值區塊上沒有指示物時，其還不能行動。在其數值區塊上放置一個指示物，並描述其正在準備做什麼。當你聚焦 @Lookup[@name]，且其數值區塊上有指示物時，清除該指示物，且其可以行動。</p>"
+        },
+        "Mq90kFBM5ix2pzzh": {
+          "name": "分裂",
+          "description": "<p>當 @Lookup[@name] 已標記 4 HP 或更多時，你可以<strong>消耗 1 點恐懼</strong>，使其分裂成兩個 @UUID[Compendium.daggerheart.adversaries.Actor.SHXedd9zZPVfUgUa]{綠色黏液怪}（沒有標記 HP 或壓力）。立刻聚焦這兩者。</p>",
+          "actions": {
+            "aeRdkiRsDNagTKhp": {
+              "name": "消耗恐懼"
+            }
+          }
+        }
+      }
+    },
+    "MI126iMOOobQ1Obn": {
+      "name": "九頭蛇",
+      "description": "<p>一頭四足覆鱗野獸，長著多個長頸頭顱，每個頭都滿是駭人尖牙。</p>",
+      "motivesAndTactics": "吞食、再生、恐嚇",
+      "attackName": "撕咬",
+      "items": {
+        "sJzjcRBgYRp5f53E": {
+          "name": "魔法弱點",
+          "description": "<p>當 @Lookup[@name] 承受魔法傷害時，其變為茫然，直到下一次擲出帶有恐懼。茫然時，其不能使用「再生」行動，但免疫魔法傷害。</p>",
+          "actions": {
+            "heAkvOuQG1EJmVbb": {
+              "name": "變為茫然"
+            }
+          },
+          "effects": {
+            "iBJ3YhEkVsGKEIVk": {
+              "name": "茫然",
+              "description": "<p>茫然時，其不能使用「再生」行動，但免疫魔法傷害。</p>"
+            }
+          }
+        },
+        "Lg40vTEegQh2He7A": {
+          "name": "多頭威脅",
+          "description": "<p>@Lookup[@name] 一開始有三個頭，最多可以有五個頭。當 @Lookup[@name] 承受重度或更高傷害時，其失去一個頭。</p>"
+        },
+        "b2KflqWoOxHMQf97": {
+          "name": "再生",
+          "description": "<p>若 @Lookup[@name] 有任何已標記 HP，<strong>消耗 1 點恐懼</strong>，清除 1 HP 並長出兩個頭。</p>",
+          "actions": {
+            "SsRtZwee1mYlPLUy": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "nwIjDjpLGfuXNYvA": {
+          "name": "無情（X）",
+          "description": "<p>@Lookup[@name] 每個 GM 回合可以被聚焦 X 次，X 等同於 @Lookup[@name] 的頭顱數量。照常消耗恐懼來聚焦它。</p><section class=\"secret\" id=\"secret-AOW6OiOMzL5FUfWv\"><p><br />注意：未加入自動化，因此請依文字手動消耗恐懼。</p></section>"
+        },
+        "bCeCu8M25izOAsuY": {
+          "name": "恐怖合鳴",
+          "description": "<p>遙遠距離內所有 PC 失去 2 點希望。</p>",
+          "actions": {
+            "nJxpFR4Ul0e2RrL4": {
+              "name": "失去希望"
+            }
+          }
+        }
+      }
+    },
+    "yx0vK2yfNVZKWUUi": {
+      "name": "君主",
+      "description": "<p>一國的至高統治者，籠罩於傳統特權之中，並在其領域內掌握無可匹敵的權力。</p>",
+      "motivesAndTactics": "控制封臣、摧毀競爭者、締造傳承",
+      "attackName": "戰鎚",
+      "experiences": {
+        "fyxxzdL62j1SpRM4": {
+          "name": "歷史"
+        },
+        "mHWrXp3UJ2ypLyt0": {
+          "name": "貴族"
+        }
+      },
+      "items": {
+        "kA5NZTdiknsh7wxp": {
+          "name": "開戰理由",
+          "description": "<p><em>長期倒數（8）</em>。在 @Lookup[@name] 對戰爭的渴望第一次被揭露後，<strong>消耗 1 點恐懼</strong>以啟動。倒數觸發時，@Lookup[@name] 擁有號召全國開戰的理由，以及依此理由行動的支持。你獲得 [[/r 1d4]]<strong> </strong>點恐懼。</p>",
+          "actions": {
+            "CNEOOdPI4xVJ2JeP": {
+              "name": "啟動倒數",
+              "description": "<p><em>長期倒數（8）</em>。在 @Lookup[@name] 對戰爭的渴望第一次被揭露後，<strong>消耗 1 點恐懼</strong>以啟動。</p>"
+            },
+            "QnZoH9LjJvKl5YcF": {
+              "name": "獲得恐懼",
+              "description": "<p>@Lookup[@name] 擁有號召全國開戰的理由，以及依此理由行動的支持。你獲得 [[/r 1d4]] 點恐懼。</p>"
+            }
+          }
+        },
+        "9K7C1PR4Q6QrUjjb": {
+          "name": "王冠衛隊",
+          "description": "<p>每個場景一次，<strong>標記 1 點壓力</strong>，召喚六名位階 3 嘍囉，其出現在靠近距離內，替 @Lookup[@name] 執行意志。</p>",
+          "actions": {
+            "OJyqqCi0npye34y2": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "iYHCYTJzZbw5f0pF": {
+          "name": "處決他們",
+          "description": "<p>隊伍中每有一名 PC，<strong>消耗 1 點恐懼</strong>，使整個團體因真實或想像的罪行被定罪。一名 PC 若成功通過風度擲骰，可以要求決鬥審判或另一種特殊審判形式。</p>"
+        }
+      }
+    },
+    "XK78QUfY8c8Go8Uv": {
+      "name": "橡樹樹人",
+      "description": "<p>一棵堅韌且活化的古老大樹。</p>",
+      "motivesAndTactics": "在眾目睽睽下隱藏、守護森林、紮根、揮舞枝條",
+      "attackName": "枝條",
+      "items": {
+        "ERco8urSuHgrtnzL": {
+          "name": "只是一棵樹",
+          "description": "<p>在戰鬥中第一次攻擊前，或在變為隱匿後，@Lookup[@name] 與其他樹木無法區分，直到其下一次行動，或一名 PC 成功通過本能擲骰辨識出它為止。</p>"
+        },
+        "Q2slH9qkBO5SPw43": {
+          "name": "種子彈幕",
+          "description": "<p><strong>標記 1 點壓力</strong>，對靠近距離內最多三個目標發動攻擊，以巨大橡實重擊他們。@Lookup[@name] 攻擊成功的目標承受 <strong>2d10+5</strong> 物理傷害。</p>",
+          "actions": {
+            "cM5BBUSFxOHBsV2G": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "sqkgw26P2KiQVtXT": {
+          "name": "紮根",
+          "description": "<p><strong>標記 1 點壓力</strong>，使 @Lookup[@name] 在原地紮根。紮根時，@Lookup[@name] 處於被縛；被聚焦時，其可以不移動而改為結束此效果。紮根時，@Lookup[@name] 對物理傷害具有抗性。</p>",
+          "actions": {
+            "008EelRlcs6CKGvM": {
+              "name": "標記壓力",
+              "description": "<p><strong>標記 1 點壓力</strong>，使樹人在原地紮根。紮根時，樹人處於被縛；被聚焦時，其可以不移動而改為結束此效果。紮根時，樹人對物理傷害具有抗性。</p>"
+            }
+          },
+          "effects": {
+            "3PY5KIG6d3dr3dty": {
+              "name": "紮根",
+              "description": "<p>樹人在原地紮根。紮根時，樹人處於被縛；被聚焦時，其可以不移動而改為結束此效果。紮根時，樹人對物理傷害具有抗性。</p>"
+            }
+          }
+        }
+      }
+    },
+    "KGVwnLq85ywP9xvB": {
+      "name": "雄鹿騎士",
+      "description": "<p>一名長著巨大莊嚴鹿角的騎士，穿著由危險荊棘製成的護甲。</p>",
+      "motivesAndTactics": "孤立、機動、保護森林、清除不受歡迎者",
+      "attackName": "荊棘劍",
+      "experiences": {
+        "dmivOIoh5ismjkQA": {
+          "name": "森林知識"
+        }
+      },
+      "items": {
+        "CYaSykD9BUxpiOxg": {
+          "name": "森林之刃",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，攻擊非常靠近距離內所有目標。@Lookup[@name] 攻擊成功的目標承受物理傷害，數值等同於 <strong>[[/r 3d4]]</strong> + 該目標的重度門檻。</p>",
+          "actions": {
+            "xPSVwVVOC5gc2KTi": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "3Na2mDfKFB5Hqbqu": {
+          "name": "從上方襲擊",
+          "description": "<p>當 @Lookup[@name] 從目標上方進行標準攻擊並成功時，其造成 <strong>3d12+3</strong> 物理傷害，而非標準傷害。</p>",
+          "actions": {
+            "PZNJgyomR7MK2xUP": {
+              "name": "傷害"
+            }
+          }
+        },
+        "1LHHdn4ToSwSznuP": {
+          "name": "荊棘護甲",
+          "description": "<p>當 @Lookup[@name] 因近接距離內的攻擊承受傷害時，你可以<strong>標記 1 點壓力</strong>，對攻擊者造成 <strong>1d10+5</strong> 物理傷害。</p>",
+          "actions": {
+            "b5KO7xpWspZS0swK": {
+              "name": "傷害"
+            }
+          }
+        }
+      }
+    },
+    "o63nS0k3wHu6EgKP": {
+      "name": "樹人幼苗",
+      "description": "<p>一棵小型、有感知的樹苗。</p>",
+      "motivesAndTactics": "融入環境、守護森林、猛擊、包圍",
+      "attackName": "樹枝",
+      "items": {
+        "fh8ehANkVOnxEKVa": {
+          "name": "集體攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "Itubbr63irPJcbXG": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "OlJpLaFanzspeShi": {
+          "name": "嘍囉（6）",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 6 點傷害，就額外擊敗一名位於該次攻擊可命中距離內、且攻擊結果足以命中的嘍囉。</p>"
+        }
+      }
+    },
+    "WWyUp6Mxl1S3KYUG": {
+      "name": "吸血鬼",
+      "description": "<p>一名智慧不死者，嘴唇染血，帶著掠食者的微笑。</p>",
+      "motivesAndTactics": "撕咬、魅惑、欺瞞、吸食、威嚇",
+      "attackName": "刺劍",
+      "experiences": {
+        "FHzUtryLHCx6ZQZX": {
+          "name": "夜行獵手"
+        }
+      },
+      "items": {
+        "X0VgwJbK2n3mez0p": {
+          "name": "汲血咬擊",
+          "description": "<p>攻擊近接距離內的一個目標。成功時，造成 <strong>5d4</strong> 物理傷害。因此次攻擊而標記 HP 的目標失去 1 點希望，且必須標記 1 點壓力。接著 @Lookup[@name] 清除 1 HP。</p>",
+          "actions": {
+            "GxJ7oxrrFp7VsybV": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "DKVB4rbX2M1CCVM7": {
+          "name": "霧化",
+          "description": "<p>當 @Lookup[@name] 承受物理傷害時，你可以<strong>消耗 1 點恐懼</strong>，使其承受一半傷害。</p>",
+          "actions": {
+            "TDu6DplfPluwInhi": {
+              "name": "消耗恐懼"
+            }
+          }
+        }
+      }
+    },
+    "JqYraOqNmmhHk4Yy": {
+      "name": "寶庫守衛獄卒",
+      "description": "<p>一具箱形、覆滿灰塵的構裝體，軀幹上有厚重的金屬擺門。</p>",
+      "motivesAndTactics": "帶走、困住、保護、猛擊",
+      "attackName": "身體撞擊",
+      "items": {
+        "YiF0i85DeRoP4lEs": {
+          "name": "格擋盾",
+          "description": "<p>位於 @Lookup[@name] 近接距離內的生物，對其進行的攻擊擲骰具有劣勢。被困在 @Lookup[@name] 內部的生物免疫此特性。</p>"
+        },
+        "VlHp8RjHy7MK8rqC": {
+          "name": "鎖禁",
+          "description": "<p><strong>標記 1 點壓力</strong>，攻擊非常靠近距離內的一個目標。成功時，目標在 @Lookup[@name] 內部處於<em>被縛</em>，直到其以一次成功的力量擲骰（18）脫困。處於<em>被縛</em>時，目標只能攻擊 @Lookup[@name]。</p>",
+          "actions": {
+            "NawX2Kuk4GXI5loW": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "6TZlstmWJPbeoL7i": {
+              "name": "鎖禁",
+              "description": "<p>你在獄卒內部處於<em>被縛</em>，直到你以一次成功的力量擲骰（18）脫困。處於<em>被縛</em>時，你只能攻擊獄卒。</p>"
+            }
+          }
+        }
+      }
+    },
+    "FVgYb28fhxlVcGwA": {
+      "name": "寶庫守衛哨衛",
+      "description": "<p>一具覆滿灰塵的金色構裝體，有著箱形肢體，一隻手是巨大釘頭錘。</p>",
+      "motivesAndTactics": "不惜代價摧毀、抹除、保護",
+      "attackName": "充能釘頭錘",
+      "items": {
+        "DLspoIclNJcTB3YJ": {
+          "name": "逼入死角",
+          "description": "<p><strong>標記 1 點壓力</strong>，選擇非常靠近距離內的一個目標作為專注目標。當該目標位於 @Lookup[@name] 非常靠近距離內時，其攻擊擲骰具有劣勢。@Lookup[@name] 同一時間只能專注於一個目標。</p>",
+          "actions": {
+            "4RQnBu4kcUs3PcPH": {
+              "name": "標記"
+            }
+          },
+          "effects": {
+            "Fo5bLYlmYGtQFAGg": {
+              "name": "逼入死角",
+              "description": "<p>當你位於哨衛非常靠近距離內時，你的攻擊擲骰具有劣勢。哨衛同一時間只能專注於一個目標。</p>"
+            }
+          }
+        },
+        "eXgcX8stbsTetuoU": {
+          "name": "動能猛擊",
+          "description": "<p>因 @Lookup[@name] 標準攻擊承受傷害的目標，會被擊退到非常靠近距離。</p>"
+        },
+        "LVFZ4AfVhS6Q9hRy": {
+          "name": "魔能彈",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，向遙遠距離內一點拋射爆裂魔法。該點非常靠近距離內所有目標都必須進行敏捷反應擲骰。失敗的目標承受 <strong>2d8+20</strong> 魔法傷害，並被擊退到靠近距離。成功的目標承受一半傷害且不會被擊退。</p>",
+          "actions": {
+            "mI9i9iwrM48NjzeE": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "N4446BxubUanUQHH": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "AtXg38fItOgiYUee": {
+              "name": "獲得恐懼"
+            }
+          }
+        }
+      }
+    },
+    "c5hGdvY5UnSjlHws": {
+      "name": "寶庫守衛砲塔",
+      "description": "<p>一座巨大的活體砲塔，有著強化護甲與十二條活塞驅動的機械腿。</p>",
+      "motivesAndTactics": "集中火力、封鎖、標記、保護",
+      "attackName": "魔導砲",
+      "items": {
+        "G7qZ9RHPyNns3axX": {
+          "name": "集中火力",
+          "description": "<p>當另一個敵手對 @Lookup[@name] 遙遠距離內的一個目標造成傷害時，你可以<strong>標記 1 點壓力</strong>，將 @Lookup[@name] 的標準攻擊傷害加入該傷害擲骰。</p>",
+          "actions": {
+            "3cqPKBRtwxtLwDpN": {
+              "name": "標記壓力"
+            }
+          }
+        },
+        "ALDtQci3ktq9cajU": {
+          "name": "引爆",
+          "description": "<p>當 @Lookup[@name] 被摧毀時，其會爆炸。靠近距離內所有目標都必須進行敏捷反應擲骰。失敗的目標承受 <strong>3d20</strong> 物理傷害。成功的目標承受一半傷害。</p>",
+          "actions": {
+            "i1PZ9ddYdOOs2xSb": {
+              "name": "反應擲骰"
+            }
+          }
+        },
+        "uwAr6wR4k7ppI2cW": {
+          "name": "標記目標",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，標記遙遠距離內的一個目標，直到 @Lookup[@name] 被摧毀或被標記目標變為隱匿。目標被標記時，其閃避減半。</p>",
+          "actions": {
+            "1SfYAIIr5znuHCKX": {
+              "name": "消耗恐懼"
+            }
+          },
+          "effects": {
+            "yQ85C0JHRG1pwu8a": {
+              "name": "被標記",
+              "description": "<p>你被標記，直到砲塔被摧毀或你變為<em>隱匿</em>。被標記時，你的閃避減半。</p>"
+            }
+          }
+        },
+        "TwVkBln6URoPHvlC": {
+          "name": "慢速射擊",
+          "description": "<p>當你聚焦 @Lookup[@name]，且其數值區塊上沒有指示物時，其不能進行標準攻擊。在其數值區塊上放置一個指示物，並描述其正在準備做什麼。當你聚焦 @Lookup[@name]，且其數值區塊上有指示物時，清除該指示物，且其可以攻擊。</p>"
+        }
+      }
+    },
+    "UGPiPLJsPvMTSKEF": {
+      "name": "年輕冰龍",
+      "description": "<p>一頭冰川藍的龍，有四條強健肢體與覆霜雙翼。</p>",
+      "motivesAndTactics": "引發雪崩、保衛巢穴、飛行、凍結、守護我的所有物、撕咬",
+      "attackName": "撕咬與利爪",
+      "experiences": {
+        "oDHcTUnAM2YeYfHp": {
+          "name": "守護我的所有物"
+        }
+      },
+      "items": {
+        "CcRTxCDCJskiu3fI": {
+          "name": "雪崩",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，使 @Lookup[@name] 釋放大量傾落的雪與冰，覆蓋遙遠距離內所有其他生物。此區域內所有目標都必須成功通過本能反應擲骰，否則被雪與岩石掩埋，並處於<em>脆弱</em>，直到其從碎屑中挖出自己。每有一名 PC 反應擲骰失敗，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "G9LjoXShkCcgx8EC": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "40cFHuNdEvbUZ9rs": {
+              "name": "雪崩",
+              "description": "<p><em>脆弱</em>，直到你從碎屑中挖出自己。</p>"
+            }
+          }
+        },
+        "QV2ytK4b1VWF71OS": {
+          "name": "暴雪吐息",
+          "description": "<p><strong>消耗 2 點恐懼</strong>，在 @Lookup[@name] 前方靠近距離內釋放冰冷漩渦。此區域內所有目標都必須進行敏捷反應擲骰。失敗的目標承受 <strong>4d6+5</strong> 魔法傷害，並被冰封縛而處於<em>被縛</em>，直到其以一次成功的力量擲骰掙脫。成功的目標必須標記 2 點壓力，否則承受一半傷害。</p>",
+          "actions": {
+            "CBecTlgyUBFxgoi5": {
+              "name": "反應擲骰"
+            }
+          },
+          "effects": {
+            "g9bUvmw3jet6T99e": {
+              "name": "暴雪吐息",
+              "description": "<p>你被冰封縛而處於<em>被縛</em>，直到你以一次成功的力量擲骰掙脫。</p>"
+            }
+          }
+        },
+        "nXZHOfcYvjg3YMNU": {
+          "name": "冰凍鱗片",
+          "description": "<p>當一個生物從非常靠近距離內對 @Lookup[@name] 攻擊成功時，該生物必須標記 1 點壓力，並變為寒冷，直到下一次休息或清除 1 點壓力。處於寒冷時，其攻擊擲骰具有劣勢。</p>",
+          "actions": {
+            "QZMpj1qEWI6Er7q2": {
+              "name": "傷害"
+            }
+          },
+          "effects": {
+            "1JlRxa07i8T1a9x6": {
+              "name": "寒冷",
+              "description": "<p>寒冷直到你的下一次休息，或直到你清除 1 點壓力。處於寒冷時，你的攻擊擲骰具有劣勢。</p>"
+            }
+          }
+        },
+        "QHdJgT2fvwqquyf7": {
+          "name": "勢頭",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "5V5SDnUBg9dQOkLW": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "JkazCieIEBNqytiy": {
+          "name": "不留希望",
+          "description": "<p>當一名 PC 在 @Lookup[@name] 遙遠距離內擲出帶有恐懼時，該 PC 失去 1 點希望。</p>"
+        },
+        "lsHoXHZ452axhyEr": {
+          "name": "無情（3）",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦三次。照常消耗恐懼來聚焦它。</p>",
+          "actions": {
+            "cmZsrUJa9FJ8gZKP": {
+              "name": "聚焦：無情"
+            }
+          }
+        },
+        "UHptE40G4tLBvKTN": {
+          "name": "撕裂碾碎",
+          "description": "<p>若被 @Lookup[@name] 傷害的目標沒有標記護甲格來降低傷害，則必須標記 1 點壓力。</p>",
+          "actions": {
+            "dHoMdLfAl6UKjXRP": {
+              "name": "標記壓力"
+            }
+          }
+        }
+      }
+    },
+    "vNIbYQ4YSzNf0WPE": {
+      "name": "見習刺客",
+      "description": "<p>一名年輕學徒，急於證明自己。</p>",
+      "motivesAndTactics": "魯莽行事、殺戮、證明價值、炫耀",
+      "attackName": "投擲匕首",
+      "experiences": {
+        "KRU37FQnKagBvefZ": {
+          "name": "潛入"
+        }
+      },
+      "items": {
+        "4wT7CmM1DJEPcraF": {
+          "name": "集體攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "SrNyZgPvCXMpbCLG": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "2yREz60uPY80tAa4": {
+          "name": "嘍囉（6）",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 6 點傷害，就額外擊敗一名位於該次攻擊可命中距離內、且攻擊結果足以命中的嘍囉。</p>"
+        }
+      }
+    },
+    "SHXedd9zZPVfUgUa": {
+      "name": "綠色黏液怪",
+      "description": "<p>一團會移動的半透明綠色黏液。</p>",
+      "motivesAndTactics": "偽裝、吞噬並增殖、悄悄逼近、包覆",
+      "attackName": "黏液附肢",
+      "experiences": {
+        "Ti0QFAMro3FpetoT": {
+          "name": "偽裝"
+        }
+      },
+      "items": {
+        "gJWoUSTGwVsJwPmK": {
+          "name": "酸性形體",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，目標必須標記一個護甲格但不獲得其好處（仍可使用護甲來降低傷害）。若無法標記護甲格，則必須額外標記 1 HP。</p>",
+          "actions": {
+            "nU4xpjruOvskcmiA": {
+              "name": "護甲傷害"
+            }
+          }
+        },
+        "Sm9Sk4mSvcq6PkmR": {
+          "name": "包覆",
+          "description": "<p>對近接距離內的一個目標進行標準攻擊。成功時，@Lookup[@name] 包覆該目標，且目標必須標記 2 點壓力。目標進行行動擲骰時，必須額外標記 1 點壓力。若 @Lookup[@name] 承受致命傷，目標脫困。</p>",
+          "actions": {
+            "fSxq0AL6YwZs7OAH": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "yk5kR5OVLCgDWfgY": {
+              "name": "包覆",
+              "description": "<p>你進行行動擲骰時，必須額外標記 1 點壓力。若黏液怪承受致命傷，你會脫困。</p>"
+            }
+          }
+        },
+        "DquXi9yCNsPAFEmK": {
+          "name": "遲緩",
+          "description": "<p>當你聚焦 @Lookup[@name]，且其數值區塊上沒有指示物時，其還不能行動。在其數值區塊上放置一個指示物，並描述其正在準備做什麼。當你聚焦 @Lookup[@name]，且其數值區塊上有指示物時，清除該指示物，且其可以行動。</p>"
+        },
+        "qNhrEK2YF8e3ljU6": {
+          "name": "分裂",
+          "description": "<p>當 @Lookup[@name] 已標記 3 HP 或更多時，你可以<strong>消耗 1 點恐懼</strong>，使其分裂成兩個 @UUID[Compendium.daggerheart.adversaries.Actor.aLkLFuVoKz2NLoBK]{微型綠色黏液怪}（沒有標記 HP 或壓力）。立刻聚焦這兩者。</p>",
+          "actions": {
+            "J8U7dw3cDSsEirr5": {
+              "name": "消耗恐懼"
+            }
+          }
+        }
+      }
+    },
+    "zx99sOGTXicP4SSD": {
+      "name": "邪教入門者",
+      "description": "<p>一名低階邪教徒，穿著簡樸長袍，渴望獲得力量。</p>",
+      "motivesAndTactics": "服從命令、獲取力量、尋求禁忌知識",
+      "attackName": "儀式匕首",
+      "items": {
+        "WP6xQtYzouPEFr82": {
+          "name": "集體攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有邪教 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "4M2MvVzEgIQEQHBS": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "oYoMjSd4OKLWUxlP": {
+          "name": "嘍囉（6）",
+          "description": "<p>@Lookup[@name] 承受任何傷害時即被擊敗。PC 對 @Lookup[@name] 每造成 6 點傷害，就額外擊敗一名位於該次攻擊可命中距離內、且攻擊結果足以命中的嘍囉。</p>"
+        }
+      }
+    },
+    "VtFBt9XBE0WrGGxP": {
+      "name": "林地士兵",
+      "description": "<p>一名妖精戰士，身披由樹葉與樹皮製成的護甲。</p>",
+      "motivesAndTactics": "伏擊、躲藏、壓倒敵人、保護、追蹤",
+      "attackName": "鐮刀",
+      "experiences": {
+        "3HwCDcCvzVnicJKe": {
+          "name": "追蹤者"
+        }
+      },
+      "items": {
+        "1dmKoSnV82sLc8xZ": {
+          "name": "融入環境",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，你可以<strong>標記 1 點壓力</strong>，使其變為隱匿，直到 @Lookup[@name] 下一次攻擊，或一名 PC 成功通過本能擲骰（14）找到它為止。</p>",
+          "actions": {
+            "l32BjO9J0jFvD0Zy": {
+              "name": "標記壓力"
+            }
+          },
+          "effects": {
+            "xyXPmPIOtqXYF1TJ": {
+              "name": "融入環境",
+              "description": "<p>變為隱匿，直到士兵下一次攻擊，或一名 PC 成功通過本能擲骰（14）找到你為止。</p>"
+            }
+          }
+        },
+        "phtxvgptyvT3WoeK": {
+          "name": "森林操控",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，拉倒靠近距離內的一棵樹。被樹擊中的生物必須成功通過敏捷反應擲骰（15），否則承受 <strong>1d10</strong> 物理傷害。</p>",
+          "actions": {
+            "UyL02IaAO3m8LgWI": {
+              "name": "拉倒樹木"
+            }
+          }
+        },
+        "uo5DbPuQQ018Pyfd": {
+          "name": "群體戰術",
+          "description": "<p>若 @Lookup[@name] 進行標準攻擊，且另一個 @Lookup[@name] 位於目標的近接距離內，則造成 <strong>1d8+5</strong> 物理傷害，而非其標準傷害。</p>",
+          "actions": {
+            "dmlz83o2JOAoGiuK": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "XF4tYTq9nPJAy2ox": {
+      "name": "鋸齒刀暗影",
+      "description": "<p>一名敏捷惡棍，持有邪惡刀刃，並運用暗影魔法孤立目標。</p>",
+      "motivesAndTactics": "伏擊、隱蔽、分割、牟利",
+      "attackName": "匕首",
+      "experiences": {
+        "ZUMG6p8iB73HY73o": {
+          "name": "潛入"
+        }
+      },
+      "items": {
+        "dhycdSd4NYdPOYbP": {
+          "name": "背刺",
+          "description": "<p>當 @Lookup[@name] 進行具有優勢的標準攻擊並成功時，其造成 1d6+6 物理傷害，而非其標準傷害。</p>",
+          "actions": {
+            "6G5Dasl1pP8pfYkZ": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "ILIogeKbYioPutRw": {
+          "name": "匿蹤",
+          "description": "<p>變為<em>隱匿</em>，直到 @Lookup[@name] 下一次攻擊之後。以此特性處於隱匿時發動的攻擊具有優勢。</p>",
+          "actions": {
+            "s0X44RPg5hA8lVax": {
+              "name": "使用"
+            }
+          },
+          "effects": {
+            "w5VTwlHmUjl8XCQ4": {
+              "name": "匿蹤",
+              "description": "<p>變為<em>隱匿</em>，直到暗影下一次攻擊之後。以此特性處於隱匿時發動的攻擊具有優勢。</p>"
+            }
+          }
+        }
+      }
+    },
+    "ZNbQ2jg35LG4t9eH": {
+      "name": "武器大師",
+      "description": "<p>一名武器宗師，揮舞著比自己大兩倍的劍。</p>",
+      "motivesAndTactics": "搶先行動、鎖定最弱者、威嚇",
+      "attackName": "克雷莫巨劍",
+      "items": {
+        "UsC0vtOBbf9Kut4v": {
+          "name": "腎上腺素爆發",
+          "description": "<p>每個場景一次，消耗 1 點恐懼以清除 2 HP 與 2 點壓力。</p>",
+          "actions": {
+            "WQ067ZFiG2QMBo2n": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "tyGgOqQzDSIypoMz": {
+          "name": "挑釁打擊",
+          "description": "<p>對一個目標進行一次標準攻擊。成功時，<strong>標記 1 點壓力</strong>，嘲諷該目標直到其下一次攻擊成功。被嘲諷目標下一次攻擊時，若目標不是 @Lookup[@name]，則具有劣勢。</p>",
+          "actions": {
+            "mlPgZJNL2TjykjUb": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "j2jYmYbtWXvq32yX": {
+              "name": "被嘲諷",
+              "description": "<p>你下一次攻擊時，若目標不是武器大師，則具有劣勢。</p>"
+            }
+          }
+        },
+        "oYNVPQOy5oQli5Il": {
+          "name": "動能",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "jeKcXbdw8gPF4OQA": {
+              "name": "獲得恐懼"
+            }
+          }
+        }
+      }
+    },
+    "aLkLFuVoKz2NLoBK": {
+      "name": "微型綠色黏液怪",
+      "description": "<p>一小團會移動的半透明綠色黏液。</p>",
+      "motivesAndTactics": "偽裝、悄悄逼近",
+      "attackName": "黏液附肢",
+      "items": {
+        "WpOh5kHHx7lcTvEY": {
+          "name": "酸性形體",
+          "description": "<p>當 @Lookup[@name] 攻擊成功時，目標必須標記一個護甲格但不獲得其好處（仍可使用護甲來降低傷害）。若無法標記護甲格，則必須額外標記 1 HP。</p>",
+          "actions": {
+            "HfK0u0c7NRppuF1Q": {
+              "name": "護甲傷害"
+            }
+          }
+        }
+      }
+    },
+    "aTljstqteGoLpCBq": {
+      "name": "鋸齒刀副官",
+      "description": "<p>一名老練盜匪，穿著上等皮革，嗓音有力且眼神狡詐。</p>",
+      "motivesAndTactics": "欺壓、指揮、牟利、增援",
+      "attackName": "標槍",
+      "experiences": {
+        "oeECEmL7jdYrpiBY": {
+          "name": "在地知識"
+        }
+      },
+      "items": {
+        "qe94UdLZb0p3Gvxj": {
+          "name": "致命一擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，攻擊靠近距離內一個脆弱目標。成功時，造成 <strong>2d6+12</strong> 物理傷害，且目標必須標記 1 點壓力。</p>",
+          "actions": {
+            "fzVyO0DUwIVEUCtg": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "uelnRgGStjJ27VtO": {
+          "name": "動能",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "GSjfSgBzyhbVcpbt": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "Mo91w4ccffcmBPt5": {
+          "name": "後援源源不絕",
+          "description": "<p>召喚三個 @Compendium[daggerheart.adversaries.Actor.C0OMQqV7pN6t7ouR]，其出現在遙遠距離內。</p>",
+          "actions": {
+            "MCTBsw9lusUdubj0": {
+              "name": "召喚"
+            }
+          }
+        },
+        "LIAbel7pMzAHpgF3": {
+          "name": "戰術家",
+          "description": "<p>當你聚焦 @Lookup[@name] 時，<strong>標記 1 點壓力</strong>，同時聚焦靠近距離內的兩名盟友。</p>",
+          "actions": {
+            "IfMFU67g4sfhSYtm": {
+              "name": "標記壓力"
+            }
+          }
+        }
+      }
+    },
+    "bgreCaQ6ap2DVpCr": {
+      "name": "傭劍",
+      "description": "<p>一名武裝傭兵，正拿自己的運氣一試。</p>",
+      "motivesAndTactics": "衝鋒、割裂、壓倒敵人、牟利",
+      "attackName": "長劍",
+      "items": {
+        "CQZQiEiRH70Br5Ge": {
+          "name": "集群攻擊",
+          "description": "<p>聚焦任意數量在目標近接距離內，且擁有此能力的傭劍。<strong>消耗等同於被聚焦傭劍數量的恐懼</strong>。這些傭劍一起對目標進行一次攻擊擲骰。命中時，每個參與攻擊的傭劍造成 <strong>4</strong> 點物理傷害。合併這些傷害。</p>",
+          "actions": {
+            "K3pF2DBnR9zJ90W8": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "nLlbuGTKAvsFRnUB": {
+          "name": "嘍囉（4）",
+          "description": "<p>@Lookup[@name] 輕度傷害或以上時即敗北。針對 @Lookup[@name] 的傷害擲骰每超過其難度 4 點，就擊敗額外一個嘍囉。</p>"
+        }
+      }
+    },
+    "fmfntuJ8mHRCAktP": {
+      "name": "巨蠍",
+      "description": "<p>一隻人類大小的昆蟲，有撕裂用的螯與帶毒刺的尾巴。</p>",
+      "motivesAndTactics": "伏擊、進食、擒抱、下毒",
+      "attackName": "螯",
+      "experiences": {
+        "SZtO9UTincKiOlC4": {
+          "name": "偽裝"
+        }
+      },
+      "items": {
+        "4ct6XEXiTBFQKvXW": {
+          "name": "雙重打擊",
+          "description": "<p><strong>標記 1 點壓力</strong>，對近接距離內兩個目標進行一次標準攻擊。</p>",
+          "actions": {
+            "PJbZ4ibLPle9BBRv": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "TmDpAY5t3PjhEv9K": {
+          "name": "動能",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "1Fn4rvhueQoMXqFc": {
+              "name": "獲得恐懼",
+              "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>"
+            }
+          }
+        },
+        "lANiDkxxth2sGacT": {
+          "name": "毒刺",
+          "description": "<p>攻擊非常靠近距離內的一個目標。成功時，<strong>消耗 1 點恐懼</strong>，造成 <strong>1d4+4</strong> 物理傷害，並使其陷入中毒，直到下一次休息或成功通過知識擲骰（16）。中毒時，目標在進行行動擲骰前必須擲一顆 <strong>d6</strong>。結果為 4 或更低時，必須標記 1 點壓力。</p>",
+          "actions": {
+            "ZkcplnqoMP7dH9F4": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "oILkLJlGNZl7KI1R": {
+              "name": "中毒",
+              "description": "<p>你陷入<em>中毒</em>，直到下一次休息，或直到你成功通過知識擲骰（16）。中毒時，你在進行行動擲骰前必須擲一顆 <strong>d6</strong>。結果為 4 或更低時，你必須標記 1 點壓力。</p><p>[[/dr trait=knowledge difficulty=16]]</p>"
+            }
+          }
+        }
+      }
+    },
+    "gP3fWTLzSFnpA8EJ": {
+      "name": "腐爛殭屍",
+      "description": "<p>一具腐朽屍體，蹣跚走向獵物。</p>",
+      "motivesAndTactics": "啃食血肉、飢餓、撕咬、包圍",
+      "attackName": "啃咬",
+      "items": {
+        "R9vrwFNl5BD1YXJo": {
+          "name": "集群攻擊",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一個目標，並聚焦該目標靠近距離內的所有 @Lookup[@name]。這些嘍囉移動到目標的近接距離內，並共同進行一次攻擊擲骰。成功時，每個嘍囉各造成 @Lookup[@system.attack.damageFormula] 物理傷害。將此傷害合併計算。</p>",
+          "actions": {
+            "8wRrAWHU0xHW4zuE": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "cwV1kNkNrrrHWEwX": {
+          "name": "嘍囉（3）",
+          "description": "<p>@Lookup[@name] 受到任何傷害時即敗北。PC 對 @Lookup[@name] 每造成 3 點傷害，就擊敗攻擊會成功的距離內額外一個嘍囉。</p>"
+        }
+      }
+    },
+    "ldbWEL7uZs84vyrR": {
+      "name": "魔劍士",
+      "description": "<p>一名傭兵，將劍術與魔法結合成致命手段。</p>",
+      "motivesAndTactics": "轟擊、指揮、堅持",
+      "attackName": "強化長劍",
+      "experiences": {
+        "5K7W5e63iQNI0MdQ": {
+          "name": "魔法知識"
+        }
+      },
+      "items": {
+        "BwuoAv3EWT0m1apk": {
+          "name": "奧術鋼刃",
+          "description": "<p>@Lookup[@name] 的標準攻擊造成的傷害視為物理與魔法兩者。</p>"
+        },
+        "P9nD5K2ztkZGo2I8": {
+          "name": "動能",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "f4AulN6MeMaEvqbk": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "piyJhdHzztabmZ8I": {
+          "name": "整隊行動",
+          "description": "<p><strong>消耗 2 點恐懼</strong>，聚焦遙遠距離內最多五名盟友。</p>",
+          "actions": {
+            "N42NPEu7fcVDXEvl": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "a76dNCrcoZOH1RRT": {
+          "name": "壓制衝擊",
+          "description": "<p><strong>標記 1 點壓力</strong>，以遙遠距離內的一群目標為目標。所有目標都必須成功通過敏捷反應擲骰，否則承受 <strong>1d8+2</strong> 魔法傷害。每有一個目標因這次攻擊標記 HP，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "K4VnxigKTiu7hhZx": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "mK3A5FTx6k8iPU3F": {
+      "name": "衛兵隊長",
+      "description": "<p>一名老練衛兵，帶著釘頭錘、哨子與洪亮嗓音。</p>",
+      "motivesAndTactics": "逮捕、關閉城門、壓制敵人、追求榮耀",
+      "attackName": "釘頭錘",
+      "experiences": {
+        "3B8vav5pEdBrxWXw": {
+          "name": "指揮官"
+        },
+        "DxLwVt9XFIUUhCAo": {
+          "name": "在地知識"
+        }
+      },
+      "items": {
+        "sd2OlhLchyoqeKke": {
+          "name": "動能",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "tD1hAwP6scxXrouw": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "YeJ7eJVCKsRxG8mk": {
+          "name": "聽我號令",
+          "description": "<p><em>倒數 (5)</em>。當 @Lookup[@name] 第一次被聚焦時，啟動倒數。每當一名 PC 進行攻擊擲骰時，倒數推進。倒數觸發時，遙遠距離內所有弓手衛兵對其距離內最近的目標，具有優勢地進行一次標準攻擊。若任何攻擊成功命中同一個目標，將其傷害合併計算。</p>",
+          "actions": {
+            "xyhaCmPGiVMsTViH": {
+              "name": "啟動倒數"
+            }
+          }
+        },
+        "SsgN2qSYpQLR43Cz": {
+          "name": "集結衛兵",
+          "description": "<p><strong>消耗 2 點恐懼</strong>，聚焦 @Lookup[@name] 以及遙遠距離內最多 <strong>2d4</strong> 名盟友。</p>",
+          "actions": {
+            "lI0lnRb3xrUjqIYX": {
+              "name": "集結"
+            }
+          }
+        }
+      }
+    },
+    "qNgs3AbLyJrY19nt": {
+      "name": "鼠群",
+      "description": "<p>一大群普通鼠類窸窣成群，像飢餓浪潮般一體行動。</p>",
+      "motivesAndTactics": "吞噬、遮蔽、群聚",
+      "attackName": "爪擊",
+      "effects": {
+        "FOV6AzngiR0PZyuN": {
+          "name": "集群"
+        }
+      },
+      "items": {
+        "9Zuu892SO5NmtI4w": {
+          "name": "集群（1d4+1）",
+          "description": "<p>當 @Lookup[@name] 已標記一半或更多 HP 時，其標準攻擊改為造成 <strong>@Lookup[@system.attack.altDamageFormula]</strong> 物理傷害。</p>"
+        },
+        "0O6ckwZE34RBnjpB": {
+          "name": "逼到眼前",
+          "description": "<p>近接距離內的所有目標，在攻擊 @Lookup[@name] 以外的目標時具有劣勢。</p>"
+        }
+      }
+    },
+    "sRn4bqerfARvhgSV": {
+      "name": "低階混沌元素",
+      "description": "<p>一團閃爍變幻、無法控制的魔法聚塊。</p>",
+      "motivesAndTactics": "迷惑、擾亂穩定、變形改造",
+      "attackName": "扭曲衝擊",
+      "items": {
+        "4Rw5KC5klRseiLvn": {
+          "name": "奧術形體",
+          "description": "<p>@Lookup[@name] 對魔法傷害具有抗性。</p>",
+          "effects": {
+            "vwc93gtzFoFZj4XT": {
+              "name": "奧術形體",
+              "description": "<p>該元素對魔法傷害具有抗性。</p>"
+            }
+          }
+        },
+        "dnVB2DxbpYtwt0S0": {
+          "name": "魔法反射",
+          "description": "<p>當 @Lookup[@name] 因靠近距離內的一次攻擊承受傷害時，對攻擊者造成等同其造成傷害一半的傷害。</p>"
+        },
+        "JqRfb0IZ3aJrVazI": {
+          "name": "動能",
+          "description": "<p>當 @Lookup[@name] 對一名 PC 攻擊成功時，你獲得 1 點恐懼。</p>",
+          "actions": {
+            "zpQIB9z9kK2BlfqZ": {
+              "name": "獲得恐懼"
+            }
+          }
+        },
+        "updQuIK8sybf4YmW": {
+          "name": "重塑現實",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，將非常靠近距離內的區域轉化為另一種生物群系。此區域內所有目標承受 <strong>2d6+3</strong> 直接魔法傷害。</p>",
+          "actions": {
+            "QzuQIAtSrgz9Zd5V": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "oAxhAawgcK7DAdpa": {
+          "name": "致病流變",
+          "description": "<p><strong>標記 1 HP</strong>，迫使靠近距離內所有目標標記 1 點壓力，並陷入<em>脆弱</em>，直到其下一次休息或清除 1 HP。</p>",
+          "actions": {
+            "g4CVwjDeJgTJ2oCw": {
+              "name": "標記 HP"
+            }
+          },
+          "effects": {
+            "KIyV2eXDmmymXY5y": {
+              "name": "致病流變",
+              "description": "<p><em>脆弱</em>直到你的下一次休息，或直到你清除 1 HP。</p>"
+            }
+          }
+        }
+      }
+    },
+    "uOP5oT9QzXPlnf3p": {
+      "name": "構裝體",
+      "description": "<p>一個大致呈人形的石鋼造物，由魔法組裝並活化。</p>",
+      "motivesAndTactics": "破壞環境、服從創造者、砸碎目標、踐踏群體",
+      "attackName": "拳擊重砸",
+      "items": {
+        "UlGLuV1L33tDWkli": {
+          "name": "死亡震波",
+          "description": "<p>當 @Lookup[@name] 標記最後一格 HP 時，驅動它的魔法會爆裂成一道力量爆炸。對非常靠近距離內所有目標，具有優勢地進行一次攻擊。@Lookup[@name] 成功對抗的目標承受 <strong>1d12+2</strong> 魔法傷害。</p>",
+          "actions": {
+            "fkIWRdcGPgHgm6VC": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "EF6YIDjQ0liFubGA": {
+          "name": "超載",
+          "description": "<p>在為 @Lookup[@name] 的攻擊擲傷害前，你可以<strong>標記 1 點壓力</strong>，使該次傷害擲骰獲得 +10 加值。@Lookup[@name] 接著可以再次被聚焦。</p>",
+          "actions": {
+            "xYACTiZzApmCXXmf": {
+              "name": "標記壓力"
+            }
+          },
+          "effects": {
+            "xkDIZk9u2ipDHvOL": {
+              "name": "超載",
+              "description": "<p>傷害擲骰獲得 +10 加值。</p>"
+            }
+          }
+        },
+        "y3oUmDLGkcSjOO5Q": {
+          "name": "無情（2）",
+          "description": "<p>@Lookup[@name] 每個 GM 回合最多可以被聚焦兩次。照常消耗恐懼來聚焦它。</p>",
+          "actions": {
+            "bay0pyPsCyDEZKuk": {
+              "name": "聚焦：無情"
+            }
+          }
+        },
+        "93m085bEaKFzvEWT": {
+          "name": "踐踏",
+          "description": "<p><strong>標記 1 點壓力</strong>，在 @Lookup[@name] 移動時，對其路徑上的所有目標發動攻擊。@Lookup[@name] 成功對抗的目標承受 <strong>1d8</strong> 物理傷害。</p>",
+          "actions": {
+            "OswphW4Z1B5oa4ts": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "p4HLIkiM3HsglRoA": {
+          "name": "脆弱結構",
+          "description": "<p>當 @Lookup[@name] 因物理傷害標記 HP 時，必須額外標記 1 HP。</p>"
+        }
+      }
+    },
+    "uRtghKE9mHlII4rs": {
+      "name": "騷擾兵",
+      "description": "<p>一名敏捷戰士，手持標槍作戰。</p>",
+      "motivesAndTactics": "側翼包抄、騷擾、拉打、牟利",
+      "attackName": "標槍",
+      "experiences": {
+        "JlnCE0K8VvBosjMX": {
+          "name": "偽裝"
+        }
+      },
+      "items": {
+        "v8TMp5ATyAjrmJJM": {
+          "name": "後撤反擊",
+          "description": "<p>當一個生物移動到近接距離內發動攻擊時，你可以在攻擊擲骰前<strong>標記 1 點壓力</strong>，移動到靠近距離內任意位置，並對該生物發動攻擊。成功時，造成 <strong>1d10+2</strong> 物理傷害。</p>",
+          "actions": {
+            "FiuiLUbNUL0YKq7w": {
+              "name": "攻擊"
+            }
+          }
+        },
+        "t9Fa5jKLhvjD8Ar2": {
+          "name": "保持距離",
+          "description": "<p>進行標準攻擊後，@Lookup[@name] 可以移動到遙遠距離內任意位置。</p>"
+        }
+      }
+    },
+    "wNzeuQLfLUMvgHlQ": {
+      "name": "恐狼",
+      "description": "<p>一頭牙齒駭人的大型狼，很少獨自出沒。</p>",
+      "motivesAndTactics": "保衛領地、騷擾、保護狼群、包圍、追蹤",
+      "attackName": "爪擊",
+      "experiences": {
+        "JB2mFGRwgG2NIob8": {
+          "name": "敏銳感官"
+        }
+      },
+      "items": {
+        "85XrqDvLP30YOO43": {
+          "name": "致跛打擊",
+          "description": "<p><strong>標記 1 點壓力</strong>，對近接距離內的一個目標發動攻擊。成功時，造成 <strong>3d4+10</strong> 直接物理傷害，並使其陷入<em>脆弱</em>，直到其清除至少 1 HP。</p>",
+          "actions": {
+            "Tvizq1jEfG8FyfNc": {
+              "name": "攻擊"
+            }
+          },
+          "effects": {
+            "YNKHEFQ4ucGr4Rmc": {
+              "name": "致跛打擊"
+            }
+          }
+        },
+        "wQXEnMqrl2jo91oy": {
+          "name": "群獵戰術",
+          "description": "<p>若 @Lookup[@name] 進行成功的標準攻擊，且另一個 @Lookup[@name] 位於該目標近接距離內，則造成 <strong>1d6+5</strong> 物理傷害而非其標準傷害，且你獲得 1 點恐懼。</p>",
+          "actions": {
+            "FFQvt3sMfuwXxIrf": {
+              "name": "攻擊"
+            }
+          }
+        }
+      }
+    },
+    "wycLpvebWdUqRhpP": {
+      "name": "小貴族",
+      "description": "<p>一名衣著華貴、飾品滿身的貴族，渾身散發傲慢。</p>",
+      "motivesAndTactics": "濫用權力、聚集資源、動員嘍囉",
+      "attackName": "刺劍",
+      "experiences": {
+        "cATk1IILqCDA5pnb": {
+          "name": "貴族"
+        }
+      },
+      "items": {
+        "xN09fSsg33nURqpk": {
+          "name": "放逐",
+          "description": "<p><strong>消耗 1 點恐懼</strong>，選擇一名 PC 為目標。@Lookup[@name] 宣告該目標及其盟友遭到放逐，不得踏入 @Lookup[@name] 的領地。被放逐期間，該目標及其盟友在 @Lookup[@name] 領地內的社交場合具有劣勢。</p>",
+          "actions": {
+            "dAHzRxf0iztyc1mI": {
+              "name": "消耗恐懼"
+            }
+          }
+        },
+        "ebdAPBso5ROmdFNO": {
+          "name": "衛兵，拿下他們！",
+          "description": "<p>每個場景一次，<strong>標記 1 點壓力</strong>以召喚 <strong>1d4</strong> 名 @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy]{持刃衛兵}，其出現在遙遠距離，以執行 @Lookup[@name] 的意志。</p>",
+          "actions": {
+            "tioTtYfIGFIXRITN": {
+              "name": "召喚衛兵"
+            }
+          }
+        },
+        "Jbq36nElH6RDacLU": {
+          "name": "我的領地，我的規矩",
+          "description": "<p>在 @Lookup[@name] 的土地上，所有針對 @Lookup[@name] 的社交行動都具有劣勢。</p>"
+        }
+      }
+    }
+  },
+  "folders": {
+    "Tier 1": "位階 1",
+    "Tier 2": "位階 2",
+    "Tier 3": "位階 3",
+    "Tier 4": "位階 4"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "DAGGERHEART": {
+    "ACTIONS": {
+      "TYPES": {
+        "attack": {
+          "name": "攻擊",
+          "tooltip": "攻擊型行動，例如武器攻擊、施法等。"
+        },
+        "beastform": {
+          "name": "荒野型態",
+          "tooltip": "將使用者變形成另一種型態。"
+        },
+        "countdown": {
+          "name": "倒數",
+          "tooltip": "開始倒數"
+        },
+        "damage": {
+          "name": "傷害",
+          "critical": "傷害（大成功）",
+          "tooltip": "不需擲骰的直接傷害。"
+        },
+        "effect": {
+          "name": "通用",
+          "tooltip": "若未設定內容，只會顯示聊天訊息的通用行動。"
+        },
+        "healing": {
+          "name": "治療",
+          "tooltip": "恢復目標的資源。可設定擲骰。"
+        },
+        "macro": {
+          "name": "巨集",
+          "tooltip": "依 UUID 執行巨集。"
+        },
+        "summon": {
+          "name": "召喚",
+          "tooltip": "在場景中建立指示物。",
+          "error": "你沒有召喚指示物的權限，或目前沒有啟用場景。",
+          "invalidDrop": "只能拖放角色資料實體來召喚。"
+        },
+        "transform": {
+          "name": "變形",
+          "tooltip": "將一個角色資料變形成另一個",
+          "noTransformActor": "沒有指定要變形成的角色資料",
+          "transformActorMissing": "指定要變形成的角色資料不存在。它可能已被刪除，或被移入/移出設定集",
+          "canvasError": "目前沒有啟用場景。",
+          "prototypeError": "只能從指示物使用變形行動",
+          "actorLinkError": "不能變形角色連結設為 true 的指示物"
+        }
+      },
+      "Config": {
+        "beastform": {
+          "exact": {
+            "label": "荒野型態最高位階",
+            "hint": "留空時使用角色位階"
+          },
+          "modifications": {
+            "traitBonuses": {
+              "label": {
+                "single": "屬性加值",
+                "plural": "屬性加值"
+              },
+              "hint": "選擇變形時可套用到自選屬性的加值",
+              "bonus": "加值數量"
+            }
+          }
+        },
+        "countdown": {
+          "defaultOwnership": "預設擁有權",
+          "startCountdown": "開始倒數"
+        },
+        "damage": {
+          "multiplier": "倍率",
+          "flatMultiplier": "固定倍率"
+        },
+        "general": {
+          "customFormula": "自訂公式",
+          "formula": "公式"
+        },
+        "area": {
+          "sectionTitle": "區域",
+          "shape": "形狀",
+          "size": "尺寸"
+        },
+        "displayInChat": "在聊天中顯示",
+        "deleteTriggerTitle": "刪除觸發器",
+        "deleteTriggerContent": "確定要刪除 {trigger} 觸發器嗎？",
+        "advantageState": "優勢狀態",
+        "damageOnSave": "反應成功時傷害",
+        "useDefaultItemValues": "使用預設物品值"
+      },
+      "RollField": {
+        "diceRolling": {
+          "compare": "應為",
+          "dice": "骰子類型",
+          "flatMultiplier": "固定倍率",
+          "multiplier": "骰數",
+          "threshold": "門檻"
+        }
+      },
+      "Settings": {
+        "attackModifier": "攻擊調整值",
+        "attackName": "攻擊名稱",
+        "criticalThreshold": "大成功門檻",
+        "includeBase": {
+          "label": "包含物品傷害"
+        },
+        "groupAttack": {
+          "label": "團體攻擊"
+        },
+        "multiplier": "倍率",
+        "saveHint": "設定預設屬性以啟用反應擲骰。之後可在反應擲骰對話框中變更。",
+        "resultBased": {
+          "label": "依希望/恐懼結果決定公式。"
+        },
+        "applyTo": {
+          "label": "目標資源"
+        },
+        "consumeOnSuccess": {
+          "label": "僅成功時消耗",
+          "short": "（僅成功時）"
+        },
+        "cost": {
+          "stepTooltip": "每階 +{step}"
+        },
+        "summon": {
+          "dropSummonsHere": "將召喚拖放至此"
+        },
+        "transform": {
+          "dropTransformHere": "將變形拖放至此",
+          "actorIsMissing": "連結的角色資料遺失。你應刪除此連結。",
+          "clearHitPoints": "清除生命點",
+          "clearStress": "清除壓力"
+        }
+      }
+    },
+    "ACTIVEEFFECT": {
+      "Config": {
+        "rangeDependence": {
+          "title": "距離依存"
+        },
+        "stacking": {
+          "title": "堆疊"
+        },
+        "targetDispositions": "受影響陣營"
+      },
+      "RangeDependance": {
+        "hint": "此效果可設定在特定距離啟用，這裡是相關設定",
+        "title": "依距離啟用"
+      },
+      "immuneStatusText": "免疫：{status}"
+    },
+    "EFFECTS": {
+      "ApplyLocations": {
+        "attackRoll": {
+          "name": "攻擊擲骰"
+        },
+        "damageRoll": {
+          "name": "傷害擲骰"
+        },
+        "healingRoll": {
+          "name": "治療擲骰"
+        }
+      },
+      "ChangeTypes": {
+        "armor": {
+          "newArmorEffect": "護甲效果",
+          "FIELDS": {
+            "interaction": {
+              "label": "護甲互動",
+              "hint": "穿戴護甲的角色是否會抑制此效果？"
+            }
+          }
+        }
+      },
+      "Duration": {
+        "passive": "被動",
+        "temporary": "暫時"
+      },
+      "Types": {
+        "damage": {
+          "name": "傷害"
+        },
+        "hitPoints": {
+          "name": "生命點"
+        },
+        "reach": {
+          "name": "觸及"
+        },
+        "stress": {
+          "name": "壓力"
+        }
+      },
+      "Attachments": {
+        "attachHint": "將物品拖放至此以附加",
+        "transferHint": "若勾選，此效果會套用到擁有此效果父物品的任何角色。若此物品附加在另一個物品上，此效果一律會套用。"
+      }
+    }
+  }
+}

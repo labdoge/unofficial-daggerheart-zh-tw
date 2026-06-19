@@ -1,0 +1,1686 @@
+{
+  "label": "武器",
+  "entries": {
+    "ijodu5yNBoMxpkHV": {
+      "name": "安塔利弓",
+      "attackName": "攻擊",
+      "effects": {
+        "nRNnU57i7RMJoklC": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "hXR56fTKwZ6s1obs": {
+      "name": "進階奧術護手",
+      "attackName": "攻擊"
+    },
+    "la3sAWgnvadc4NvP": {
+      "name": "進階奧術框架輪椅",
+      "attackName": "攻擊",
+      "effects": {
+        "VnV5X9MBMabhz47b": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "FcbvY1ydbNVMjKvk": {
+      "name": "進階戰斧",
+      "attackName": "攻擊"
+    },
+    "WtQAGz0TUgz8Xg70": {
+      "name": "進階闊劍",
+      "attackName": "攻擊",
+      "effects": {
+        "wu2AmDvgeWI3hmRQ": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "3HGs0AgVrdIBTaKG": {
+      "name": "進階弩",
+      "attackName": "攻擊"
+    },
+    "bw9WO9lxkM9bWZxQ": {
+      "name": "進階彎刀",
+      "attackName": "攻擊"
+    },
+    "mrioysDjNQEIE8hN": {
+      "name": "進階匕首",
+      "attackName": "攻擊"
+    },
+    "X5x3sC7v2f3L9sjL": {
+      "name": "進階雙頭杖",
+      "attackName": "攻擊"
+    },
+    "InQoh8mZPnwarQkX": {
+      "name": "進階發光戒環",
+      "attackName": "攻擊"
+    },
+    "7vvhVl4TDJHtjpFK": {
+      "name": "進階抓鉤器",
+      "attackName": "攻擊",
+      "actions": {
+        "vpm0kyd1SFRuBaak": {
+          "name": "鉤拉",
+          "description": "攻擊成功時，你可以將目標拉入近接距離。"
+        }
+      }
+    },
+    "4UzxqfkwF8gDSdu7": {
+      "name": "進階巨杖",
+      "attackName": "攻擊",
+      "effects": {
+        "sGVVxSM68Fmr1sSM": {
+          "name": "強力",
+          "description": "攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "MAC6YWTo4lzSotQc": {
+      "name": "進階巨劍",
+      "attackName": "攻擊",
+      "effects": {
+        "E0PjC15OP55vIype": {
+          "name": "巨型",
+          "description": "閃避 -1；攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "C8gQn7onAc9wsrCs": {
+      "name": "進階戟",
+      "attackName": "攻擊",
+      "effects": {
+        "pdRt0nO1ooGPO3cm": {
+          "name": "笨重",
+          "description": "靈巧 -1"
+        }
+      }
+    },
+    "BiyXKX2Mo1TQbKgk": {
+      "name": "進階聖化斧",
+      "attackName": "攻擊"
+    },
+    "Lsvocst8aGqkBj7g": {
+      "name": "進階手弩",
+      "attackName": "攻擊"
+    },
+    "PQACczSghZIVTdgZ": {
+      "name": "進階手部符文",
+      "attackName": "攻擊"
+    },
+    "eT2Qwb0RdrLX2hH1": {
+      "name": "進階重型框架輪椅",
+      "attackName": "攻擊",
+      "effects": {
+        "1godgiqdDADyR0Tw": {
+          "name": "沉重",
+          "description": "閃避 -1"
+        }
+      }
+    },
+    "BuMfupnCzHbziQ8o": {
+      "name": "進階輕型框架輪椅",
+      "attackName": "攻擊",
+      "actions": {
+        "V1GupKWIUExrfrf9": {
+          "name": "迅捷",
+          "description": "當你發動攻擊時，可以標記 1 點壓力，以距離內另一個生物為目標。"
+        }
+      }
+    },
+    "M5CywMAyPKGgebsJ": {
+      "name": "進階長弓",
+      "attackName": "攻擊",
+      "effects": {
+        "CUpkNgCUE6CWAXc3": {
+          "name": "笨重",
+          "description": "靈巧 -1"
+        }
+      }
+    },
+    "9xkB3MWXahrsVP4N": {
+      "name": "進階長劍",
+      "attackName": "攻擊"
+    },
+    "WreMYiH5uhVDaoVw": {
+      "name": "進階釘頭錘",
+      "attackName": "攻擊"
+    },
+    "zJtm2f9ZFKZRtCRg": {
+      "name": "進階長棍",
+      "attackName": "攻擊"
+    },
+    "KxFne76d7cak15dO": {
+      "name": "進階刺劍",
+      "attackName": "攻擊",
+      "actions": {
+        "bx2JFFD7JglAsVG6": {
+          "name": "迅捷",
+          "description": "當你發動攻擊時，可以標記 1 點壓力，以距離內另一個生物為目標。"
+        }
+      }
+    },
+    "sIGXA4KMeYBUjcEO": {
+      "name": "進階迴返刃",
+      "attackName": "攻擊",
+      "actions": {
+        "guRvZkjZnWrpH6HT": {
+          "name": "回返",
+          "description": "當這把武器被投擲到其距離內時，攻擊後立刻出現在你手中。"
+        }
+      }
+    },
+    "hiEOGF2reabGLUoi": {
+      "name": "進階圓盾",
+      "attackName": "攻擊",
+      "effects": {
+        "7285CRGdZfHCEtT2": {
+          "name": "防護",
+          "description": "<p>你的護甲值增加等同於該物品位階的數值。</p>"
+        }
+      }
+    },
+    "2Khzuj768yoWN9QK": {
+      "name": "進階權杖",
+      "attackName": "攻擊",
+      "actions": {
+        "4w1WlA4yZzUcRMXA": {
+          "name": "多用途攻擊"
+        }
+      }
+    },
+    "JpSlJvDR0X8VFDns": {
+      "name": "進階短弓",
+      "attackName": "攻擊"
+    },
+    "T5exRCqOXhrjSYnI": {
+      "name": "進階短杖",
+      "attackName": "攻擊"
+    },
+    "p3nz5CaGUoyuGVg0": {
+      "name": "進階短劍",
+      "attackName": "攻擊",
+      "effects": {
+        "zQMaG3JcUWJR9k2L": {
+          "name": "成對",
+          "description": "對近接距離內的目標使用主武器時，將此副武器的位階 +1 加到你的主武器傷害。"
+        }
+      }
+    },
+    "0thN0BpN05KT8Avx": {
+      "name": "進階小匕首",
+      "attackName": "攻擊",
+      "effects": {
+        "6tJmTBsumbPmEwkY": {
+          "name": "成對",
+          "description": "對近接距離內的目標使用主武器時，將此副武器的位階 +1 加到你的主武器傷害。"
+        }
+      }
+    },
+    "pK6dsNABKKp1CIGN": {
+      "name": "進階長矛",
+      "attackName": "攻擊"
+    },
+    "OfOzQbs4hg6QbfTG": {
+      "name": "進階塔盾",
+      "attackName": "攻擊",
+      "effects": {
+        "87gedjJZGdFY81Mt": {
+          "name": "屏障",
+          "description": "護甲值獲得武器位階 +1；閃避 -1"
+        },
+        "J0f7zqqOr61ADpdy": {
+          "name": "屏障",
+          "description": "護甲值獲得武器位階 +1；閃避 -1"
+        }
+      }
+    },
+    "jU9jWIardjtdAQcs": {
+      "name": "進階魔杖",
+      "attackName": "攻擊"
+    },
+    "8Lipw3RRKDgBVP0p": {
+      "name": "進階戰鎚",
+      "attackName": "攻擊",
+      "effects": {
+        "S6jedo3xSQhFBQH0": {
+          "name": "沉重",
+          "description": "閃避 -1"
+        }
+      }
+    },
+    "01izMUSJcAUo79IX": {
+      "name": "進階長鞭",
+      "attackName": "攻擊",
+      "actions": {
+        "9x82us4KqCFp2ds0": {
+          "name": "驚退",
+          "description": "標記 1 點壓力，甩響長鞭，迫使近接距離內的所有敵手退到靠近距離。"
+        }
+      }
+    },
+    "PC5EyEIq7NWBV0n5": {
+      "name": "奧術護手",
+      "attackName": "攻擊"
+    },
+    "XRChepscgr75Uug7": {
+      "name": "奧術框架輪椅",
+      "attackName": "攻擊",
+      "effects": {
+        "dXHsy9qr5FWZqsVq": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "YcS1rHgfnSlla8Xf": {
+      "name": "福爾圖尼斯之斧",
+      "attackName": "攻擊",
+      "actions": {
+        "AtVHF6Y00zLo8W5G": {
+          "name": "幸運",
+          "description": "攻擊失敗時，你可以標記 1 點壓力重擲該次攻擊。"
+        }
+      }
+    },
+    "fbDYUja3ll9vCtrB": {
+      "name": "戰斧",
+      "attackName": "攻擊"
+    },
+    "AokqTusPzn0hghkE": {
+      "name": "黑火藥左輪",
+      "attackName": "攻擊",
+      "actions": {
+        "8BHprlLTXO0C71ps": {
+          "name": "裝填",
+          "description": "你發動攻擊後，擲一顆 d6。結果為 1 時，你必須標記 1 點壓力裝填此武器，才能再次開火。"
+        }
+      }
+    },
+    "5faflfNz20cFW1EM": {
+      "name": "刃鞭",
+      "attackName": "攻擊",
+      "actions": {
+        "ss8Qu3f33HCTMwXB": {
+          "name": "迅捷",
+          "description": "當你發動攻擊時，可以標記 1 點壓力，以距離內另一個生物為目標。"
+        }
+      }
+    },
+    "n1oPTk5czTIGTkVj": {
+      "name": "祝福安拉斯短劍",
+      "attackName": "攻擊",
+      "actions": {
+        "o18UvqLPWLe1A8XJ": {
+          "name": "治療",
+          "description": "休整期間，自動清除 1 HP。"
+        }
+      }
+    },
+    "IoMVDz92WVvfGGdc": {
+      "name": "血杖",
+      "attackName": "攻擊",
+      "actions": {
+        "Unom5L1XimxLcXSp": {
+          "name": "痛楚",
+          "description": "每當你攻擊成功時，你必須標記 1 點壓力。"
+        }
+      }
+    },
+    "SLFrK0WmldPo0shz": {
+      "name": "喇叭銃",
+      "attackName": "攻擊",
+      "actions": {
+        "ah3BGmVtSTNNPZto": {
+          "name": "裝填",
+          "description": "你發動攻擊後，擲一顆 d6。結果為 1 時，你必須標記 1 點壓力裝填此武器，才能再次開火。"
+        }
+      }
+    },
+    "QEvgVoz9xKBSKsGi": {
+      "name": "勇盾",
+      "attackName": "攻擊",
+      "actions": {
+        "Ctsyr3xDVCsDYbZ3": {
+          "name": "庇護",
+          "description": "當你標記一個護甲格時，若近接距離內的盟友也承受了同一次傷害，該護甲格同時為你與那些盟友降低傷害。"
+        }
+      }
+    },
+    "QZrWAkprA2tL2MOI": {
+      "name": "勇劍",
+      "attackName": "攻擊",
+      "effects": {
+        "lLM5uyDAGk3zVxoa": {
+          "name": "勇敢",
+          "description": "閃避 -1；致命門檻增加等同於武器位階的數值。"
+        }
+      }
+    },
+    "1cwWNt4sqlgA8gCT": {
+      "name": "闊劍",
+      "attackName": "攻擊",
+      "effects": {
+        "mqcpj2cFAprf2AmY": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "EmFTp9wzT6MHSaNz": {
+      "name": "小圓盾",
+      "attackName": "攻擊",
+      "actions": {
+        "BspGQXodaANPEQcl": {
+          "name": "偏斜",
+          "description": "當你被攻擊時，你可以標記一個護甲格，使你對抗該次攻擊的閃避獲得等同於護甲值的加值。"
+        }
+      },
+      "effects": {
+        "Anbxt99bL9IWnlGh": {
+          "name": "偏斜中",
+          "description": "對抗該次攻擊的閃避獲得等同於護甲值的加值。"
+        }
+      }
+    },
+    "2Fbf2cxLfbdGkU4I": {
+      "name": "施法劍",
+      "attackName": "攻擊",
+      "actions": {
+        "jMGBWGhvcxDgVH86": {
+          "name": "多用途攻擊"
+        }
+      }
+    },
+    "cw7HG1Z7hp7OOLD0": {
+      "name": "弩",
+      "attackName": "攻擊"
+    },
+    "Fk69R40svV0kanZD": {
+      "name": "彎匕首",
+      "attackName": "攻擊",
+      "effects": {
+        "X3a0PAJ9Tk4zVyxz": {
+          "name": "鋸齒",
+          "description": "當你在傷害骰上擲出 1 時，改為造成 8 傷害。"
+        }
+      }
+    },
+    "CWrbnethuILXrEpA": {
+      "name": "彎刀",
+      "attackName": "攻擊"
+    },
+    "iStO0BbeMTTR0rQi": {
+      "name": "匕首",
+      "attackName": "攻擊"
+    },
+    "C5wSGglR8e0euQnY": {
+      "name": "吞噬匕首",
+      "attackName": "攻擊",
+      "actions": {
+        "TKFadp8ZfOmB8PF8": {
+          "name": "驚嚇",
+          "description": "攻擊成功時，目標必須標記 1 點壓力。"
+        }
+      }
+    },
+    "xm1yU7k58fMgXxRR": {
+      "name": "雙連枷",
+      "attackName": "攻擊",
+      "effects": {
+        "DCie5eR1dZH2Qvln": {
+          "name": "強力",
+          "description": "攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "nXjuBa215H1sTUK3": {
+      "name": "雙頭劍",
+      "attackName": "攻擊",
+      "actions": {
+        "MCgtEP3nlCk86cGl": {
+          "name": "迅捷",
+          "description": "當你發動攻擊時，可以標記 1 點壓力，以距離內另一個生物為目標。"
+        }
+      }
+    },
+    "j8cdNeIUYxxzFVji": {
+      "name": "雙頭杖",
+      "attackName": "攻擊"
+    },
+    "G7rH31KQ5eEZXcv0": {
+      "name": "自我之刃",
+      "attackName": "攻擊",
+      "actions": {
+        "5etzGd1Hp6LxkrJX": {
+          "name": "自負",
+          "description": "你的風度必須為 0 或更低，才能使用這把武器。"
+        }
+      }
+    },
+    "JdWcn9W1edhAEInL": {
+      "name": "古老弓",
+      "attackName": "攻擊",
+      "effects": {
+        "sZ1XotFlGdkPPDG4": {
+          "name": "強力",
+          "description": "攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "fJHKMxZokVP34MCi": {
+      "name": "延長長柄武器",
+      "attackName": "攻擊",
+      "actions": {
+        "NzpJeAJKyd4SItjH": {
+          "name": "長型",
+          "description": "這把武器攻擊以距離內一條線上的所有敵手為目標。"
+        }
+      }
+    },
+    "ykF3jouxHZ6YR8Bg": {
+      "name": "細弦弓",
+      "attackName": "攻擊",
+      "effects": {
+        "7bvIKGGQvmSGeg4O": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "BtCm2RhWEfs00g38": {
+      "name": "火焰杖",
+      "attackName": "攻擊",
+      "actions": {
+        "9j81Lxp3sDskHFDS": {
+          "name": "燃燒",
+          "description": "當你在傷害骰上擲出 6 時，目標必須標記 1 點壓力。"
+        }
+      }
+    },
+    "xLJ5RRpUoTRmAC3G": {
+      "name": "爍蝶刃",
+      "attackName": "攻擊",
+      "effects": {
+        "jMIrOhpPUncn7dWg": {
+          "name": "銳翼",
+          "description": "你的傷害擲骰獲得等同於敏捷的加值。"
+        }
+      }
+    },
+    "3vti3xfo0wJND7ew": {
+      "name": "浮空刃片",
+      "attackName": "攻擊",
+      "effects": {
+        "T831j6kZiMnpMNmv": {
+          "name": "強力",
+          "description": "攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "uK1RhtYAsDeoPNGx": {
+      "name": "融合手套",
+      "attackName": "攻擊",
+      "effects": {
+        "7ltP049dqxCaedyX": {
+          "name": "武器連結",
+          "description": "你的傷害擲骰獲得等同於等級的加值。"
+        }
+      }
+    },
+    "6gFvOFTE97QZ74Zr": {
+      "name": "幽魂刃",
+      "attackName": "攻擊"
+    },
+    "ctTgFfMbM3YtmsYU": {
+      "name": "鍍金弓",
+      "attackName": "攻擊",
+      "effects": {
+        "zoWZsD4ogzfPSPi7": {
+          "name": "自我修正",
+          "description": "當你在傷害骰上擲出 1 時，改為造成 6 傷害。"
+        }
+      }
+    },
+    "VwcOgqnzjf9LBj2S": {
+      "name": "鍍金砍刀",
+      "attackName": "攻擊",
+      "effects": {
+        "ir4iKLIQ4CH1Qckn": {
+          "name": "強力",
+          "description": "攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "wG9f5NpCwSbaLy8t": {
+      "name": "發光戒環",
+      "attackName": "攻擊"
+    },
+    "iEzPscUc18GuFoB6": {
+      "name": "抓鉤器",
+      "attackName": "攻擊",
+      "actions": {
+        "PaIPWLldOnp89Mfk": {
+          "name": "鉤拉",
+          "description": "攻擊成功時，你可以將目標拉入近接距離。"
+        }
+      }
+    },
+    "MXBpbqQsZFln4rZk": {
+      "name": "巨弓",
+      "attackName": "攻擊",
+      "effects": {
+        "K4VgrDjVj1U1m9Ie": {
+          "name": "強力",
+          "description": "攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "Yk8pTEmyLLi4095S": {
+      "name": "巨杖",
+      "attackName": "攻擊",
+      "effects": {
+        "904orawScurM9GjG": {
+          "name": "強力",
+          "description": "攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "70ysaFJDREwTgvZa": {
+      "name": "巨劍",
+      "attackName": "攻擊",
+      "effects": {
+        "cffkpiwGpEGhjiUC": {
+          "name": "巨型",
+          "description": "閃避 -1；攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "qT7FfmauAumOjJoq": {
+      "name": "戟",
+      "attackName": "攻擊",
+      "effects": {
+        "YxaGOWcQEesO9zPR": {
+          "name": "笨重",
+          "description": "靈巧 -1"
+        }
+      }
+    },
+    "Vayg7CnRTFBrunjM": {
+      "name": "聖化斧",
+      "attackName": "攻擊"
+    },
+    "0lAkBEUvbM9Osmqb": {
+      "name": "艾克索塔之鎚",
+      "attackName": "攻擊",
+      "actions": {
+        "yrqmcBPVjCKmx1fp": {
+          "name": "爆發",
+          "description": "對近接距離內的一個目標攻擊成功時，非常靠近距離內的所有其他敵手必須成功通過反應擲骰 (14)，否則承受一半傷害。"
+        }
+      }
+    },
+    "1R4uzOpWD8bkYRUm": {
+      "name": "憤怒之鎚",
+      "attackName": "攻擊",
+      "actions": {
+        "nTogna9Phzw7VjPr": {
+          "name": "毀滅打擊",
+          "description": "在你進行攻擊擲骰前，可以標記 1 點壓力，將 d20 作為你的傷害骰。"
+        }
+      }
+    },
+    "MyGz8nd5sieRQ7zl": {
+      "name": "手炮",
+      "attackName": "攻擊",
+      "actions": {
+        "fZ4lxZ9eXeCSVKrT": {
+          "name": "裝填",
+          "description": "你發動攻擊後，擲一顆 d6。結果為 1 時，你必須標記 1 點壓力裝填此武器，才能再次開火。"
+        }
+      }
+    },
+    "zxKt6qXe7uZB6ljm": {
+      "name": "手弩",
+      "attackName": "攻擊"
+    },
+    "3whiedn0jBMNRdIb": {
+      "name": "手部符文",
+      "attackName": "攻擊"
+    },
+    "RAIaoMi6iO1PKIlK": {
+      "name": "手投索",
+      "attackName": "攻擊",
+      "actions": {
+        "GgtsuUCtxGX9e4Kg": {
+          "name": "多用途攻擊"
+        }
+      }
+    },
+    "XjPQjhRCH08VUIbr": {
+      "name": "重型框架輪椅",
+      "attackName": "攻擊",
+      "effects": {
+        "1godgiqdDADyR0Tw": {
+          "name": "沉重",
+          "description": "閃避 -1"
+        }
+      }
+    },
+    "TMrUzVC3KvcHmdt8": {
+      "name": "伊爾瑪利的步槍",
+      "attackName": "攻擊",
+      "actions": {
+        "BaU47zTo2F4PwjVT": {
+          "name": "裝填",
+          "description": "你發動攻擊後，擲一顆 d6。結果為 1 時，你必須標記 1 點壓力裝填此武器，才能再次開火。"
+        }
+      }
+    },
+    "Zg6IutksQVOqAg8K": {
+      "name": "衝擊護手",
+      "attackName": "攻擊",
+      "actions": {
+        "wh1Op9x5dVDpwXyd": {
+          "name": "震盪",
+          "description": "攻擊成功時，你可以消耗 1 點希望，將目標擊退至遙遠距離。"
+        }
+      }
+    },
+    "kENTDpa1hr5LDhIT": {
+      "name": "改良奧術護手",
+      "attackName": "攻擊"
+    },
+    "N9P695V5KKlJbAY5": {
+      "name": "改良奧術框架輪椅",
+      "attackName": "攻擊",
+      "effects": {
+        "1f6fFhOLwZrmA6e5": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "nxGUpuHLmuKdKsDC": {
+      "name": "改良戰斧",
+      "attackName": "攻擊"
+    },
+    "OcKeLJxvmdT81VBc": {
+      "name": "改良闊劍",
+      "attackName": "攻擊",
+      "effects": {
+        "228lcQpohdJ3Bbga": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "55NwHIIZHUeKSE3M": {
+      "name": "改良弩",
+      "attackName": "攻擊"
+    },
+    "ddRjXnp2vbohu7rJ": {
+      "name": "改良彎刀",
+      "attackName": "攻擊"
+    },
+    "ScjTkb9qrndhlk9S": {
+      "name": "改良匕首",
+      "attackName": "攻擊"
+    },
+    "f7hhHlZ5nL3AhYEM": {
+      "name": "改良雙頭杖",
+      "attackName": "攻擊"
+    },
+    "N5amhkxR1xn3B7r2": {
+      "name": "改良發光戒環",
+      "attackName": "攻擊"
+    },
+    "3T3o9zfe61t22L1H": {
+      "name": "改良抓鉤器",
+      "attackName": "攻擊",
+      "actions": {
+        "HzrHPd2DgvhdCHkL": {
+          "name": "鉤拉",
+          "description": "攻擊成功時，你可以將目標拉入近接距離。"
+        }
+      }
+    },
+    "LCuTrYXi4lhg6LqW": {
+      "name": "改良巨杖",
+      "attackName": "攻擊",
+      "effects": {
+        "hnayB09P25ZW3gVY": {
+          "name": "強力",
+          "description": "攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "FPX4ouDrxXiQ5MDf": {
+      "name": "改良巨劍",
+      "attackName": "攻擊",
+      "effects": {
+        "2nl35v8sPAudiOIb": {
+          "name": "巨型",
+          "description": "閃避 -1；攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "F9PETfCQGwczBPif": {
+      "name": "改良戟",
+      "attackName": "攻擊",
+      "effects": {
+        "POQepSxCro9T9OYT": {
+          "name": "笨重",
+          "description": "靈巧 -1"
+        }
+      }
+    },
+    "wFOXMN2uiX4j6Gd9": {
+      "name": "改良聖化斧",
+      "attackName": "攻擊"
+    },
+    "XEDRkuw3BhMoVBn9": {
+      "name": "改良手弩",
+      "attackName": "攻擊"
+    },
+    "jMEukC3VpNDz5AOD": {
+      "name": "改良手部符文",
+      "attackName": "攻擊"
+    },
+    "L5KeCtrs768PmYWW": {
+      "name": "改良重型框架輪椅",
+      "attackName": "攻擊",
+      "effects": {
+        "1godgiqdDADyR0Tw": {
+          "name": "沉重",
+          "description": "閃避 -1"
+        }
+      }
+    },
+    "ZJsetdHKV77ygtCE": {
+      "name": "改良輕型框架輪椅",
+      "attackName": "攻擊",
+      "actions": {
+        "V1GupKWIUExrfrf9": {
+          "name": "迅捷",
+          "description": "當你發動攻擊時，可以標記 1 點壓力，以距離內另一個生物為目標。"
+        }
+      }
+    },
+    "NacNonjbzyoVMNhI": {
+      "name": "改良長弓",
+      "attackName": "攻擊",
+      "effects": {
+        "TC4yGDrnOisOpDQu": {
+          "name": "笨重",
+          "description": "靈巧 -1"
+        }
+      }
+    },
+    "QyBZ5NxM8F9nCL9s": {
+      "name": "改良長劍",
+      "attackName": "攻擊"
+    },
+    "zSLx52U4Yltqx8F1": {
+      "name": "改良釘頭錘",
+      "attackName": "攻擊"
+    },
+    "BEmAR60PM3ZaiNXa": {
+      "name": "改良長棍",
+      "attackName": "攻擊"
+    },
+    "LFPH8nD2f4Blv3AM": {
+      "name": "改良刺劍",
+      "attackName": "攻擊",
+      "actions": {
+        "zXJzLttPMezUzh49": {
+          "name": "迅捷",
+          "description": "當你發動攻擊時，可以標記 1 點壓力，以距離內另一個生物為目標。"
+        }
+      }
+    },
+    "SKNwkW23eVQjN4Zy": {
+      "name": "改良迴返刃",
+      "attackName": "攻擊",
+      "actions": {
+        "6nWKaQBWwjztIzCr": {
+          "name": "回返",
+          "description": "當這把武器被投擲到其距離內時，攻擊後立刻出現在你手中。"
+        }
+      }
+    },
+    "DlinEBGZfIlvreO3": {
+      "name": "改良圓盾",
+      "attackName": "攻擊",
+      "effects": {
+        "pZCrWd7zLTarvEQK": {
+          "name": "防護",
+          "description": "<p>你的護甲值增加等同於該物品位階的數值。</p>"
+        }
+      }
+    },
+    "tj26lbNkwy8bORF4": {
+      "name": "改良權杖",
+      "attackName": "攻擊",
+      "actions": {
+        "1g3dZUkJPaGCfYN6": {
+          "name": "多用途攻擊"
+        }
+      }
+    },
+    "6ZWl6ARfvYBaAMwY": {
+      "name": "改良短弓",
+      "attackName": "攻擊"
+    },
+    "Mn8ja5Oi1sXvvPSk": {
+      "name": "改良短杖",
+      "attackName": "攻擊"
+    },
+    "rSyBNRwemBVuTo3H": {
+      "name": "改良短劍",
+      "attackName": "攻擊",
+      "effects": {
+        "UW2fqbhBqvnK1coG": {
+          "name": "成對",
+          "description": "對近接距離內的目標使用主武器時，將此副武器的位階 +1 加到你的主武器傷害。"
+        }
+      }
+    },
+    "nMuF8ZDZ2aXZVTg6": {
+      "name": "改良小匕首",
+      "attackName": "攻擊",
+      "effects": {
+        "PMXG4l85UkXRf41E": {
+          "name": "成對",
+          "description": "對近接距離內的目標使用主武器時，將此副武器的位階 +1 加到你的主武器傷害。"
+        }
+      }
+    },
+    "j5Pt1thLfcvopBij": {
+      "name": "改良長矛",
+      "attackName": "攻擊"
+    },
+    "bxt3NsbMqTSdI5ab": {
+      "name": "改良塔盾",
+      "attackName": "攻擊",
+      "effects": {
+        "XugJeHJdnC6IymSa": {
+          "name": "屏障",
+          "description": "護甲值獲得武器位階 +1；閃避 -1"
+        },
+        "tkNEA1PO3jEFhKCa": {
+          "name": "屏障",
+          "description": "護甲值獲得武器位階 +1；閃避 -1"
+        }
+      }
+    },
+    "6d9B2b5X2d2U56jt": {
+      "name": "改良魔杖",
+      "attackName": "攻擊"
+    },
+    "pxaN4ZK4eqKrjtWj": {
+      "name": "改良戰鎚",
+      "attackName": "攻擊",
+      "effects": {
+        "KvdwqkM3ErLxMzDq": {
+          "name": "沉重",
+          "description": "閃避 -1"
+        }
+      }
+    },
+    "ftTp8VlsBQ1r4LFD": {
+      "name": "改良長鞭",
+      "attackName": "攻擊",
+      "actions": {
+        "itHKcDEckRlitu2z": {
+          "name": "驚退",
+          "description": "標記 1 點壓力，甩響長鞭，迫使近接距離內的所有敵手退到靠近距離。"
+        }
+      }
+    },
+    "q382JqMkqLaaFLIr": {
+      "name": "守護者法杖",
+      "attackName": "攻擊",
+      "effects": {
+        "LvxPAfrKuRfgubGV": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "U8gfyvxoHm024inM": {
+      "name": "拳刃",
+      "attackName": "攻擊",
+      "actions": {
+        "oTuCXX7dCQYmabzi": {
+          "name": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.name",
+          "description": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.description"
+        }
+      }
+    },
+    "SFqganS8Du4aEKjQ": {
+      "name": "拳爪",
+      "attackName": "攻擊",
+      "actions": {
+        "B0uT1D1WRidiHxyh": {
+          "name": "雙重攻擊",
+          "description": "當你以主武器發動攻擊時，可以對近接距離內另一個目標造成傷害。"
+        }
+      }
+    },
+    "ijWppQzSOqVCb3rE": {
+      "name": "雙刃戰斧",
+      "description": "<strong>防護：</strong>護甲值 +1",
+      "attackName": "攻擊",
+      "effects": {
+        "vnR4Zhnb0rOqwrFw": {
+          "name": "防護",
+          "description": "護甲值 +1"
+        }
+      }
+    },
+    "umADDPYCaykXDc1v": {
+      "name": "傳奇奧術護手",
+      "attackName": "攻擊"
+    },
+    "gA2tiET9VHGhwMoO": {
+      "name": "傳奇奧術框架輪椅",
+      "attackName": "攻擊",
+      "effects": {
+        "TvsoAiqHCwgtYat1": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "1nztpLzoHGfbKf5x": {
+      "name": "傳奇戰斧",
+      "attackName": "攻擊"
+    },
+    "y3hfTPfZhMognyaJ": {
+      "name": "傳奇闊劍",
+      "attackName": "攻擊",
+      "effects": {
+        "ujb6VAqjyXmfnnjy": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "1G6xX2QL9O0Rsgz7": {
+      "name": "傳奇弩",
+      "attackName": "攻擊"
+    },
+    "Rpyz0jbFJ1SwqfyD": {
+      "name": "傳奇彎刀",
+      "attackName": "攻擊"
+    },
+    "GmTg3Fdne1UPNs8t": {
+      "name": "傳奇匕首",
+      "attackName": "攻擊"
+    },
+    "o3rsLvImcLAx5TvD": {
+      "name": "傳奇雙頭杖",
+      "attackName": "攻擊"
+    },
+    "PReWrfuPjoNQuieo": {
+      "name": "傳奇發光戒環",
+      "attackName": "攻擊"
+    },
+    "IrtUj0UntBMNn49G": {
+      "name": "傳奇抓鉤器",
+      "attackName": "攻擊",
+      "actions": {
+        "swNMa4gW6guA8GaH": {
+          "name": "鉤拉",
+          "description": "攻擊成功時，你可以將目標拉入近接距離。"
+        }
+      }
+    },
+    "jDtvEabkHY1GFgfc": {
+      "name": "傳奇巨杖",
+      "attackName": "攻擊",
+      "effects": {
+        "OV1Ly7vX4owBUgLQ": {
+          "name": "強力",
+          "description": "攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "zMZ46F9VR7zdTxb9": {
+      "name": "傳奇巨劍",
+      "attackName": "攻擊",
+      "effects": {
+        "oRCiXSElN5xufUfn": {
+          "name": "巨型",
+          "description": "閃避 -1；攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "1AuMNiJz96Ez9fur": {
+      "name": "傳奇戟",
+      "attackName": "攻擊",
+      "effects": {
+        "MmVRlnSLFWBfNJlB": {
+          "name": "笨重",
+          "description": "靈巧 -1"
+        }
+      }
+    },
+    "0HmhnZnv1I6uX69c": {
+      "name": "傳奇聖化斧",
+      "attackName": "攻擊"
+    },
+    "32nYyMaeDWaakSxz": {
+      "name": "傳奇手弩",
+      "attackName": "攻擊"
+    },
+    "DWLkswhluXuMy3bB": {
+      "name": "傳奇手部符文",
+      "attackName": "攻擊"
+    },
+    "S6nB0CNlzdU05o5U": {
+      "name": "傳奇重型框架輪椅",
+      "attackName": "攻擊",
+      "effects": {
+        "1godgiqdDADyR0Tw": {
+          "name": "沉重",
+          "description": "閃避 -1"
+        }
+      }
+    },
+    "Xt8tVSn5Fu6ly6LF": {
+      "name": "傳奇輕型框架輪椅",
+      "attackName": "攻擊",
+      "actions": {
+        "V1GupKWIUExrfrf9": {
+          "name": "迅捷",
+          "description": "當你發動攻擊時，可以標記 1 點壓力，以距離內另一個生物為目標。"
+        }
+      }
+    },
+    "Utt1GpoH1fhaTOtN": {
+      "name": "傳奇長弓",
+      "attackName": "攻擊",
+      "effects": {
+        "004BkCQeQzuMVGS3": {
+          "name": "笨重",
+          "description": "靈巧 -1"
+        }
+      }
+    },
+    "14abPqQcROJfDChR": {
+      "name": "傳奇長劍",
+      "attackName": "攻擊"
+    },
+    "RsDsy7tIhrhaAQQc": {
+      "name": "傳奇釘頭錘",
+      "attackName": "攻擊"
+    },
+    "1ZciqG7vIKLYpKsP": {
+      "name": "傳奇長棍",
+      "attackName": "攻擊"
+    },
+    "BakN97v4jTePcXiZ": {
+      "name": "傳奇刺劍",
+      "attackName": "攻擊",
+      "actions": {
+        "AwoesSV7Nt5W0lbf": {
+          "name": "迅捷",
+          "description": "當你發動攻擊時，可以標記 1 點壓力，以距離內另一個生物為目標。"
+        }
+      }
+    },
+    "mcj3CPkcSSDdAcBB": {
+      "name": "傳奇迴返刃",
+      "attackName": "攻擊",
+      "actions": {
+        "ZbZIFYeEfo0cpOEO": {
+          "name": "回返",
+          "description": "當這把武器被投擲到其距離內時，攻擊後立刻出現在你手中。"
+        }
+      }
+    },
+    "A28WL9E2lJ3iLZHW": {
+      "name": "傳奇圓盾",
+      "attackName": "攻擊",
+      "effects": {
+        "EixxJrRHyc6kj3Wg": {
+          "name": "防護",
+          "description": "<p>你的護甲值增加等同於該物品位階的數值。</p>"
+        }
+      }
+    },
+    "IZ4CWNxfuM46JeCN": {
+      "name": "傳奇權杖",
+      "attackName": "攻擊",
+      "actions": {
+        "h6UfUEGdR11jD6g4": {
+          "name": "多用途攻擊"
+        }
+      }
+    },
+    "j7kp36jaetfn5jb3": {
+      "name": "傳奇短弓",
+      "attackName": "攻擊"
+    },
+    "D3SbNvNJZAFuzfhg": {
+      "name": "傳奇短杖",
+      "attackName": "攻擊"
+    },
+    "dEumq3BIZBk5xYTk": {
+      "name": "傳奇短劍",
+      "attackName": "攻擊",
+      "effects": {
+        "ebloMf4gItx38xkZ": {
+          "name": "成對",
+          "description": "對近接距離內的目標使用主武器時，將此副武器的位階 +1 加到你的主武器傷害。"
+        }
+      }
+    },
+    "Px3Rh3kIvAqyISxJ": {
+      "name": "傳奇小匕首",
+      "attackName": "攻擊",
+      "effects": {
+        "WAqE3sZFkTefglDq": {
+          "name": "成對",
+          "description": "對近接距離內的目標使用主武器時，將此副武器的位階 +1 加到你的主武器傷害。"
+        }
+      }
+    },
+    "4e5pWxi2qohuGsWh": {
+      "name": "傳奇長矛",
+      "attackName": "攻擊"
+    },
+    "MaJIROht7A9LxIZx": {
+      "name": "傳奇塔盾",
+      "attackName": "攻擊",
+      "effects": {
+        "1fgUIaXl6VQrhP7j": {
+          "name": "屏障",
+          "description": "護甲值獲得武器位階 +1；閃避 -1"
+        },
+        "lBJMzxdGO2nJdTQS": {
+          "name": "屏障",
+          "description": "護甲值獲得武器位階 +1；閃避 -1"
+        }
+      }
+    },
+    "wPjg0LufJH9vUfVM": {
+      "name": "傳奇魔杖",
+      "attackName": "攻擊"
+    },
+    "W9ymfEDck2icfvla": {
+      "name": "傳奇戰鎚",
+      "attackName": "攻擊",
+      "effects": {
+        "hKvwLqCltaPV1C7n": {
+          "name": "沉重",
+          "description": "閃避 -1"
+        }
+      }
+    },
+    "Wcdbf6yS3LEt7nsg": {
+      "name": "傳奇長鞭",
+      "attackName": "攻擊",
+      "actions": {
+        "0kcm7huG68hS7sRz": {
+          "name": "驚退",
+          "description": "標記 1 點壓力，甩響長鞭，迫使近接距離內的所有敵手退到靠近距離。"
+        }
+      }
+    },
+    "iaGnlUkShBgdeMo0": {
+      "name": "輕型框架輪椅",
+      "attackName": "攻擊",
+      "actions": {
+        "V1GupKWIUExrfrf9": {
+          "name": "迅捷",
+          "description": "當你發動攻擊時，可以標記 1 點壓力，以距離內另一個生物為目標。"
+        }
+      }
+    },
+    "YfVs6Se903az4Yet": {
+      "name": "長弓",
+      "attackName": "攻擊",
+      "effects": {
+        "9gKDF96uId07289w": {
+          "name": "笨重",
+          "description": "靈巧 -1"
+        }
+      }
+    },
+    "Iv8BZM1R24QMT72M": {
+      "name": "長劍",
+      "attackName": "攻擊"
+    },
+    "cKQCDyM2UopDL9zF": {
+      "name": "釘頭錘",
+      "attackName": "攻擊"
+    },
+    "XKBmBUEoGLdLcuqQ": {
+      "name": "法師寶珠",
+      "attackName": "攻擊",
+      "effects": {
+        "2J6vzNUel78JFypp": {
+          "name": "強力",
+          "description": "攻擊成功時，額外擲一顆傷害骰，並捨棄最低結果。"
+        }
+      }
+    },
+    "jGykNGQiKm63tCiE": {
+      "name": "魔導左輪",
+      "attackName": "攻擊",
+      "actions": {
+        "242ZR9HyiRtJqhqG": {
+          "name": "裝填",
+          "description": "你發動攻擊後，擲一顆 d6。結果為 1 時，你必須標記 1 點壓力裝填此武器，才能再次開火。"
+        }
+      }
+    },
+    "Gi26Zk9VqlAAgx3E": {
+      "name": "子午彎刀",
+      "attackName": "攻擊",
+      "actions": {
+        "KcmlvkOW0EbdCxTz": {
+          "name": "決鬥",
+          "description": "目標靠近距離內沒有其他生物時，你對該目標的攻擊擲骰具有優勢。"
+        }
+      }
+    },
+    "BdLfy5i488VZgkjP": {
+      "name": "邁達斯鐮刀",
+      "attackName": "攻擊",
+      "actions": {
+        "kKEAq1C1fz0WZmlZ": {
+          "name": "貪婪",
+          "description": "消耗一把金幣，使你一次傷害擲骰的熟練獲得 +1 加值。"
+        }
+      },
+      "effects": {
+        "1C5o1D5JYgLdt2eU": {
+          "name": "貪婪",
+          "description": "消耗一把金幣，使你一次傷害擲骰的熟練獲得 +1 加值。"
+        }
+      }
+    },
+    "taAZDkDCpeNgxhnn": {
+      "name": "格擋匕首",
+      "attackName": "攻擊",
+      "actions": {
+        "zcYv4uYbkMS4OLdc": {
+          "name": "格擋",
+          "description": "當你被攻擊時，擲出這把武器的傷害骰。若攻擊者的任何傷害骰與你的骰子擲出相同數值，計算你承受的傷害前，將攻擊者傷害骰中的相同結果捨棄。"
+        }
+      }
+    },
+    "bW3xw5S9DbaLCN3E": {
+      "name": "動力護手",
+      "attackName": "攻擊",
+      "actions": {
+        "GlA0PwKQSq5vwh7D": {
+          "name": "蓄能",
+          "description": "標記 1 點壓力，使一次主武器攻擊的熟練獲得 +1 加值。"
+        }
+      },
+      "effects": {
+        "n5EB7pI0kv2Zx35G": {
+          "name": "充能",
+          "description": "標記 1 點壓力，使一次主武器攻擊的熟練獲得 +1 加值。"
+        }
+      }
+    },
+    "SxcblanBvqaest3A": {
+      "name": "校準碎片",
+      "attackName": "攻擊",
+      "actions": {
+        "dNN2KOfUxGzQ2yjY": {
+          "name": "鎖定",
+          "description": "攻擊成功時，你下一次以主武器對同一目標發動的攻擊自動成功。"
+        }
+      }
+    },
+    "mlIj88p1wcQNjEDG": {
+      "name": "長棍",
+      "attackName": "攻擊"
+    },
+    "zkAgEW6zMkRZalEm": {
+      "name": "刺劍",
+      "attackName": "攻擊",
+      "actions": {
+        "ojcL8L3CFPDGaki6": {
+          "name": "迅捷",
+          "description": "當你發動攻擊時，可以標記 1 點壓力，以距離內另一個生物為目標。"
+        }
+      }
+    },
+    "i8CqVTzqoRoCewNe": {
+      "name": "伸縮軍刀",
+      "attackName": "攻擊",
+      "actions": {
+        "u5thk5lEvDuHXAHq": {
+          "name": "收刃",
+          "description": "刀刃可藏入柄中以避免被發現。"
+        }
+      }
+    },
+    "FtsQGwOg3r8uUCST": {
+      "name": "迴返斧",
+      "attackName": "攻擊",
+      "actions": {
+        "IjEUAtr4mOIfXPAU": {
+          "name": "回返",
+          "description": "當這把武器被投擲到其距離內時，攻擊後立刻出現在你手中。"
+        }
+      }
+    },
+    "4fQpVfQ3NVwTHStA": {
+      "name": "迴返刃",
+      "attackName": "攻擊",
+      "actions": {
+        "N6KlXpv5ug8Gk5Hl": {
+          "name": "回返",
+          "description": "當這把武器被投擲到其距離內時，攻擊後立刻出現在你手中。"
+        }
+      }
+    },
+    "E9QDh5o9eQ1Qx0kH": {
+      "name": "彈射斧",
+      "attackName": "攻擊",
+      "actions": {
+        "x9cz8u1utQ6DtoKA": {
+          "name": "彈射",
+          "description": "標記 1 點或更多壓力，以命中該次攻擊距離內等同於所標記壓力數量的目標。"
+        }
+      }
+    },
+    "mxwWKDujgsRcZWPT": {
+      "name": "圓盾",
+      "attackName": "攻擊",
+      "effects": {
+        "eV4lFIpQMiKERj4U": {
+          "name": "防護",
+          "description": "<p>你的護甲值增加等同於該物品位階的數值。</p>"
+        }
+      }
+    },
+    "EG6mZhr3ib56r974": {
+      "name": "毀滅符文",
+      "attackName": "攻擊",
+      "actions": {
+        "pmnGErMlUT1lJFDL": {
+          "name": "痛楚",
+          "description": "每當你攻擊成功時，你必須標記 1 點壓力。"
+        }
+      }
+    },
+    "GZh345N8fmuS4Jeh": {
+      "name": "權杖",
+      "attackName": "攻擊",
+      "actions": {
+        "c7McXmzSWTNGOdHL": {
+          "name": "多用途攻擊"
+        }
+      }
+    },
+    "acPGwIaUhx3R0mTq": {
+      "name": "伊萊亞斯權杖",
+      "attackName": "攻擊",
+      "actions": {
+        "LI0LkywSh5xjkWrf": {
+          "name": "振奮",
+          "description": "攻擊成功時，擲一顆 d4。結果為 4 時，清除 1 點壓力。"
+        }
+      }
+    },
+    "p9tdjQr2AZP19RYm": {
+      "name": "短弓",
+      "attackName": "攻擊"
+    },
+    "vHDHG3STcxTEfYAM": {
+      "name": "短杖",
+      "attackName": "攻擊"
+    },
+    "cjGZpXCoshEqi1FI": {
+      "name": "短劍",
+      "attackName": "攻擊",
+      "effects": {
+        "djNtNpasgNDRP8Dd": {
+          "name": "成對",
+          "description": "<p>對近接距離內的目標使用主武器時，將此副武器的位階 +1 加到你的主武器傷害。</p>"
+        }
+      }
+    },
+    "1N1jggda5DfdzdMj": {
+      "name": "汲取護手",
+      "attackName": "攻擊",
+      "actions": {
+        "JdOTTVL4daHd7iGp": {
+          "name": "生命汲取",
+          "description": "攻擊成功時，擲一顆 d6。結果為 6 時，清除 1 HP 或清除 1 點壓力。"
+        }
+      }
+    },
+    "OxsEmffWriiQmqJK": {
+      "name": "重擊斧",
+      "attackName": "攻擊",
+      "actions": {
+        "0qVTvNMfapVST3sQ": {
+          "name": "破壞",
+          "description": "DAGGERHEART.CONFIG.WeaponFeature.destructive.actions.attack.descriptive"
+        }
+      },
+      "effects": {
+        "dhhIibfRBwCGZ6Ab": {
+          "name": "破壞性",
+          "description": "DAGGERHEART.CONFIG.WeaponFeature.destructive.effects.agility"
+        }
+      }
+    },
+    "wKklDxs5nkzILNp4": {
+      "name": "小匕首",
+      "attackName": "攻擊",
+      "effects": {
+        "HKh73AHxImdgxgTg": {
+          "name": "成對",
+          "description": "對近接距離內的目標使用主武器時，將此副武器的位階 +1 加到你的主武器傷害。"
+        }
+      }
+    },
+    "TF85tKJetUjLwh54": {
+      "name": "長矛",
+      "attackName": "攻擊"
+    },
+    "O1w8KPYH85ZS8X64": {
+      "name": "尖刺弓",
+      "attackName": "攻擊",
+      "actions": {
+        "WqhixEUWiKK4gwuG": {
+          "name": "多用途攻擊"
+        }
+      }
+    },
+    "vzyzFwLUniWZV1rt": {
+      "name": "尖刺盾",
+      "attackName": "攻擊",
+      "effects": {
+        "d3TJtlpoHBCztbom": {
+          "name": "雙重用途",
+          "description": "護甲值 +1；對近接距離內目標的主武器傷害 +1"
+        },
+        "mvUY9LGfwICak7cE": {
+          "name": "雙重用途",
+          "description": "護甲值 +1；對近接距離內目標的主武器傷害 +1"
+        }
+      }
+    },
+    "6bkbw4Ap644KZGvJ": {
+      "name": "鋼鑄戟",
+      "attackName": "攻擊",
+      "actions": {
+        "XJS4UHwz3j41g9Fc": {
+          "name": "驚嚇",
+          "description": "攻擊成功時，目標必須標記 1 點壓力。"
+        }
+      }
+    },
+    "1jOJHHKdtk3s2jaY": {
+      "name": "迴旋繩刃",
+      "attackName": "攻擊",
+      "actions": {
+        "VDbthRuLKgowyruc": {
+          "name": "擒抱",
+          "description": "攻擊成功時，你可以消耗 1 點希望，使目標被縛，或將其拉入與你近接距離。"
+        }
+      }
+    },
+    "TVPCWnSELOVBv6G1": {
+      "name": "光與焰之劍",
+      "attackName": "攻擊",
+      "actions": {
+        "KRjyYdwb8WgPhDVt": {
+          "name": "灼熱",
+          "description": "這把武器可以切穿固體材料。"
+        }
+      }
+    },
+    "jlLtgK468rO5IssR": {
+      "name": "利爪刃",
+      "attackName": "攻擊",
+      "actions": {
+        "G7pAyfTwQ8uteLsP": {
+          "name": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.name",
+          "description": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.description"
+        }
+      }
+    },
+    "I1nDGpulg29GpWOW": {
+      "name": "薊刺弓",
+      "attackName": "攻擊",
+      "effects": {
+        "G9mMGxBSexwjWTYV": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "C9aWpK1shVMWP4m5": {
+      "name": "塔盾",
+      "attackName": "攻擊",
+      "effects": {
+        "8r0TcKWXboFV0eqS": {
+          "name": "屏障",
+          "description": "護甲值獲得武器位階 +1；閃避 -1"
+        },
+        "tLRc4UAnGuIq7er3": {
+          "name": "屏障",
+          "description": "護甲值獲得武器位階 +1；閃避 -1"
+        }
+      }
+    },
+    "zGm6Wa1fGF6cECY5": {
+      "name": "烏洛克闊劍",
+      "attackName": "攻擊",
+      "actions": {
+        "mig52M2Mp3JDmH2p": {
+          "name": "致命",
+          "description": "當你造成致命傷時，目標必須額外標記 1 HP。"
+        }
+      }
+    },
+    "ItWisJFNGMNWeaCV": {
+      "name": "魔杖",
+      "attackName": "攻擊"
+    },
+    "tP6vmnrmTq2h5sj7": {
+      "name": "迷醉魔杖",
+      "attackName": "攻擊",
+      "actions": {
+        "vqTZBX2RHTG1h6hz": {
+          "name": "說服",
+          "description": "在你進行風度擲骰前，可以標記 1 點壓力，使結果獲得 +2 加值。"
+        }
+      },
+      "effects": {
+        "hrJJzzepVs2BPYf5": {
+          "name": "說服力",
+          "description": "風度擲骰獲得 +2 加值。"
+        }
+      }
+    },
+    "ZrRGNjGCgZTTfgDG": {
+      "name": "艾塞克魔杖",
+      "attackName": "攻擊",
+      "actions": {
+        "TzNsQcYm4OVNFQyD": {
+          "name": "扭曲時間",
+          "description": "DAGGERHEART.CONFIG.WeaponFeature.timebending.actions.bendTime.description"
+        }
+      }
+    },
+    "z6yEdFYQJ5IzgTX3": {
+      "name": "戰鐮",
+      "attackName": "攻擊",
+      "effects": {
+        "cOYeI9TxHXpDwszu": {
+          "name": "可靠",
+          "description": "攻擊擲骰 +1"
+        }
+      }
+    },
+    "ZXh1GQahBiODfSTC": {
+      "name": "戰鎚",
+      "attackName": "攻擊",
+      "effects": {
+        "HT0SAlTBGKwolAOp": {
+          "name": "沉重",
+          "description": "閃避 -1"
+        }
+      }
+    },
+    "CmtWqw6DwoePnX7W": {
+      "name": "長鞭",
+      "attackName": "攻擊",
+      "actions": {
+        "N0CCc4o6N1HseQTn": {
+          "name": "驚退",
+          "description": "標記 1 點壓力，甩響長鞭，迫使近接距離內的所有敵手退到靠近距離。"
+        }
+      }
+    },
+    "8Z5QrThfwkYPXNco": {
+      "name": "維多加斯特吊墜",
+      "attackName": "攻擊",
+      "actions": {
+        "gQFuVhPeKzNj93p6": {
+          "name": "扭曲時間",
+          "description": "DAGGERHEART.CONFIG.WeaponFeature.timebending.actions.bendTime.description"
+        }
+      }
+    },
+    "0XpSBYXxtywvBFQi": {
+      "name": "尤塔利血弓",
+      "attackName": "攻擊",
+      "actions": {
+        "cLBfHGpuGzOatf5i": {
+          "name": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.name",
+          "description": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.description"
+        }
+      }
+    }
+  },
+  "folders": {
+    "Combat Wheelchairs": "戰鬥輪椅",
+    "Magical Weapons": "魔法武器",
+    "Physical Weapons": "物理武器",
+    "Secondary Weapons": "副武器",
+    "Tier 1": "位階 1",
+    "Tier 2": "位階 2",
+    "Tier 3": "位階 3",
+    "Tier 4": "位階 4",
+    "Primary Weapons": "主武器"
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "DAGGERHEART": {
+    "UI": {
+      "Chat": {
+        "action": {
+          "title": "行動"
+        },
+        "appliedTo": "套用至",
+        "applyEffect": {
+          "title": "套用效果 - {name}"
+        },
+        "attackRoll": {
+          "title": "攻擊 - {attack}",
+          "rollDamage": "擲傷害",
+          "rollHealing": "擲治療",
+          "applyEffect": "套用效果"
+        },
+        "clearResource": "清除 {quantity} {resource}",
+        "damageSummary": {
+          "title": "已套用傷害",
+          "healingTitle": "已套用治療"
+        },
+        "damageRoll": {
+          "title": "傷害 - {damage}",
+          "dealDamageToTargets": "對命中目標造成傷害",
+          "dealDamage": "造成傷害",
+          "rollDamage": "擲傷害",
+          "hitTarget": "命中",
+          "selectedTarget": "已選取",
+          "currentTarget": "目前"
+        },
+        "deathMove": {
+          "title": "死亡行動",
+          "gainScar": "你獲得一道傷痕。",
+          "avoidScar": "你避免了一道新的傷痕。",
+          "journeysEnd": "你已有 {scars} 道傷痕，並劃掉了最後一個希望格。你的角色旅程結束。",
+          "riskItAllCritical": "擲出大成功，清除所有已標記的壓力與生命點。",
+          "riskItAllFailure": "恐懼骰較高。你已涉險死亡帷幕。",
+          "blazeOfGlory": "已加入榮光就義效果！",
+          "riskItAllDialogButton": "清除壓力與生命點。",
+          "riskItAllSuccessWithEnoughHope": "希望值高於已標記的壓力與生命點，兩者都會完全清除。",
+          "riskItAllSuccess": "希望骰較高，清除最多 {hope} 點壓力與生命點。"
+        },
+        "dicePool": {
+          "title": "骰池"
+        },
+        "domainCard": {
+          "title": "領域卡"
+        },
+        "dualityRoll": {
+          "abilityCheckTitle": "{ability}擲骰"
+        },
+        "effectSummary": {
+          "title": "已套用效果",
+          "immunityTo": "免疫：{immunities}"
+        },
+        "featureTitle": "職業特性",
+        "healingRoll": {
+          "title": "治療 - {damage}",
+          "heal": "治療",
+          "applyHealing": "套用治療"
+        },
+        "markResource": "標記 {quantity} {resource}",
+        "refreshMessage": {
+          "title": "特性重新整理",
+          "header": "已重新整理"
+        },
+        "reroll": {
+          "confirmTitle": "重新擲骰",
+          "confirmText": "確定要重新擲骰嗎？"
+        },
+        "resourceRoll": {
+          "playerMessage": "{user} 重新擲了 {name}"
+        },
+        "saveRoll": {
+          "reactionRollAllTargets": "所有目標進行反應擲骰"
+        },
+        "tagTeam": {
+          "title": "聯手",
+          "membersTitle": "成員"
+        }
+      },
+      "ChatLog": {
+        "rerollActionRoll": "重新擲行動",
+        "rerollDamage": "重新擲傷害",
+        "assignTagRoll": "指派為聯手擲骰"
+      },
+      "ConsoleLogs": {
+        "triggerRun": "DH 觸發 | 物品 '{item}' 在角色 '{actor}' 上執行了 '{trigger}' 觸發。"
+      },
+      "Countdowns": {
+        "title": "倒數",
+        "toggleIconMode": "切換僅圖示",
+        "noPlayerAccess": "此倒數未對任何玩家可見",
+        "loop": "循環",
+        "decreasingLoop": "遞減循環",
+        "increasingLoop": "遞增循環"
+      },
+      "EffectsDisplay": {
+        "removeThing": "[右鍵] 移除 {thing}",
+        "increaseStacks": "[左鍵] 增加堆疊",
+        "decreaseStacks": "[右鍵] 減少堆疊",
+        "appliedBy": "套用者：{by}"
+      },
+      "ItemBrowser": {
+        "title": "匕首心設定集瀏覽器",
+        "windowTitle": "設定集瀏覽器",
+        "hint": "在側邊欄選擇資料夾，開始瀏覽設定集",
+        "browserSettings": "瀏覽器設定",
+        "columnName": "名稱",
+        "tooltipFilters": "篩選",
+        "tooltipErase": "清除",
+        "difficultyMin": "難度（最小）",
+        "difficultyMax": "難度（最大）",
+        "hitPointsMin": "生命點（最小）",
+        "hitPointsMax": "生命點（最大）",
+        "stressMin": "壓力（最小）",
+        "stressMax": "壓力（最大）",
+        "armorScoreMin": "護甲值（最小）",
+        "armorScoreMax": "護甲值（最大）",
+        "levelMin": "等級（最小）",
+        "levelMax": "等級（最大）",
+        "recallCostMin": "召回花費（最小）",
+        "recallCostMax": "召回花費（最大）",
+        "evasionMin": "閃避（最小）",
+        "evasionMax": "閃避（最大）",
+        "subtype": "子類型",
+        "missing": "<i>缺少</i>",
+        "folders": {
+          "characters": "角色",
+          "adversaries": "敵手",
+          "ancestries": "族裔",
+          "equipment": "裝備",
+          "classes": "職業",
+          "subclasses": "副職業",
+          "domainCards": "領域卡",
+          "communities": "出身",
+          "environments": "環境",
+          "beastforms": "荒野型態",
+          "features": "特性",
+          "items": "物品",
+          "weapons": "武器",
+          "armors": "護甲",
+          "consumables": "消耗品",
+          "loots": "戰利品"
+        }
+      },
+      "Notifications": {
+        "adversaryMissing": "連結的敵手不存在於世界中。",
+        "beastformInapplicable": "荒野型態只能套用到角色。",
+        "beastformAlreadyApplied": "角色已套用荒野型態！",
+        "noTargetsSelected": "未選取目標。",
+        "noTargetsSelectedOrPerm": "未選取目標，或沒有更新權限。",
+        "attackTargetDoesNotExist": "目標指示物已不存在",
+        "insufficentAdvancements": "你剩餘的提升次數不足。",
+        "noAssignedPlayerCharacter": "你沒有被指派的角色。",
+        "noSelectedToken": "你沒有選取指示物",
+        "onlyUseableByPC": "這只能用於 PC 指示物",
+        "dualityParsing": "雙相擲骰格式不正確",
+        "fateParsing": "命運擲骰格式不正確",
+        "fateTypeParsing": "命運擲骰格式不正確，命運類型錯誤。有效類型為 '希望' 和 '恐懼'",
+        "attributeFaulty": "提供的屬性不存在",
+        "domainCardWrongDomain": "你無法使用該領域",
+        "domainCardToHighLevel": "此領域卡等級太高，無法選擇",
+        "domainCardDuplicate": "你已經擁有該領域卡！",
+        "noSelectionsLeft": "沒有更多可選項目！",
+        "alreadySelectedClass": "你已經擁有該職業！",
+        "classAlreadySelected": "角色已經有職業",
+        "subclassAlreadySelected": "角色已經有該職業的副職業。",
+        "noClassSelected": "你的角色尚未選擇職業！",
+        "lacksDomain": "你的角色沒有這張卡所屬的領域！",
+        "duplicateDomainCard": "你已經有同名領域卡！",
+        "missingClassOrSubclass": "角色缺少職業與副職業",
+        "tooHighLevel": "角色等級不能提高到超過上限",
+        "tooLowLevel": "角色等級不能降低到起始等級以下",
+        "subclassNotInClass": "此副職業不屬於你選擇的職業。",
+        "subclassNotInMulticlass": "此副職業不屬於你選擇的兼職。",
+        "missingClass": "你尚未選擇職業。",
+        "missingMulticlass": "缺少兼職",
+        "wrongDomain": "這張卡不屬於你的職業領域之一。",
+        "cardTooHighLevel": "這張卡等級太高！",
+        "duplicateCard": "你不能重複選擇同一張卡。",
+        "duplicateCharacter": "此角色已登記在隊伍成員清單中。",
+        "onlyCharactersInPartySheet": "只有角色、夥伴與敵手可以拖曳到隊伍表。",
+        "notPrimary": "此武器不是主武器！",
+        "notSecondary": "此武器不是副武器！",
+        "itemTooHighTier": "物品必須來自位階 1",
+        "primaryIsTwoHanded": "使用雙手主武器時，不能選擇副武器！",
+        "noMoreMoves": "你不能再選擇更多休整行動",
+        "damageAlreadyNone": "傷害已經降低為無",
+        "noAvailableArmorMarks": "你沒有可用護甲格了",
+        "notEnoughStress": "你的壓力不足",
+        "damageIgnore": "{character} 未承受傷害",
+        "featureIsMissing": "缺少特性",
+        "actionIsMissing": "缺少行動",
+        "attackIsMissing": "缺少攻擊",
+        "unownedActionMacro": "無法為不在你角色上的行動建立使用巨集",
+        "unownedAttackMacro": "無法為不屬於你任一角色的攻擊建立使用巨集",
+        "featureNotHope": "此特性不是希望特性，無法在此使用。",
+        "featureNotClass": "此特性不是職業特性，無法在此使用。",
+        "featureNotPrimary": "此特性不是主要特性，無法在此使用。",
+        "featureNotSecondary": "此特性不是次要特性，無法在此使用。",
+        "featureNotFoundation": "此特性不是基礎特性，無法在此使用。",
+        "featureNotSpecialization": "此特性不是專精特性，無法在此使用。",
+        "featureNotMastery": "此特性不是大師特性，無法在此使用。",
+        "beastformMissingEffect": "荒野型態缺少荒野型態效果，無法使用。",
+        "beastformToManyAdvantages": "你不能再選擇更多優勢。",
+        "beastformToManyFeatures": "你不能再選擇更多特性。",
+        "beastformEquipWeapon": "處於荒野型態時不能使用武器。",
+        "loadoutMaxReached": "你已達配置上限。將至少一張領域卡移至寶庫，或視需要在自訂設定中提高上限。",
+        "domainMaxReached": "已達此職業的領域上限。若有需要，可在自訂設定中提高上限。",
+        "insufficientResources": "你的資源不足，無法使用該行動。",
+        "actionNoUsesRemaining": "該行動沒有剩餘使用次數。",
+        "multiclassAlreadyPresent": "你已經有職業與兼職",
+        "subclassesAlreadyPresent": "你已經有職業與兼職副職業",
+        "noDiceSystem": "你選擇的骰子系統 {system} 沒有 {faces} 面骰",
+        "gmMenuRefresh": "你已重新整理所有行動與資源 {types}",
+        "gmRequired": "此行動需要線上 GM",
+        "gmOnly": "只有 GM 可以存取此項目",
+        "noActorOwnership": "你沒有此角色的權限",
+        "documentIsMissing": "世界中缺少 {documentType}。",
+        "tokenActorMissing": "{name} 缺少角色資料",
+        "tokenActorsMissing": "[{names}] 缺少角色資料",
+        "domainTouchRequirement": "此領域卡需要配置中有 {nr} 張 {domain} 卡才能使用",
+        "knowTheTide": "「知曉浪潮」獲得一個指示物",
+        "lackingItemTransferPermission": "使用者 {user} 缺少將物品轉移至 {target} 所需的擁有者權限",
+        "noTokenTargeted": "沒有目標指示物",
+        "behaviorRegionRequiresGM": "建立附加行為的區域需要線上 GM"
+      },
+      "Progress": {
+        "migrationLabel": "正在執行系統遷移。請稍候並不要關閉 Foundry。"
+      },
+      "Sidebar": {
+        "actorDirectory": {
+          "tier": "位階 {tier} {type}",
+          "character": "等級 {level} 角色",
+          "companion": "等級 {level} - {partner}",
+          "companionNoPartner": "未選擇夥伴",
+          "duplicateToNewTier": "複製到新位階",
+          "activateParty": "設為啟用隊伍",
+          "partyIsActive": "啟用中",
+          "createAdversary": "建立敵手",
+          "pickTierTitle": "為此敵手選擇新位階"
+        },
+        "daggerheartMenu": {
+          "title": "匕首心選單",
+          "startSession": "開始遊戲階段",
+          "startScene": "開始場景"
+        }
+      },
+      "Tooltip": {
+        "disableEffect": "停用效果",
+        "enableEffect": "啟用效果",
+        "edit": "編輯",
+        "openItemWorld": "開啟世界物品",
+        "openActorWorld": "開啟世界角色",
+        "sendToChat": "傳送到聊天",
+        "maxEvasionClassBound": "你的閃避基礎值由職業設定。此處是其上的提升值。",
+        "maxHPClassBound": "你的 HP 上限基礎值由職業設定。此處是其上的提升值。",
+        "moreOptions": "更多選項",
+        "equip": "裝備",
+        "unequip": "卸下",
+        "sendToVault": "送至寶庫",
+        "sendToLoadout": "送至配置",
+        "makeDeathMove": "進行死亡行動",
+        "rangeAndTarget": "距離與目標",
+        "dragApplyEffect": "拖曳效果以套用到角色",
+        "appliedEvenIfSuccessful": "即使豁免成功仍會套用",
+        "diceIsRerolled": "此骰已重新擲骰（x{times}）",
+        "pendingSaves": "待處理反應擲骰",
+        "openSheetSettings": "開啟設定",
+        "compendiumBrowser": "設定集瀏覽器",
+        "rulesOn": "規則開啟",
+        "rulesOff": "規則關閉",
+        "remainingUses": "使用次數於 {type} 時重新整理",
+        "rightClickExtend": "右鍵延長",
+        "companionPartnerLevelBlock": "夥伴需要指派搭檔才能升級。",
+        "configureAttribution": "設定來源標註",
+        "deleteItem": "刪除物品",
+        "immune": "免疫",
+        "middleClick": "[中鍵] 保持工具提示檢視",
+        "tokenSize": "畫布上使用的指示物尺寸",
+        "previewTokenHelp": "左鍵放置，右鍵取消"
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "DAGGERHEART": {
+    "CONFIG": {
+      "AdversaryTrait": {
+        "relentless": {
+          "name": "無情",
+          "description": "具有無情的敵人只要有足夠行動指示物，就能在一次 GM 行動中啟用最多 X 次。",
+          "tip": "如果你想要敵手能在一次 GM 行動中啟用超過一次，無情行動會很有用。這通常最適合速度極快或特別危險的敵人，或很可能單獨與隊伍交戰的敵手。"
+        },
+        "slow": {
+          "name": "遲緩",
+          "description": "具有遲緩的敵人需要花費 X 個行動指示物才能啟用。",
+          "tip": "如果你想要某個敵手在敘事上比其他人更慢才行動，遲緩行動會很有用，例如黏滑生物或巨大的食人魔。當該生物一旦行動就非常強大，但需要消耗大量行動指示物時，這通常最有效。"
+        },
+        "minion": {
+          "name": "嘍囉",
+          "description": "PC 每對此敵手造成 X 傷害，也會使其攻擊距離內額外一個嘍囉標記 1 HP。",
+          "tip": "當你想把大量小型敵人放進戰場，同時知道隊伍能輕易掃過他們時，嘍囉行動會很有用。此行動代表如果 PC 命中一個嘍囉並造成足夠傷害，他們也會命中距離內若干其他嘍囉。因此，通常最好讓嘍囉包圍 PC；在 PC 能攻擊他們前，場面會顯得壓迫且危險。如果你想營造 PC 以一次攻擊擲骰掃倒一波敵人的電影感，嘍囉就是很好的工具。"
+        }
+      },
+      "AdversaryType": {
+        "bruiser": {
+          "label": "鬥士",
+          "description": "堅韌且攻擊強大的敵手。"
+        },
+        "horde": {
+          "label": "集群",
+          "description": "集群代表一群協同行動的敵人。"
+        },
+        "leader": {
+          "label": "領袖",
+          "description": "會指揮並召喚其他敵手的敵手。"
+        },
+        "minion": {
+          "label": "嘍囉",
+          "description": "容易被解決、但數量一多就危險的基本敵人。"
+        },
+        "ranged": {
+          "label": "射手",
+          "description": "從遠處攻擊的敵手。"
+        },
+        "skulk": {
+          "label": "潛伏者",
+          "description": "會機動行動並利用機會伏擊對手的敵手。"
+        },
+        "social": {
+          "label": "社交",
+          "description": "主要作為人際威脅或挑戰的敵手。"
+        },
+        "solo": {
+          "label": "獨行者",
+          "description": "設計用來挑戰整支隊伍。"
+        },
+        "standard": {
+          "label": "標準",
+          "description": "常規敵手。"
+        },
+        "support": {
+          "label": "支援者",
+          "description": "會強化盟友及/或干擾對手的敵人。"
+        }
+      },
+      "AdversaryTypeCost": {
+        "minion": "每一組數量等同隊伍規模的嘍囉。",
+        "support": "每個社交或支援者敵手。",
+        "standard": "每個集群、射手、潛伏者或標準敵手。",
+        "leader": "每個領袖敵手。",
+        "bruiser": "每個鬥士敵手。",
+        "solo": "每個獨行者敵手。"
+      },
+      "EnvironmentType": {
+        "exploration": {
+          "label": "探索",
+          "description": ""
+        },
+        "social": {
+          "label": "社交",
+          "description": ""
+        },
+        "traversal": {
+          "label": "涉險",
+          "description": ""
+        },
+        "event": {
+          "label": "事件",
+          "description": ""
+        }
+      }
+    }
+  }
+}

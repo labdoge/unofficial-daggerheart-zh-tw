@@ -1,0 +1,549 @@
+{
+  "label": "荒野型態",
+  "entries": {
+    "ItBVeCl2u5uetgy7": {
+      "name": "水棲掠食者",
+      "effects": {
+        "7OTbmhQNtKhRAl59": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "QQtQ77tos8ijTHag": {
+      "name": "致命猛禽",
+      "description": "<p>你可以隨意飛行，並在你的動作中移動至多遙遠距離。當你從至少靠近距離外沿直線移動到一個目標的近接距離內，並在同一動作中對該目標進行攻擊時，你可以重擲所有結果低於你熟練的傷害骰。</p>"
+    },
+    "wT4xbF99I55yjKZV": {
+      "name": "史詩水棲野獸",
+      "effects": {
+        "zYUexUr2e3k4kzhw": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "mqP6z4Wg4K3oDAom": {
+      "name": "傳奇野獸",
+      "effects": {
+        "cL4kH57pf2nGIxaK": {
+          "name": "荒野型態轉化",
+          "description": "<p>選擇一個位階 1 荒野型態選項，並變成該生物更巨大、更強大的版本。當你處於此形態時，你保留原形態的所有屬性與特性，並獲得下列加值：</p><ul><li>傷害擲骰獲得 +6 加值</li><li>此形態使用的屬性獲得 +1 加值</li><li>閃避獲得 +2 加值</li></ul>"
+        }
+      }
+    },
+    "rRUtgcUjimlpPhnn": {
+      "name": "傳奇混種",
+      "effects": {
+        "RbZKFWATkfLZm67j": {
+          "name": "荒野型態轉化",
+          "description": "<p>若要轉化為此生物，<strong>額外標記 1 點壓力</strong>。從位階 1–2 中選擇任意兩個荒野型態選項。從那些選項中總共選擇四項優勢與兩項特性。</p>"
+        }
+      }
+    },
+    "9QkZSeuEKgXtlpHc": {
+      "name": "巨步",
+      "description": "<p>你可以不需擲骰移動至多遙遠距離。由於你的體型，你可以無視崎嶇地形（由 GM 裁定）。</p>"
+    },
+    "kObobka52JdpWBSu": {
+      "name": "神話野獸",
+      "effects": {
+        "vhwbPQ2YT64qD1t1": {
+          "name": "荒野型態轉化",
+          "description": "<p>選擇一個位階 1 或位階 2 荒野型態選項，並變成該生物更巨大、更強大的版本。當你處於此形態時，你保留原形態的所有屬性與特性，並獲得下列加值：</p><ul><li>傷害擲骰獲得 +9 加值</li><li>此形態使用的屬性獲得 +2 加值</li><li>閃避獲得 +3 加值</li><li>你的傷害骰提高一個骰級（d6 變成 d8，d8 變成 d10，依此類推）</li></ul>"
+        }
+      }
+    },
+    "WAbxCf2An8qmxyJ1": {
+      "name": "神話混種",
+      "effects": {
+        "HutJQ9HGtr1Eoibp": {
+          "name": "荒野型態轉化",
+          "description": "<p>若要轉化為此生物，<strong>額外標記 2 點壓力</strong>。從位階 1–3 中選擇任意三個荒野型態選項。從那些選項中總共選擇五項優勢與三項特性。</p>"
+        }
+      }
+    },
+    "tGDdEH40wyOCsFmH": {
+      "name": "海洋主宰",
+      "description": "<p>你可以在水下呼吸並自然移動。當你對近接距離內的一個目標攻擊成功時，你可以使其暫時<em>被縛</em>。</p>",
+      "actions": {
+        "ge2koBRj4snhIzDA": {
+          "name": "使其被縛",
+          "description": "<p>當你對近接距離內的一個目標攻擊成功時，你可以使其暫時<em>被縛</em>。</p>"
+        }
+      },
+      "effects": {
+        "6GBczj8REkDmgX2Q": {
+          "name": "海洋主宰"
+        }
+      }
+    },
+    "33oFSZ1PwFqInHPe": {
+      "name": "撲擊掠食者",
+      "effects": {
+        "GSmW6nJ3kyIoEK2H": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "A4TVRY0D5r9EiVwA": {
+      "name": "潛行蛛形",
+      "effects": {
+        "YkZX2yc2X0QDFPBG": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "1XrZWGDttBAAUxR1": {
+      "name": "突襲蛇類",
+      "effects": {
+        "qGhLojWa5430zRd1": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "vEAQ4cfsoPmOv2Gg": {
+      "name": "不屈",
+      "description": "<p>當你將要標記護甲格時，擲一顆 <strong>d6</strong>。結果為 5 或更高時，不標記護甲格，並將嚴重程度降低一個門檻。</p>",
+      "actions": {
+        "hiGZCQpdTVqE5W4B": {
+          "name": "擲骰 d6",
+          "description": "<p>當你將要標記護甲格時，擲一顆 <strong>d6</strong>。結果為 5 或更高時，不標記護甲格，並將嚴重程度降低一個門檻。</p>"
+        }
+      }
+    },
+    "mZ4Wlqtss2FlNNvL": {
+      "name": "有翼野獸",
+      "effects": {
+        "Ln3atrxiqtPA0Wi6": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "8pUHJv3BYdjA4Qdf": {
+      "name": "裝甲哨衛",
+      "effects": {
+        "hd0uVl6ZZeyPJn9O": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "DfBXO8jTchwFG8dZ": {
+      "name": "摧毀",
+      "description": "<p><strong>消耗 1 點希望</strong>，沿直線移動至多遙遠距離，並對該直線近接距離內的所有目標進行攻擊。你攻擊成功的目標，使用你的熟練承受 <strong>d8+10</strong> 物理傷害，並暫時<em>脆弱</em>。</p>",
+      "actions": {
+        "5SXMT39vrZoK7GBM": {
+          "name": "攻擊",
+          "description": "<p><strong>消耗 1 點希望</strong>，沿直線移動至多遙遠距離，並對該直線近接距離內的所有目標進行攻擊。你攻擊成功的目標，使用你的熟練承受 d8+10 物理傷害，並暫時脆弱。</p>"
+        }
+      },
+      "effects": {
+        "FXdFgEgqVl5gIWJS": {
+          "name": "被摧毀"
+        }
+      }
+    },
+    "afbMt4Ld6nY3mw0N": {
+      "name": "巨型掠食者",
+      "effects": {
+        "TFzvHClwIAQUFxyP": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "iDmOtiHJJ80AIAVT": {
+      "name": "家庭夥伴",
+      "effects": {
+        "CzMAMg2q5gL15JrZ": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "qjwMzPn33aKZACkv": {
+      "name": "巨型巨獸",
+      "effects": {
+        "RR6ySJU5zaC7ws6A": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "qqzdFCxyYupWZK23": {
+      "name": "水棲斥候",
+      "effects": {
+        "TsXyfEOCk0ma5tp9": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "HJbQcKWcFZ9NoFxs": {
+      "name": "毀滅打擊",
+      "description": "<p>當你對近接距離內的一個目標造成致命傷時，你可以<strong>標記 1 點壓力</strong>，迫使其額外標記 1 HP。</p>",
+      "actions": {
+        "Il2C9zALU6a1gGrg": {
+          "name": "標記壓力",
+          "description": "<p>當你對近接距離內的一個目標造成致命傷時，你可以<strong>標記 1 點壓力</strong>，迫使其額外標記 1 HP。</p>"
+        }
+      }
+    },
+    "b4BMnTbJ3iPPidSb": {
+      "name": "巨型有翼野獸",
+      "effects": {
+        "qGSm1QpICpxRZxLn": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "zRLjqKx4Rn2TjivL": {
+      "name": "強健闊步者",
+      "effects": {
+        "IWg2cWUdvucUOLAL": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "jV6EuEacyQlHW4SN": {
+      "name": "神話空中獵手",
+      "effects": {
+        "hnKnaOaswWJdaYmf": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "94tvcC3D5Kp4lzuN": {
+      "name": "強大蜥蜴",
+      "effects": {
+        "d13EzuP8Co04Jk8K": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "CItO8yX6amQaqyk7": {
+      "name": "靈活食草獸",
+      "effects": {
+        "lIbJFb5XQ98Eaauu": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "m8BVTuJI1wCvzTcf": {
+      "name": "強力野獸",
+      "effects": {
+        "AZGTvqzFVHa4wS1a": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "Ky3rZD3sJMXYZOBC": {
+      "name": "咬合打擊",
+      "description": "<p>當你對近接距離內的一個目標攻擊成功時，你可以<strong>消耗 1 點希望</strong>，用顎咬住該對手，使其暫時<em>被縛</em>且<em>脆弱</em>。</p>",
+      "actions": {
+        "ib94yYJ1HA0dm0VC": {
+          "name": "消耗希望",
+          "description": "<p>當你對近接距離內的一個目標攻擊成功時，你可以<strong>消耗 1 點希望</strong>，用顎咬住該對手，使其暫時<em>被縛</em>且<em>脆弱</em>。</p>"
+        }
+      },
+      "effects": {
+        "y3EsJuInxE7juNXT": {
+          "name": "咬合打擊"
+        }
+      }
+    },
+    "5BABxRe2XVrYTj8N": {
+      "name": "可怖蜥蜴",
+      "effects": {
+        "qPtjZIkRVm68TGHN": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "YLisKYYhAGca50WM": {
+      "name": "群獵掠食者",
+      "effects": {
+        "amuFS9LlEnzZnaIN": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "ODudjX88Te4vDP57": {
+      "name": "無畏",
+      "description": "<p>你的所有傷害門檻獲得 +2 加值。</p>",
+      "effects": {
+        "wVoUVQJ2Ik7CiUuV": {
+          "name": "無畏",
+          "description": "<p>你的所有傷害門檻獲得 +2 加值。</p>"
+        }
+      }
+    },
+    "a9UoCwtrbgKk02mK": {
+      "name": "敏捷斥候",
+      "effects": {
+        "ehfx2SUKMiM6f5Pd": {
+          "name": "荒野型態轉化"
+        }
+      }
+    },
+    "StabkQ3BzWRZa8Tz": {
+      "name": "物理防禦",
+      "description": "<p>你的傷害門檻獲得 +3 加值。</p>",
+      "effects": {
+        "hs9vWE92QQQx15ET": {
+          "name": "物理防禦",
+          "description": "<p>你的傷害門檻獲得 +3 加值。</p>"
+        }
+      }
+    },
+    "0ey4kM9ssj2otHvb": {
+      "name": "撂倒",
+      "description": "<p><strong>標記 1 點壓力</strong>，移動到一個目標的近接距離內，並對其進行攻擊擲骰。成功時，你在本次攻擊的熟練獲得 +2 加值，且目標必須標記 1 點壓力。</p>",
+      "actions": {
+        "DKorr1QzvtBz7d9y": {
+          "name": "攻擊",
+          "description": "<p><strong>標記 1 點壓力</strong>，移動到一個目標的近接距離內，並對其進行攻擊擲骰。成功時，你在本次攻擊的熟練獲得 +2 加值，且目標必須標記 1 點壓力。</p>"
+        }
+      },
+      "effects": {
+        "hE6ciIusvKEtUQ8U": {
+          "name": "撂倒",
+          "description": "<p>你在本次攻擊的熟練獲得 +2 加值，且目標必須標記 1 點壓力。</p>"
+        }
+      }
+    },
+    "jYUBi7yLHap5ljpa": {
+      "name": "兇暴撕咬",
+      "description": "<p>當你對一個目標攻擊成功時，你可以<strong>消耗 1 點希望</strong>，使其暫時脆弱，並使你在本次攻擊的熟練獲得 +1 加值。</p>",
+      "actions": {
+        "Cc53vyYz5ggKdIbx": {
+          "name": "消耗希望",
+          "description": "<p>當你對一個目標攻擊成功時，你可以<strong>消耗 1 點希望</strong>，使其暫時脆弱，並使你在本次攻擊的熟練獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "MIAh9XNwDXGDktCm": {
+          "name": "被撕咬"
+        }
+      }
+    },
+    "A0lgd6eVEfX6oqSB": {
+      "name": "踐踏",
+      "description": "<p><strong>標記 1 點壓力</strong>，沿直線移動至多靠近距離，並對該直線近接距離內的所有目標進行攻擊。你攻擊成功的目標，使用你的熟練承受 <strong>d8+1</strong> 物理傷害，並暫時<em>脆弱</em>。</p>",
+      "actions": {
+        "YCOTIv9IVEKpumbJ": {
+          "name": "攻擊",
+          "description": "<p><strong>標記 1 點壓力</strong>，沿直線移動至多靠近距離，並對該直線近接距離內的所有目標進行攻擊。你攻擊成功的目標，使用你的熟練承受 d8+1 物理傷害，並暫時脆弱。</p>"
+        }
+      },
+      "effects": {
+        "LkekG4IngVW9rFjI": {
+          "name": "被踐踏"
+        }
+      }
+    },
+    "EVOJTskJYf4rpuga": {
+      "name": "載運者",
+      "description": "<p>你移動時可以帶著至多兩名自願的盟友一起移動。</p>"
+    },
+    "GhHsSHOa509cwCvr": {
+      "name": "飛快",
+      "description": "<p><strong>消耗 1 點希望</strong>，不需擲骰移動至多遙遠距離。</p>",
+      "actions": {
+        "pn5p2ocVvVPzDyAX": {
+          "name": "移動",
+          "description": "<p><strong>消耗 1 點希望</strong>，不需擲骰移動至多遙遠距離。</p>"
+        }
+      }
+    },
+    "ZYbdXaWVj2zdcmaK": {
+      "name": "厚皮",
+      "description": "<p>你的傷害門檻獲得 +2 加值。</p>",
+      "effects": {
+        "ZoUJy8EOm9mVXuAw": {
+          "name": "厚皮",
+          "description": "<p>你的傷害門檻獲得 +2 加值。</p>"
+        }
+      }
+    },
+    "cTlqpQZPy5TvdDAT": {
+      "name": "警告嘶鳴",
+      "description": "<p><strong>標記 1 點壓力</strong>，迫使近接距離內任意數量的目標後退到非常靠近距離。</p>",
+      "actions": {
+        "D9YmUP1aeiCzNxcC": {
+          "name": "標記壓力",
+          "description": "<p><strong>標記 1 點壓力</strong>，迫使近接距離內任意數量的目標後退到非常靠近距離。</p>"
+        }
+      }
+    },
+    "uW3853pViM9VAfHb": {
+      "name": "毒性打擊",
+      "description": "<p>對非常靠近距離內任意數量的目標進行攻擊。成功時，目標暫時中毒。中毒生物每次行動時承受 <strong>1d10</strong> 直接物理傷害。</p>",
+      "actions": {
+        "igRoXxgaTT9tBQS7": {
+          "name": "攻擊",
+          "description": "<p>對非常靠近距離內任意數量的目標進行攻擊。成功時，目標暫時中毒。中毒生物每次行動時承受 <strong>1d10</strong> 直接物理傷害。</p>"
+        }
+      },
+      "effects": {
+        "1iQPj96LqUNkRaxE": {
+          "name": "中毒",
+          "description": "<p>中毒生物每次行動時承受 <strong>1d10</strong> 直接物理傷害。</p>"
+        }
+      }
+    },
+    "FNKQlWQcArSorMPK": {
+      "name": "鳥瞰視野",
+      "description": "<p>你可以隨意飛行。每次休息一次，當你在空中時，你可以向 GM 詢問一個關於下方場景的問題，且不需要擲骰。角色第一次根據這項資訊進行擲骰時，該擲骰具有優勢。</p>",
+      "actions": {
+        "JRCE5826Yhh09aaI": {
+          "name": "詢問問題",
+          "description": "<p>每次休息一次，當你在空中時，你可以向 GM 詢問一個關於下方場景的問題，且不需要擲骰。角色第一次根據這項資訊進行擲骰時，該擲骰具有優勢。</p>"
+        }
+      }
+    },
+    "xVgmXhj2YgeqS1KK": {
+      "name": "中空骨骼",
+      "description": "<p>你的傷害門檻受到 −2 減值。</p>",
+      "effects": {
+        "RM8wHu5GIF6zfF7V": {
+          "name": "中空骨骼",
+          "description": "<p>你的傷害門檻受到 −2 減值。</p>"
+        }
+      }
+    },
+    "2KlTnfzO03vneVS8": {
+      "name": "毒性咬擊",
+      "description": "<p>當你對近接距離內的一個目標攻擊成功時，該目標暫時中毒。中毒生物每次行動時承受 <strong>1d10</strong> 直接物理傷害。</p>",
+      "actions": {
+        "eow90DYK6cUWOk7g": {
+          "name": "下毒",
+          "description": "<p>當你對近接距離內的一個目標攻擊成功時，該目標暫時中毒。中毒生物每次行動時承受 <strong>1d10</strong> 直接物理傷害。</p>"
+        }
+      },
+      "effects": {
+        "TTyAKKoUCoYXSMs4": {
+          "name": "中毒",
+          "description": "<p>中毒生物每次行動時承受 <strong>1d10</strong> 直接物理傷害。</p>"
+        }
+      }
+    },
+    "D73fS1iM4SZPFimu": {
+      "name": "結網者",
+      "description": "<p>你可以製造堅韌的蛛網材料，對冒險與戰鬥都有用。蛛網足以支撐一個生物。你可以對靠近距離內的一個目標進行靈巧擲骰，成功時使其暫時<em>被縛</em>。</p>",
+      "actions": {
+        "vRU6xutkp3VYxZ0i": {
+          "name": "使其被縛",
+          "description": "<p>你可以對靠近距離內的一個目標進行靈巧擲骰，成功時使其暫時<em>被縛</em>。</p>"
+        }
+      },
+      "effects": {
+        "cBJueH89gNvvDKfQ": {
+          "name": "結網者"
+        }
+      }
+    },
+    "d3q8lfeiEMyTjusT": {
+      "name": "群獵",
+      "description": "<p>當你對一名盟友在你前一刻剛行動並攻擊過的同一目標攻擊成功時，將一顆 <strong>d8</strong> 加入你的傷害擲骰。</p>"
+    },
+    "jp5KpPRBFBOIs46Q": {
+      "name": "砲彈",
+      "description": "<p><strong>標記 1 點壓力</strong>，讓一名盟友把你投擲或發射向一名敵手。若要這麼做，該盟友使用敏捷或力量（由其選擇）對靠近距離內的一個目標進行攻擊擲骰。成功時，該敵手使用投擲者的熟練承受 <strong>d12+2</strong> 物理傷害。你可以<strong>消耗 1 點希望</strong>，以第一個目標非常靠近距離內的另一名敵手為額外目標。第二個目標承受第一個目標所受傷害的一半。</p>",
+      "actions": {
+        "5Vxm8LyBHE1GYbsv": {
+          "name": "砲彈",
+          "description": "<p><strong>標記 1 點壓力</strong>，讓一名盟友把你投擲或發射向一名敵手。若要這麼做，該盟友使用敏捷或力量（由其選擇）對靠近距離內的一個目標進行攻擊擲骰。成功時，該敵手使用投擲者的熟練承受 <strong>d12+2</strong> 物理傷害。</p>"
+        },
+        "QCQzArBrajYi2D2I": {
+          "name": "消耗希望",
+          "description": "<p>你可以<strong>消耗 1 點希望</strong>，以第一個目標非常靠近距離內的另一名敵手為額外目標。第二個目標承受第一個目標所受傷害的一半。</p>"
+        }
+      }
+    },
+    "8upqfcZvi7b5hRLE": {
+      "name": "橫衝直撞",
+      "description": "<p>當你的傷害骰擲出 1 時，你可以擲一顆 d10，並將結果加入傷害擲骰。此外，在你進行攻擊擲骰前，你可以<strong>標記 1 點壓力</strong>，使你在該次攻擊的熟練獲得 +1 加值。</p>",
+      "actions": {
+        "N7IoOHpqcvcJNsJQ": {
+          "name": "標記壓力",
+          "description": "<p>在你進行攻擊擲骰前，你可以標記 1 點壓力，使你在該次攻擊的熟練獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "A7l4JEBC1FFQajsN": {
+          "name": "橫衝直撞",
+          "description": "<p>在你進行攻擊擲骰前，你可以標記 1 點壓力，使你在該次攻擊的熟練獲得 +1 加值。</p>"
+        }
+      }
+    },
+    "kQWWx9P3fCyGSVOI": {
+      "name": "水棲",
+      "description": "<p>你可以在水下呼吸並自然移動。</p>"
+    },
+    "nDQZdIF2epKlhauX": {
+      "name": "裝甲外殼",
+      "description": "<p>你硬化的外殼使你對物理傷害有抗性。此外，<strong>標記 1 個護甲格</strong>以縮入你的殼中。當你在殼中時，物理傷害降低等同於你護甲值的數值（在套用抗性後），但你若不離開此形態，就不能執行其他動作。</p>",
+      "actions": {
+        "15XSCpCAZ2JLspmN": {
+          "name": "縮入殼中",
+          "description": "<p><strong>標記 1 個護甲格</strong>以縮入你的殼中。當你在殼中時，物理傷害降低等同於你護甲值的數值（在套用抗性後），但你若不離開此形態，就不能執行其他動作。</p>"
+        }
+      },
+      "effects": {
+        "OY3lEB3vuDKNLzxv": {
+          "name": "縮入殼中",
+          "description": "<p>當你在殼中時，物理傷害降低等同於你護甲值的數值（在套用抗性後），但你若不離開此形態，就不能執行其他動作。</p>"
+        },
+        "XFmEC0kDQJNrGbtr": {
+          "name": "裝甲外殼",
+          "description": "<p>你硬化的外殼使你對物理傷害有抗性。</p>"
+        }
+      }
+    },
+    "a7Qvmm14nx9BCysA": {
+      "name": "難捉獵物",
+      "description": "<p>當對你進行的攻擊擲骰將要成功時，你可以<strong>標記 1 點壓力</strong>並擲一顆 <strong>d4</strong>。將結果加入你對抗本次攻擊的閃避。</p>",
+      "actions": {
+        "9lvrqQKTEB3NRwvM": {
+          "name": "標記壓力",
+          "description": "<p>當對你進行的攻擊擲骰將要成功時，你可以<strong>標記 1 點壓力</strong>並擲一顆 <strong>d4</strong>。將結果加入你對抗本次攻擊的閃避。</p>"
+        }
+      }
+    },
+    "8u0HkK3WgtU9lWYs": {
+      "name": "阻行打擊",
+      "description": "<p>當你對近接距離內的一個目標攻擊成功時，你可以<strong>標記 1 點壓力</strong>，使該目標暫時<em>脆弱</em>。</p>",
+      "actions": {
+        "p8DESOMGA6dLwEMz": {
+          "name": "標記壓力",
+          "description": "<p>當你對近接距離內的一個目標攻擊成功時，你可以<strong>標記 1 點壓力</strong>，使該目標暫時<em>脆弱</em>。</p>"
+        }
+      },
+      "effects": {
+        "2kKkV9zhfvqA2vlt": {
+          "name": "阻行打擊"
+        }
+      }
+    },
+    "QFg1hNCEoKVDd9Zo": {
+      "name": "易傷",
+      "description": "<p>當你承受重傷或更高傷害時，你脫離荒野型態。</p>"
+    },
+    "jhWSC5bNZyYUAA5Q": {
+      "name": "夥伴",
+      "description": "<p>當你幫助盟友時，你可以擲一顆 <strong>d8</strong> 作為你的優勢骰。</p>"
+    },
+    "xLS5YT1B6yeCiNTg": {
+      "name": "敏捷",
+      "description": "<p>你的移動無聲，且你可以<strong>消耗 1 點希望</strong>，不需擲骰移動至多遙遠距離。</p>",
+      "actions": {
+        "4yQ56hSL5LBkzrV6": {
+          "name": "消耗希望",
+          "description": "<p><strong>消耗 1 點希望</strong>，不需擲骰移動至多遙遠距離。</p>"
+        }
+      }
+    }
+  },
+  "folders": {
+    "Beastform Features": "荒野型態特性",
+    "Tier 1": "位階 1",
+    "Tier 2": "位階 2",
+    "Tier 3": "位階 3",
+    "Tier 4": "位階 4"
+  }
+}

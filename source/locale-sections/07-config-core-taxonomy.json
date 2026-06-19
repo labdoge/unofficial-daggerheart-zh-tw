@@ -1,0 +1,358 @@
+{
+  "DAGGERHEART": {
+    "CONFIG": {
+      "ActiveEffectDuration": {
+        "temporary": "暫時",
+        "act": "下個聚焦",
+        "scene": "下個場景",
+        "shortRest": "下次休息",
+        "longRest": "下次長休",
+        "session": "下個遊戲階段",
+        "custom": "自訂"
+      },
+      "ActionAutomationChoices": {
+        "never": "永不",
+        "showDialog": "只顯示對話框",
+        "always": "總是"
+      },
+      "BeastformType": {
+        "normal": "一般",
+        "evolved": "進化型",
+        "hybrid": "混合型"
+      },
+      "BPModifiers": {
+        "increaseDamage": {
+          "description": "如果你為所有敵手的傷害擲骰加入 +1d4（或固定 +2）（用來提高挑戰而不拉長戰鬥）",
+          "effect": {
+            "name": "增加傷害",
+            "description": "傷害增加 1d4"
+          }
+        },
+        "lessDifficult": {
+          "description": "如果戰鬥應該較不困難或較短。"
+        },
+        "lowerTier": {
+          "description": "如果你選擇較低位階的敵手。"
+        },
+        "manySolos": {
+          "description": "如果你使用 2 個或更多獨行者敵手。"
+        },
+        "moreDangerous": {
+          "description": "如果戰鬥應該更危險或持續更久"
+        },
+        "noToughies": {
+          "description": "如果你沒有包含任何鬥士、集群、領袖或獨行者"
+        }
+      },
+      "RangeInclusion": {
+        "withinRange": "距離內",
+        "outsideRange": "距離外"
+      },
+      "Condition": {
+        "deathMove": {
+          "name": "死亡行動",
+          "description": "角色即將進行死亡行動"
+        },
+        "dead": {
+          "name": "死亡",
+          "description": "角色已死亡"
+        },
+        "defeated": {
+          "name": "敗北",
+          "description": "此敵手已敗北。"
+        },
+        "hidden": {
+          "name": "隱匿",
+          "description": "處於隱匿時，攻擊不能直接以其為目標，且所有針對他的擲骰都具有劣勢。\n當隱匿生物移動或攻擊時，不再隱匿。不過，如果生物開始攻擊時處於隱匿，該擲骰具有優勢；隱匿狀態會在攻擊結算後才被清除。"
+        },
+        "restrained": {
+          "name": "被縛",
+          "description": "當效果使生物被縛，代表他們在此狀態清除前不能移動。\n他們仍可從目前位置採取行動。"
+        },
+        "unconscious": {
+          "name": "昏迷",
+          "description": "角色昏迷時不能移動或行動，也不能成為攻擊目標。"
+        },
+        "vulnerable": {
+          "name": "脆弱",
+          "description": "當生物處於脆弱時，所有以其為目標的擲骰都具有優勢。\n已處於脆弱的生物不能再次承受此狀態。",
+          "autoAppliedByLabel": "最大壓力"
+        }
+      },
+      "CountdownType": {
+        "actionRoll": "行動擲骰",
+        "characterAttack": "角色攻擊",
+        "characterSpotlight": "角色聚焦",
+        "custom": "自訂",
+        "fear": "恐懼",
+        "spotlight": "聚焦"
+      },
+      "DaggerheartDiceAnimationEvents": {
+        "critical": {
+          "name": "大成功"
+        },
+        "higher": {
+          "name": "最高擲骰"
+        }
+      },
+      "DamageType": {
+        "physical": {
+          "name": "物理",
+          "abbreviation": "物"
+        },
+        "magical": {
+          "name": "魔法",
+          "abbreviation": "魔"
+        },
+        "direct": {
+          "name": "直接傷害",
+          "short": "直接",
+          "abbreviation": "直"
+        }
+      },
+      "DeathMoves": {
+        "avoidDeath": {
+          "name": "迴避死亡",
+          "description": "你的角色迴避死亡並面對後果。他們暫時陷入昏迷，接著你與 GM 一起描述局勢如何惡化。昏迷時，你的角色不能移動或行動，也不能成為攻擊目標。當盟友清除其 1 點或以上已標記生命點，或隊伍完成長休時，角色才會恢復意識。角色陷入昏迷後，擲你的希望骰。若結果小於或等於角色等級，他們獲得一道傷痕：永久劃掉一個希望格，並與 GM 一起決定它持續的敘事影響，以及可能的恢復方式。如果你劃掉最後一個希望格，角色旅程結束。"
+        },
+        "riskItAll": {
+          "name": "孤注一擲",
+          "description": "擲你的雙相骰。若希望骰較高，你的角色站穩腳步，並清除等同希望骰數值的生命點或壓力（你可以依喜好將希望骰數值分配在生命點與壓力之間）。若恐懼骰較高，你的角色邁向死亡。若雙相骰結果相同，你的角色撐住並清除所有生命點與壓力。"
+        },
+        "blazeOfGlory": {
+          "name": "榮光就義",
+          "description": "你的角色擁抱死亡，以榮光就義收場。進行最後一次行動。此行動自動大成功（需 GM 同意），然後你涉險死亡帷幕。注意：當你的角色獲得榮光就義效果，任何雙相擲骰都會自動成為大成功。"
+        }
+      },
+      "DomainCardTypes": {
+        "ability": "能力",
+        "spell": "法術",
+        "grimoire": "魔典"
+      },
+      "fallAndCollision": {
+        "veryClose": {
+          "label": "非常靠近",
+          "chatTitle": "墜落傷害：非常靠近"
+        },
+        "close": {
+          "label": "靠近",
+          "chatTitle": "墜落傷害：靠近"
+        },
+        "far": {
+          "label": "遙遠",
+          "chatTitle": "墜落傷害：遙遠"
+        },
+        "collision": {
+          "label": "碰撞",
+          "chatTitle": "危險碰撞"
+        }
+      },
+      "FeatureForm": {
+        "label": "特性形式",
+        "passive": "被動",
+        "action": "行動",
+        "reaction": "反應"
+      },
+      "HealingType": {
+        "hitPoints": {
+          "name": "生命點",
+          "abbreviation": "HP",
+          "inChatRoll": "傷害"
+        },
+        "stress": {
+          "name": "壓力",
+          "abbreviation": "壓",
+          "inChatRoll": "壓力"
+        },
+        "hope": {
+          "name": "希望",
+          "abbreviation": "希",
+          "inChatRoll": "希望"
+        },
+        "armor": {
+          "name": "護甲格",
+          "abbreviation": "護",
+          "inChatRoll": "護甲格"
+        },
+        "fear": {
+          "name": "恐懼",
+          "abbreviation": "懼",
+          "inChatRoll": "恐懼"
+        }
+      },
+      "ItemResourceProgression": {
+        "increasing": "遞增",
+        "decreasing": "遞減"
+      },
+      "Range": {
+        "self": {
+          "name": "自身",
+          "description": "表示你自己。",
+          "short": "自身"
+        },
+        "melee": {
+          "name": "近接",
+          "description": "表示角色與目標在可碰觸距離內。PC 通常可碰觸距離自己幾英尺內的目標，但特別大型的 NPC 可能有更大的近接距離。",
+          "short": "近接"
+        },
+        "veryClose": {
+          "name": "非常靠近",
+          "description": "表示能看見目標細節的距離，必要時片刻內就能抵達。這通常約 5-10 英尺。在危險中，PC 通常可以在執行其他任何行動時順勢抵達非常靠靠近內的事物。戰鬥地圖上，位於一張遊戲卡最短邊長（約 2-3 英寸）內的任何事物通常可視為非常靠近。",
+          "short": "非常近"
+        },
+        "close": {
+          "name": "靠近",
+          "description": "表示能看見目標明顯細節的距離，例如房間另一側或鄰近市場攤位，通常約 10-30 英尺。在危險中，PC 通常可以在執行其他任何行動時順勢抵達靠靠近內的事物。戰鬥地圖上，位於標準筆或鉛筆長度（約 5-6 英寸）內的任何事物通常可視為靠近。",
+          "short": "近"
+        },
+        "far": {
+          "name": "遙遠",
+          "description": "表示能看見人物或物體外觀，但可能看不清細節的距離，例如小型戰場另一側或大型走廊盡頭。這通常約 30-100 英尺。在危險中，PC 可能必須進行敏捷擲骰才能安全抵達。戰鬥地圖上，位於標準紙張長度（約 10-11 英寸）內的任何事物通常可視為遙遠。",
+          "short": "遠"
+        },
+        "veryFar": {
+          "name": "非常遙遠",
+          "description": "表示能看見人物或物體輪廓，但可能看不清任何細節的距離，例如大型戰場另一側或長街盡頭，通常約 100-300 英尺。在危險中，PC 可能必須進行敏捷擲骰才能安全抵達。戰鬥地圖上，超過遙遙遠但仍在角色視線內的任何事物通常可視為非常遙遠。",
+          "short": "非常遠"
+        }
+      },
+      "RollTypes": {
+        "trait": {
+          "name": "屬性"
+        },
+        "attack": {
+          "name": "攻擊"
+        },
+        "spellcast": {
+          "name": "施法"
+        },
+        "diceSet": {
+          "name": "骰組"
+        }
+      },
+      "RuleChoice": {
+        "off": "關閉",
+        "offWithToggle": "關閉（可切換）",
+        "on": "開啟",
+        "onWithToggle": "開啟（可切換）"
+      },
+      "SceneRangeMeasurementTypes": {
+        "disable": "停用匕首心距離測量",
+        "default": "預設",
+        "custom": "自訂"
+      },
+      "SelectAction": {
+        "selectType": "選擇行動類型",
+        "selectAction": "行動選擇"
+      },
+      "TagTeamRollTypes": {
+        "trait": "屬性",
+        "ability": "能力",
+        "damageAbility": "傷害能力"
+      },
+      "TargetTypes": {
+        "any": "任意",
+        "friendly": "友方",
+        "hostile": "敵對",
+        "self": "自身",
+        "other": "其他"
+      },
+      "TemplateTypes": {
+        "circle": "圓形",
+        "cone": "錐形",
+        "emanation": "散發",
+        "inFront": "前方",
+        "rectangle": "矩形",
+        "line": "直線"
+      },
+      "TokenSize": {
+        "tiny": "微型",
+        "small": "小型",
+        "medium": "中型",
+        "large": "大型",
+        "huge": "巨型",
+        "gargantuan": "超巨型"
+      },
+      "Traits": {
+        "agility": {
+          "name": "敏捷",
+          "short": "敏",
+          "verb": {
+            "sprint": "疾奔",
+            "leap": "跳躍",
+            "maneuver": "機動"
+          }
+        },
+        "strength": {
+          "name": "力量",
+          "short": "力",
+          "verb": {
+            "lift": "舉起",
+            "smash": "粉碎",
+            "grapple": "擒抱"
+          }
+        },
+        "finesse": {
+          "name": "靈巧",
+          "short": "巧",
+          "verb": {
+            "control": "控制",
+            "hide": "潛藏",
+            "tinker": "修補"
+          }
+        },
+        "instinct": {
+          "name": "本能",
+          "short": "能",
+          "verb": {
+            "perceive": "察覺",
+            "sense": "感知",
+            "navigate": "導航"
+          }
+        },
+        "presence": {
+          "name": "風度",
+          "short": "風",
+          "verb": {
+            "charm": "魅惑",
+            "perform": "表演",
+            "deceive": "欺瞞"
+          }
+        },
+        "knowledge": {
+          "name": "知識",
+          "short": "知",
+          "verb": {
+            "recall": "回想",
+            "analyze": "分析",
+            "comprehend": "理解"
+          }
+        }
+      },
+      "Triggers": {
+        "postDamageReduction": {
+          "label": "傷害減免後"
+        },
+        "preDamageReduction": {
+          "label": "傷害減免前"
+        },
+        "dualityRoll": {
+          "label": "雙相擲骰"
+        },
+        "fearRoll": {
+          "label": "恐懼擲骰"
+        },
+        "triggerTexts": {
+          "strangePatternsContentTitle": "符合 {nr} 次。",
+          "strangePatternsContentSubTitle": "將希望與壓力增加到總計 {nr}。",
+          "strangePatternsActionExplanation": "左鍵增加，右鍵減少",
+          "ferocityContent": "花費 2 希望，獲得 {bonus} 閃避加值，直到下一次針對你的攻擊結束後？",
+          "ferocityEffectDescription": "你的閃避增加 {bonus}。此加值持續到下一次針對你的攻擊結束後。"
+        },
+        "triggerType": "觸發器類型",
+        "triggeringActorType": "觸發角色資料類型",
+        "triggerError": "{trigger} 觸發器在 {actor} 上失敗。它可能設定錯誤。"
+      }
+    }
+  }
+}

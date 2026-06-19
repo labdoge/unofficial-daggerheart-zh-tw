@@ -1,0 +1,58 @@
+{
+  "Item": {
+    "name": "name",
+    "description": "system.description",
+    "actions": {
+      "path": "system.actions",
+      "converter": "dhObjectTranslations"
+    },
+    "attackName": "system.attack.name",
+    "effects": {
+      "path": "effects",
+      "converter": "dhArrayTranslations"
+    }
+  },
+  "Actor": {
+    "name": "name",
+    "description": "system.description",
+    "motivesAndTactics": "system.motivesAndTactics",
+    "impulses": "system.impulses",
+    "notes": "system.notes",
+    "attackName": "system.attack.name",
+    "experiences": {
+      "path": "system.experiences",
+      "converter": "dhObjectTranslations"
+    },
+    "potentialAdversaries": {
+      "path": "system.potentialAdversaries",
+      "converter": "dhObjectTranslations"
+    },
+    "items": {
+      "path": "items",
+      "converter": "dhItemTranslations"
+    },
+    "effects": {
+      "path": "effects",
+      "converter": "dhArrayTranslations"
+    },
+    "tokenName": {
+      "path": "prototypeToken.name",
+      "converter": "name"
+    }
+  },
+  "JournalEntry": {
+    "name": "name",
+    "pages": {
+      "path": "pages",
+      "converter": "pages"
+    }
+  },
+  "RollTable": {
+    "name": "name",
+    "description": "description",
+    "results": {
+      "path": "results",
+      "converter": "tableResults"
+    }
+  }
+}

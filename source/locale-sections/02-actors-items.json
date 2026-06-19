@@ -1,0 +1,421 @@
+{
+  "DAGGERHEART": {
+    "ACTORS": {
+      "Adversary": {
+        "FIELDS": {
+          "attack": {
+            "name": {
+              "label": "名稱"
+            },
+            "modifier": {
+              "label": "調整值"
+            },
+            "range": {
+              "label": "距離"
+            },
+            "damage": {
+              "value": {
+                "label": "傷害"
+              },
+              "type": {
+                "label": "傷害類型"
+              }
+            }
+          },
+          "damageThresholds": {
+            "major": {
+              "label": "重傷"
+            },
+            "severe": {
+              "label": "致命"
+            }
+          },
+          "description": {
+            "label": "描述"
+          },
+          "difficulty": {
+            "label": "難度"
+          },
+          "experiences": {
+            "element": {
+              "name": {
+                "label": "名稱"
+              },
+              "value": {
+                "label": "調整值"
+              }
+            }
+          },
+          "motivesAndTactics": {
+            "label": "動機與戰術"
+          },
+          "resources": {
+            "hitPoints": {
+              "value": {
+                "label": "目前"
+              },
+              "max": {
+                "label": "最大"
+              }
+            },
+            "stress": {
+              "value": {
+                "label": "目前"
+              },
+              "max": {
+                "label": "最大"
+              }
+            }
+          },
+          "tier": {
+            "label": "位階"
+          },
+          "type": {
+            "label": "類型"
+          }
+        },
+        "hordeDamage": "集群傷害",
+        "horderHp": "集群/HP",
+        "adversaryReactionRoll": {
+          "headerTitle": "敵手反應擲骰"
+        }
+      },
+      "Base": {
+        "CannotAddType": "無法將 {itemType} 物品加入 {actorType} 角色。"
+      },
+      "Character": {
+        "advantageSources": {
+          "label": "優勢來源",
+          "hint": "加入單字或短句，作為角色何時具有優勢的提醒與提示。"
+        },
+        "age": "年齡",
+        "backgroundQuestions": "背景",
+        "burden": {
+          "ignore": {
+            "label": "負重：忽略",
+            "hint": "忽略負重規則"
+          }
+        },
+        "companionFeatures": "夥伴特性",
+        "connections": "連結",
+        "contextMenu": {
+          "consume": "消耗物品",
+          "equip": "裝備",
+          "sendToChat": "傳送到聊天",
+          "toLoadout": "送至配置",
+          "toVault": "送至寶庫",
+          "unequip": "卸下",
+          "useItem": "使用物品"
+        },
+        "defaultHopeDice": "預設希望骰",
+        "defaultFearDice": "預設恐懼骰",
+        "defaultAdvantageDice": "預設優勢骰",
+        "defaultDisadvantageDice": "預設劣勢骰",
+        "disadvantageSources": {
+          "label": "劣勢來源",
+          "hint": "加入單字或短句，作為角色何時具有劣勢的提醒與提示。"
+        },
+        "faith": "信念",
+        "levelUp": "可升級",
+        "maxEvasionBonus": "閃避上限增加",
+        "maxHPBonus": "HP 上限增加",
+        "pronouns": "代名詞",
+        "roll": {
+          "guaranteedCritical": {
+            "label": "必定大成功",
+            "hint": "設為 1 時總是擲出大成功"
+          }
+        },
+        "story": {
+          "backgroundTitle": "背景",
+          "characteristics": "特徵",
+          "connectionsTitle": "連結"
+        },
+        "experienceDataRemoveConfirmation": {
+          "title": "移除經歷資料",
+          "text": "你即將移除的經歷有升級資料與它連結（可能是因為你啟用了升級自動化設定）。移除它也會移除這些自動化資料。要繼續嗎？"
+        },
+        "manualMulticlass": {
+          "title": "兼職",
+          "text": "要將此職業加入為你的兼職嗎？"
+        },
+        "manualMulticlassSubclass": {
+          "title": "兼職副職業",
+          "text": "要將此副職業加入為你的兼職副職業嗎？"
+        },
+        "cannotRemoveCoreExperience": "你正在使用升級自動化。你不能移除規則進程賦予的經歷。",
+        "companionLevelup": {
+          "confirmTitle": "夥伴升級",
+          "confirmText": "要現在讓你的夥伴 {name} 提升 {levelChange} 級嗎？（之後也可以手動處理）"
+        },
+        "viewLevelups": "查看升級",
+        "resetCharacter": "重設角色",
+        "viewParty": "查看隊伍",
+        "InvalidOldCharacterImportTitle": "舊角色匯入",
+        "InvalidOldCharacterImportText": "系統版本 1.1 之前匯出的角色資料無法產生完整角色。要繼續嗎？",
+        "cancelBeastform": "取消荒野型態",
+        "resetCharacterConfirmationTitle": "重設角色",
+        "resetCharacterConfirmationContent": "這會重設所有角色資料，但保留名稱與肖像。確定嗎？"
+      },
+      "Companion": {
+        "FIELDS": {
+          "attack": {
+            "name": {
+              "label": "攻擊名稱"
+            }
+          },
+          "evasion": {
+            "value": {
+              "label": "閃避"
+            }
+          },
+          "partner": {
+            "label": "搭檔"
+          },
+          "resources": {
+            "stress": {
+              "value": {
+                "label": "壓力"
+              },
+              "currentStress": {
+                "label": "目前壓力"
+              },
+              "maxStress": {
+                "label": "最大壓力"
+              }
+            }
+          }
+        },
+        "noPartner": "未選擇搭檔"
+      },
+      "Environment": {
+        "FIELDS": {
+          "description": {
+            "label": "描述"
+          },
+          "difficulty": {
+            "label": "難度"
+          },
+          "impulses": {
+            "label": "趨向"
+          },
+          "tier": {
+            "label": "位階"
+          },
+          "type": {
+            "label": "類型"
+          }
+        },
+        "newAdversary": "新增敵手"
+      },
+      "NPC": {
+        "FIELDS": {
+          "motives": {
+            "label": "動機"
+          }
+        }
+      },
+      "Party": {
+        "Subtitle": {
+          "character": "{community} {ancestry} | {subclass} {class}",
+          "companion": "{partner} 的夥伴"
+        },
+        "RemoveConfirmation": {
+          "title": "移除成員 {name}",
+          "text": "確定要從隊伍中移除 {name} 嗎？"
+        },
+        "Thresholds": {
+          "minor": "輕",
+          "major": "重",
+          "severe": "致"
+        },
+        "triggerRestContent": "這會開啟對話框，讓玩家執行休整行動。確定嗎？"
+      }
+    },
+    "ITEMS": {
+      "FIELDS": {
+        "attribution": {
+          "source": {
+            "label": "來源"
+          },
+          "page": {
+            "label": "頁碼"
+          },
+          "artist": {
+            "label": "繪者"
+          }
+        },
+        "resource": {
+          "amount": {
+            "label": "數量"
+          },
+          "dieFaces": {
+            "label": "骰面數"
+          },
+          "icon": {
+            "label": "圖示"
+          },
+          "max": {
+            "label": "最大"
+          },
+          "progression": {
+            "label": "推進方式"
+          },
+          "recovery": {
+            "label": "恢復"
+          },
+          "type": {
+            "label": "類型"
+          },
+          "value": {
+            "label": "值"
+          }
+        },
+        "identifier": {
+          "label": "識別碼"
+        }
+      },
+      "Ancestry": {
+        "primaryFeature": "主要特性",
+        "secondaryFeature": "次要特性",
+        "featuresLabel": "族裔特性"
+      },
+      "Armor": {
+        "baseScore": "基礎數值",
+        "baseThresholds": {
+          "base": "基礎門檻",
+          "major": "重傷門檻",
+          "severe": "致命門檻"
+        }
+      },
+      "Beastform": {
+        "FIELDS": {
+          "beastformType": {
+            "label": "荒野型態類型"
+          },
+          "tier": {
+            "label": "位階"
+          },
+          "mainTrait": {
+            "label": "主要屬性"
+          },
+          "examples": {
+            "label": "範例"
+          },
+          "advantageOn": {
+            "label": "獲得優勢於"
+          },
+          "tokenImg": {
+            "label": "指示物圖像"
+          },
+          "tokenRingImg": {
+            "label": "主體材質"
+          },
+          "tokenSize": {
+            "placeholder": "使用角色尺寸",
+            "disabledPlaceholder": "由角色尺寸設定",
+            "height": {
+              "label": "高度"
+            },
+            "width": {
+              "label": "寬度"
+            },
+            "depth": {
+              "label": "深度"
+            },
+            "scale": {
+              "label": "指示物縮放"
+            }
+          },
+          "evolved": {
+            "maximumTier": {
+              "label": "最高位階"
+            },
+            "mainTraitBonus": {
+              "label": "主要屬性加值"
+            }
+          },
+          "hybrid": {
+            "beastformOptions": {
+              "label": "荒野型態數量"
+            },
+            "advantages": {
+              "label": "優勢數量"
+            },
+            "features": {
+              "label": "特性數量"
+            }
+          }
+        },
+        "attackName": "野獸攻擊",
+        "beastformEffect": "荒野型態變形",
+        "dialogTitle": "選擇荒野型態",
+        "tokenTitle": "荒野型態指示物",
+        "transform": "變形",
+        "evolve": "進化",
+        "evolvedFeatureTitle": "進化型",
+        "evolvedDrag": "將型態拖放到這裡以進化。",
+        "hybridize": "混合",
+        "hybridizeFeatureTitle": "混合特性",
+        "hybridizeDrag": "將型態拖放到這裡以混合。",
+        "mainTrait": "主要屬性",
+        "traitBonus": "屬性加值",
+        "evolvedTokenHint": "進化型荒野型態的指示物會以你進化的型態為基礎",
+        "evolvedImagePlaceholder": "將使用被選來進化的型態圖像"
+      },
+      "Class": {
+        "startingEvasionScore": "初始閃避值",
+        "startingHitPoints": "初始生命點",
+        "classItems": "職業物品",
+        "hopeFeatureLabel": "{class} 的希望特性",
+        "hopeFeatures": "希望特性",
+        "classFeature": "職業特性",
+        "classFeatures": "職業特性",
+        "guide": {
+          "suggestedEquipment": "建議裝備",
+          "suggestedPrimaryWeaponTitle": "主武器",
+          "suggestedSecondaryWeaponTitle": "副武器",
+          "suggestedArmorTitle": "護甲",
+          "inventory": {
+            "thenChoose": "之後在以下選擇",
+            "andEither": "並且可選"
+          }
+        }
+      },
+      "Community": {
+        "featuresLabel": "出身特性"
+      },
+      "Consumable": {
+        "consumeOnUse": "使用時消耗"
+      },
+      "DomainCard": {
+        "type": "類型",
+        "recallCost": "召回花費",
+        "vaultActive": "在寶庫中啟用",
+        "loadoutIgnore": "忽略配置限制",
+        "domainTouched": "觸及領域",
+        "foundationTitle": "基礎",
+        "specializationTitle": "專精",
+        "masteryTitle": "大師"
+      },
+      "Subclass": {
+        "spellcastingTrait": "施法屬性",
+        "spellcastTrait": "施法屬性",
+        "foundationFeatures": "基礎特性",
+        "specializationFeature": "專精特性",
+        "masteryFeature": "大師特性"
+      },
+      "Weapon": {
+        "weaponType": "武器類型",
+        "primaryWeapon": {
+          "full": "主武器",
+          "short": "主"
+        },
+        "secondaryWeapon": {
+          "full": "副武器",
+          "short": "副"
+        }
+      }
+    }
+  }
+}

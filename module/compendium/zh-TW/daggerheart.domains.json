@@ -1,0 +1,2767 @@
+{
+  "label": "領域",
+  "entries": {
+    "l5D9kq901JDESaXw": {
+      "name": "赤膊上陣",
+      "description": "<p class=\"Body-Foundation\">當你選擇不裝備護甲時，你的基礎護甲值為 3 + 你的力量，並使用以下數值作為你的基礎傷害門檻：</p><ul><li class=\"vertical-card-list-found\"><p><em><strong>位階 1:</strong></em> 9/19</p></li><li class=\"vertical-card-list-found\"><p><em><strong>位階 2:</strong></em> 11/24</p></li><li class=\"vertical-card-list-found\"><p><em><strong>位階 3:</strong></em> 13/31</p></li><li class=\"vertical-card-list-found\"><p><em><strong>位階 4:</strong></em> 15/38</p></li></ul>",
+      "effects": {
+        "FCsgz7Tdsw6QUzBs": {
+          "name": "赤膊上陣",
+          "description": "<p>你的基礎護甲值為 3 + 你的力量。</p>"
+        }
+      }
+    },
+    "aQz8jKkCd8M9aKMA": {
+      "name": "身軀猛擊",
+      "description": "<p class=\"Body-Foundation\">你在戰鬥中運用整個身體的力量。當你使用距離為近接的武器攻擊成功時，你的傷害擲骰獲得等同於你力量的加值。</p>",
+      "effects": {
+        "8uOMyEczlY2OrKau": {
+          "name": "身軀猛擊",
+          "description": "<p>當你使用距離為近接的武器攻擊成功時，你的傷害擲骰獲得等同於你力量的加值。</p>"
+        }
+      }
+    },
+    "z8FFPhDh2SdFkFfS": {
+      "name": "強力推擊",
+      "description": "<p class=\"Body-Foundation\">使用你的主武器對近接距離內一個目標進行攻擊。成功時，你造成傷害並將其擊退到靠近距離。希望成功時，將 <strong>d6</strong> 加到你的傷害擲骰上。</p><p class=\"Body-Foundation\">此外，你可以<strong>消耗 1 點希望</strong>，使其暫時<em>脆弱</em>。</p>",
+      "actions": {
+        "LT5173FgPoF81v7o": {
+          "name": "消耗希望",
+          "description": "<p class=\"Body-Foundation\">使用你的主武器對近接距離內一個目標進行攻擊。成功時，你造成傷害並將其擊退到靠近距離。希望成功時，將 <strong>d6</strong> 加到你的傷害擲骰上。</p><p>此外，你可以<strong>消耗 1 點希望</strong>，使其暫時<em>脆弱</em>。</p>"
+        }
+      },
+      "effects": {
+        "95oX6QYPySdyyh2v": {
+          "name": "被強力推擊"
+        }
+      }
+    },
+    "KOf6LLpMRNwjezDx": {
+      "name": "我是你的盾",
+      "description": "<p class=\"Body-Foundation\">當非常靠近距離內一名盟友即將承受傷害時，你可以<strong>標記 1 點壓力</strong>來擋在前方，使自己改為該攻擊的目標。當你承受此攻擊的傷害時，可以標記任意數量的護甲格。</p>",
+      "actions": {
+        "0rLdATV71dviB2MG": {
+          "name": "標記壓力",
+          "description": "<p class=\"Body-Foundation\">當非常靠近距離內一名盟友即將承受傷害時，你可以<strong>標記 1 點壓力</strong>來擋在前方，使自己改為該攻擊的目標。當你承受此攻擊的傷害時，可以標記任意數量的護甲格。</p>"
+        }
+      }
+    },
+    "Y08dLFuPXsgeRrHi": {
+      "name": "士兵羈絆",
+      "description": "<p class=\"Body-Foundation\">每次長休一次，當你稱讚某人，或詢問他們擅長的事情時，你們雙方都可以獲得 3 點希望。</p>",
+      "actions": {
+        "7Tcn3wYxEIGEfbJ5": {
+          "name": "獲得 3 點希望",
+          "description": "<p class=\"Body-Foundation\">每次長休一次，當你稱讚某人，或詢問他們擅長的事情時，你們雙方都可以獲得 3 點希望。</p>"
+        }
+      }
+    },
+    "Zp2S2EnLS5Iv3XuT": {
+      "name": "調整現實",
+      "description": "<p class=\"Body-Foundation\">在你或一名自願盟友進行任意擲骰後，你可以<strong>消耗 5 點希望</strong>，將該擲骰的數值結果改為你選擇的結果。該結果必須在骰子可能擲出的範圍內合理成立。</p>",
+      "actions": {
+        "3Aiqds9jVXdlWmfm": {
+          "name": "消耗希望",
+          "description": "<p>在你或一名自願盟友進行任意擲骰後，你可以<strong>消耗 5 點希望</strong>，將該擲骰的數值結果改為你選擇的結果。該結果必須在骰子可能擲出的範圍內合理成立。</p>"
+        }
+      }
+    },
+    "5PvMQKCjrgSxzstn": {
+      "name": "奧秘觸痕",
+      "description": "<p class=\"Body-Foundation\">當你配置中有 4 張或更多領域卡來自奧秘領域時，獲得以下好處：</p><ul><li class=\"vertical-card-list-found\"><p>你的施法擲骰獲得 +1 加值。</p></li><li class=\"vertical-card-list-found\"><p>每次休息一次，你可以交換你的希望骰與恐懼骰結果。</p></li></ul>",
+      "actions": {
+        "hBh4Lt0Bdd9CtJY7": {
+          "name": "交換雙相結果",
+          "description": "<p>每次休息一次，你可以交換你的希望骰與恐懼骰結果。</p>"
+        }
+      },
+      "effects": {
+        "vTW98Xha0HP8ITrs": {
+          "name": "奧秘觸痕",
+          "description": "<p>當你配置中有 4 張或更多領域卡來自奧秘領域時，獲得以下好處：</p><ul><li class=\"vertical-card-list-found\"><p>你的施法擲骰獲得 +1 加值。</p></li><li class=\"vertical-card-list-found\"><p>每次休息一次，你可以交換你的希望骰與恐懼骰結果。</p></li></ul>"
+        }
+      }
+    },
+    "JzSvxy9Mu3RJp1jV": {
+      "name": "奧術反射",
+      "description": "<p class=\"Body-Foundation\">當你即將承受魔法傷害時，可以<strong>消耗任意數量的希望</strong>，並擲出等量的 <strong>d6</strong>。若其中任一顆擲出 6，該攻擊反射回施法者身上，改由其承受該傷害。</p>",
+      "actions": {
+        "45ywf6Juwz4mmn9j": {
+          "name": "反射回去",
+          "description": "<p class=\"Body-Foundation\">當你即將承受魔法傷害時，可以<strong>消耗任意數量的希望</strong>，並擲出等量的 <strong>d6</strong>。若其中任一顆擲出 6，該攻擊反射回施法者身上，改由其承受該傷害。</p>"
+        }
+      }
+    },
+    "cy8GjBPGc9w9RaGO": {
+      "name": "護甲匠",
+      "description": "<p class=\"Body-Foundation\">當你穿著護甲時，你的護甲值獲得 +1 加值。</p><p class=\"Body-Foundation\">休息期間，當你選擇修理護甲作為休整行動時，你的盟友也清除 1 個護甲格。</p>",
+      "actions": {
+        "Z864RtY6fR5Cnrx9": {
+          "name": "修理護甲",
+          "description": "<p class=\"Body-Foundation\">休息期間，當你選擇修理護甲作為休整行動時，你的盟友也清除 1 個護甲格。</p>"
+        }
+      },
+      "effects": {
+        "tJw2JIPcT9hEMRXg": {
+          "name": "護甲匠",
+          "description": "<p>當你穿著護甲時，你的護甲值獲得 +1 加值。</p>"
+        }
+      }
+    },
+    "YNOCNmZ96sCp9NEr": {
+      "name": "星界投射",
+      "description": "<p class=\"Body-Foundation\">每次長休一次，<strong>標記 1 點壓力</strong>，創造一個投射出的自身複本；它可以出現在任何你曾去過的地方。</p><p class=\"Body-Foundation\">你可以透過該投射如同自己身在其處般看見與聽見，並如同你在那裡般影響世界。調查該投射的生物能判斷其具有魔法來源。此效果持續到你下次休息，或直到你的投射承受任何傷害。</p>",
+      "actions": {
+        "jhEOXtmSiwm4AX1R": {
+          "name": "投射",
+          "description": "<p class=\"Body-Foundation\">每次長休一次，<strong>標記 1 點壓力</strong>，創造一個投射出的自身複本；它可以出現在任何你曾去過的地方。</p><p class=\"Body-Foundation\">你可以透過該投射如同自己身在其處般看見與聽見，並如同你在那裡般影響世界。調查該投射的生物能判斷其具有魔法來源。此效果持續到你下次休息，或直到你的投射承受任何傷害。</p>"
+        }
+      }
+    },
+    "AIbHfryMA2Rvs1ut": {
+      "name": "放逐",
+      "description": "<p><p class=\"Body-Foundation\">對靠近距離內一個目標進行一次 <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>施法擲骰</strong></tooltip>。成功時，擲出數量等同於你施法屬性的 <strong>d20</strong>。目標必須進行一次<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"reaction-roll\" nexus=\"daggerheart\">反應擲骰</tooltip>，其<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"difficulty\" nexus=\"daggerheart\">難度</tooltip>等同於你的最高結果。成功時，目標必須標記 1 點<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\">壓力</tooltip>，但不會被放逐。每次休息一次，失敗時，目標會被逐出此界域。</p><p class=\"Body-Foundation\">當 PC 恐懼擲骰時，該難度受到 −1 懲罰，且目標再進行一次反應擲骰。成功時，目標從放逐中返回。</p></p>",
+      "actions": {
+        "pgBalKb5NeRFQ9rt": {
+          "name": "施法擲骰",
+          "description": "<p class=\"Body-Foundation\">對靠近距離內一個目標進行一次<strong>施法擲骰</strong>。成功時，擲出數量等同於你施法屬性的 <strong>d20</strong>。目標必須進行一次反應擲骰，其難度等同於你的最高結果。成功時，目標必須標記 1 點壓力，但不會被放逐。每次休息一次，失敗時，目標會被逐出此界域。</p><p class=\"Body-Foundation\">當 PC 恐懼擲骰時，該難度受到 −1 懲罰，且目標再進行一次反應擲骰。成功時，目標從放逐中返回。</p>"
+        }
+      }
+    },
+    "Ef1JsUG50LIoKx2F": {
+      "name": "戰吼",
+      "description": "<p class=\"Body-Foundation\">每次長休一次，當你衝向危險時，可以發出振奮呼喊來鼓舞盟友。所有能聽見你的盟友各自清除 1 點壓力並獲得 1 點希望。此外，你的盟友在攻擊擲骰上具有優勢，直到你或一名盟友恐懼失敗為止。</p>",
+      "actions": {
+        "jakoB9n8KSgvYVZv": {
+          "name": "清除壓力並獲得希望",
+          "description": "<p class=\"Body-Foundation\">每次長休一次，當你衝向危險時，可以發出振奮呼喊來鼓舞盟友。所有能聽見你的盟友各自清除 1 點壓力並獲得 1 點希望。此外，你的盟友在攻擊擲骰上具有優勢，直到你或一名盟友恐懼失敗為止。</p>"
+        }
+      },
+      "effects": {
+        "s7ma4TNgAvt0ZgEW": {
+          "name": "戰吼",
+          "description": "<p>你的攻擊擲骰具有優勢，直到你或一名盟友恐懼失敗為止。</p>"
+        }
+      }
+    },
+    "P0ezScyQ5t8ruByf": {
+      "name": "戰鬥怪物",
+      "description": "<p class=\"Body-Foundation\">當你對敵手攻擊成功時，可以<strong>標記 4 點壓力</strong>，迫使目標標記等同於你目前已標記 HP 數量的 HP，而非擲骰造成傷害。</p>",
+      "actions": {
+        "lekCIrTCQ2FhwGd1": {
+          "name": "標記 4 點壓力",
+          "description": "<p class=\"Body-Foundation\">當你對敵手攻擊成功時，可以<strong>標記 4 點壓力</strong>，迫使目標標記等同於你目前已標記 HP 數量的 HP，而非擲骰造成傷害。</p>"
+        }
+      }
+    },
+    "NeEOghgfyDUBTwBG": {
+      "name": "久經沙場",
+      "description": "<p class=\"Body-Foundation\">每次長休一次，當你原本要進行死亡行動時，可以<strong>消耗 1 點希望</strong>，改為清除 1 HP。</p>",
+      "actions": {
+        "iucXKML1P8Q7nmcp": {
+          "name": "消耗希望",
+          "description": "<p class=\"Body-Foundation\">每次長休一次，當你原本要進行死亡行動時，可以<strong>消耗 1 點希望</strong>，改為清除 1 HP。</p>"
+        }
+      }
+    },
+    "Gb5bqpFSBiuBxUix": {
+      "name": "利刃觸痕",
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">當你配置中有 4 張或更多領域卡來自利刃領域時，獲得以下好處：</p><ul><li class=\"vertical-card-list-found\"><p>你的攻擊擲骰獲得 +2 加值。</p></li><li class=\"vertical-card-list-found\"><p>你的致命傷害門檻獲得 +4 加值。</p></li></ul>",
+      "effects": {
+        "fBpLkCWGsB8MbymR": {
+          "name": "利刃觸痕"
+        }
+      }
+    },
+    "Qu0iA4s3Xov10Erd": {
+      "name": "閃現脫離",
+      "description": "<p><p class=\"Body-Foundation\">進行一次 <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>施法擲骰</strong></tooltip><strong> (12)</strong>。成功時，<strong>消耗 1 點</strong><tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\"><strong>希望</strong></tooltip>，傳送到你能看見且位於<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">遙遠</tooltip>距離內的另一點。若有自願生物位於<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"very-close\" nexus=\"daggerheart\">非常靠近</tooltip>距離內，每帶上一個生物，都要<strong>額外消耗 1 點希望</strong>。</p></p>",
+      "actions": {
+        "LsAdmSinOiNr9jH8": {
+          "name": "傳送",
+          "description": "<p>進行一次 <strong>施法擲骰 (12)</strong>。成功時，<strong>消耗 1 點希望</strong>，傳送到你能看見且位於遙遠距離內的另一點。若有自願生物位於非常靠近距離內，每帶上一個生物，都要<strong>額外消耗 1 點希望</strong>。</p>"
+        }
+      }
+    },
+    "tdsL00yTSLNgZWs6": {
+      "name": "大膽風采",
+      "description": "<p class=\"Body-Foundation\">當你進行風度擲骰時，可以<strong>消耗 1 點希望</strong>，將你的力量加到該擲骰上。</p><p class=\"Body-Foundation\">此外，每次休息一次，當你即將獲得一個狀態時，可以描述你的大膽風采如何在局勢中幫助你，並避免獲得該狀態。</p>",
+      "actions": {
+        "GYXo5c2OYS3v1UBA": {
+          "name": "消耗希望",
+          "description": "<p class=\"Body-Foundation\">當你進行風度擲骰時，可以<strong>消耗 1 點希望</strong>，將你的力量加到該擲骰上。</p>"
+        },
+        "OdRTXMOXhZFiZHES": {
+          "name": "避免狀態",
+          "description": "<p>此外，每次休息一次，當你即將獲得一個狀態時，可以描述你的大膽風采如何在局勢中幫助你，並避免獲得該狀態。</p>"
+        }
+      },
+      "effects": {
+        "2XEYhuAcRGTtqvED": {
+          "name": "大膽風采",
+          "description": "<p class=\"Body-Foundation\">將你的力量加到風度擲骰上。</p>"
+        }
+      }
+    },
+    "BNevJyGk7hmN7XOY": {
+      "name": "光矢信標",
+      "description": "<p class=\"Body-Foundation\">對遙遠距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，<strong>消耗 1 點希望</strong>，向其發射一道閃耀光矢，使用你的熟練造成 <strong>d8+2</strong> 魔法傷害。目標暫時脆弱，並明亮發光，直到此狀態被清除。</p>",
+      "actions": {
+        "zrGLlwmpuUIBrSXy": {
+          "name": "施放",
+          "description": "<p>對遙遠距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，<strong>消耗 1 點希望</strong>，向其發射一道閃耀光矢，使用你的熟練造成 <strong>d8+2</strong> 魔法傷害。目標暫時脆弱，並明亮發光，直到此狀態被清除。</p>"
+        }
+      },
+      "effects": {
+        "veZpnhnF8NRRhKG4": {
+          "name": "脆弱",
+          "description": "<p>目標暫時脆弱，並明亮發光，直到此狀態被清除。</p>"
+        }
+      }
+    },
+    "ON5bvnoQBy0SYc9Y": {
+      "name": "骸骨觸痕",
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">當你配置中有 4 張或更多領域卡來自骸骨領域時，獲得以下好處：</p><ul><li class=\"vertical-card-list-found\"><p>敏捷獲得 +1 加值。</p></li><li class=\"vertical-card-list-found\"><p>每次休息一次，你可以<strong>消耗 3 點希望</strong>，使一次原本對你成功的攻擊改為失敗。</p></li></ul>",
+      "actions": {
+        "pRSiIoh4Bzk5I9ej": {
+          "name": "消耗希望",
+          "description": "<p>每次休息一次，你可以<strong>消耗 3 點希望</strong>，使一次原本對你成功的攻擊改為失敗。</p>"
+        }
+      },
+      "effects": {
+        "P6hYkkI64FqIcMoP": {
+          "name": "骸骨觸痕",
+          "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">敏捷獲得 +1 加值。</p>"
+        }
+      }
+    },
+    "YtZzYBtR0yLPPA93": {
+      "name": "阿瓦之書",
+      "description": "<p class=\"Card-Feature\"><em><strong>強能推擊：</strong></em>對近接距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，該目標被擊退到遙遠距離，並使用你的熟練承受 <strong>d10+2</strong> 魔法傷害。</p><p class=\"Card-Feature\"><em><strong>塔瓦護甲：</strong></em><strong>消耗 1 點希望</strong>，使你能觸碰的一個目標護甲值獲得 +1 加值，直到其下次休息，或直到你再次施放塔瓦護甲。</p><p class=\"Card-Feature\"><em><strong>冰刺：</strong></em>進行一次 <strong>施法擲骰 (12)</strong>，在遙遠距離內召喚一根大型冰刺。若你將其作為武器使用，改為以目標難度進行該施法擲骰。成功時，使用你的熟練造成 <strong>d6</strong> 物理傷害。</p>",
+      "actions": {
+        "jX4wg2HR2xkdtbIU": {
+          "name": "強能推擊",
+          "description": "<p></p><p class=\"Card-Feature\">對近接距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，該目標被擊退到遙遠距離，並使用你的熟練承受 <strong>d10+2</strong> 魔法傷害。</p>"
+        },
+        "4N7ViDYt9Na3zwzi": {
+          "name": "塔瓦護甲",
+          "description": "<p class=\"Card-Feature\"><strong>消耗 1 點希望</strong>，使你能觸碰的一個目標護甲值獲得 +1 加值，直到其下次休息，或直到你再次施放塔瓦護甲。</p>"
+        },
+        "XU1joyIDFZrQiToF": {
+          "name": "冰刺",
+          "description": "<p>進行一次 <strong>施法擲骰 (12)</strong>，在遙遠距離內召喚一根大型冰刺。若你將其作為武器使用，改為以目標難度進行該施法擲骰。成功時，使用你的熟練造成 <strong>d6</strong> 物理傷害。</p>"
+        },
+        "enit3ZkPp0nY5lN1": {
+          "name": "冰刺（攻擊）",
+          "description": "<p>進行一次 <strong>施法擲骰 (12)</strong>，在遙遠距離內召喚一根大型冰刺。若你將其作為武器使用，改為以目標難度進行該施法擲骰。成功時，使用你的熟練造成 <strong>d6</strong> 物理傷害。</p>"
+        }
+      },
+      "effects": {
+        "ptYT10JZ2WJHvFMd": {
+          "name": "塔瓦護甲",
+          "description": "<p>護甲值獲得 +1 加值，直到下次休息，或直到施法者再次施放塔瓦護甲。</p>"
+        }
+      }
+    },
+    "oVs2MSC6Uf5GbgEG": {
+      "name": "艾克索塔之書",
+      "description": "<p class=\"Card-Feature\"><em><strong>駁斥：</strong></em>你可以中斷正在發生的魔法效果。使用你的施法屬性進行一次反應擲骰。每次休息一次，成功時，該效果停止且所有後果都被避免。</p><p class=\"Card-Feature\"><em><strong>創造構裝：</strong></em><strong>消耗 1 點希望</strong>，選擇你周遭一組物體，並用它們創造一個聽從基本命令的活動構裝。進行一次 <strong>施法擲骰</strong>，命令其採取行動。必要時，它共用你的閃避與屬性，且其攻擊造成 <strong>2d10+3</strong> 物理傷害。你同一時間只能維持一個構裝，且它承受任何數量的傷害時都會散架。</p>",
+      "actions": {
+        "6eioK8CoAPfObBP2": {
+          "name": "駁斥",
+          "description": "<p class=\"Card-Feature\">你可以中斷正在發生的魔法效果。使用你的施法屬性進行一次反應擲骰。每次休息一次，成功時，該效果停止且所有後果都被避免。</p>"
+        },
+        "6JWhxevxbL0sOcbv": {
+          "name": "創造構裝",
+          "description": "<p class=\"Card-Feature\"><strong>消耗 1 點希望</strong>，選擇你周遭一組物體，並用它們創造一個聽從基本命令的活動構裝。</p>"
+        },
+        "MGVKJ8wVac1v8eJv": {
+          "name": "構裝（採取行動）",
+          "description": "<p class=\"Card-Feature\">進行一次 <strong>施法擲骰</strong>，命令構裝採取行動。必要時，它共用你的閃避與屬性，且其攻擊造成 <strong>2d10+3</strong> 物理傷害。你同一時間只能維持一個構裝，且它承受任何數量的傷害時都會散架。</p>"
+        }
+      }
+    },
+    "R0LNheiZycZlZzV3": {
+      "name": "格林之書",
+      "description": "<p class=\"Card-Feature\"><em><strong>奧術偏斜：</strong></em>每次長休一次，<strong>消耗 1 點希望</strong>，取消一次以你或非常靠近距離內一名盟友為目標的攻擊傷害。</p><p class=\"Card-Feature\"><em><strong>時間鎖：</strong></em>指定遙遠距離內一個物體。直到你下次休息前，該物體會精確停在原處的時間與空間中。若有生物試圖移動它，對該生物進行一次 <strong>施法擲骰</strong> 以維持此法術。</p><p><em><strong>火焰牆：</strong></em>進行一次 <strong>施法擲骰 (15)</strong>。成功時，在遙遠距離內兩點之間創造一道暫時的魔法火焰牆。路徑上的所有生物都必須選擇站在哪一側，之後任何穿過火牆的事物都會承受 <strong>4d10+3</strong> 魔法傷害。</p>",
+      "actions": {
+        "2pyqgdVZDCUQPYaj": {
+          "name": "奧術偏斜",
+          "description": "<p class=\"Card-Feature\">每次長休一次，<strong>消耗 1 點希望</strong>，取消一次以你或非常靠近距離內一名盟友為目標的攻擊傷害。</p>"
+        },
+        "0vUkyQiGHTFS3Api": {
+          "name": "時間鎖",
+          "description": "<p class=\"Card-Feature\">指定遙遠距離內一個物體。直到你下次休息前，該物體會精確停在原處的時間與空間中。若有生物試圖移動它，對該生物進行一次 <strong>施法擲骰</strong> 以維持此法術。</p>"
+        },
+        "K26kfjmTEH9zPMMO": {
+          "name": "火焰牆",
+          "description": "<p class=\"Card-Feature\">進行一次 <strong>施法擲骰 (15)</strong>。成功時，在遙遠距離內兩點之間創造一道暫時的魔法火焰牆。路徑上的所有生物都必須選擇站在哪一側，之後任何穿過火牆的事物都會承受 <strong>4d10+3</strong> 魔法傷害。</p>"
+        }
+      }
+    },
+    "gFMx08ogQ8hS2Obi": {
+      "name": "霍梅特之書",
+      "description": "<p class=\"Card-Feature\"><em><strong>穿越：</strong></em>進行一次 <strong>施法擲骰 (13)</strong>。每次休息一次，成功時，你與所有觸碰你的生物可以穿過靠近距離內的一面牆或一扇門。所有人抵達另一側後，效果結束。</p><p class=\"Card-Feature\"><em><strong>位面之門：</strong></em>進行一次 <strong>施法擲骰 (14)</strong>。每次長休一次，成功時，開啟一道通往你曾到訪過的另一個維度或存在位面中某個地點的門戶。此門戶持續到你下次休息。</p>",
+      "actions": {
+        "4cKqwH2jWsYylzI7": {
+          "name": "穿越",
+          "description": "<p>進行一次 <strong>施法擲骰 (13)</strong>。每次休息一次，成功時，你與所有觸碰你的生物可以穿過靠近距離內的一面牆或一扇門。所有人抵達另一側後，效果結束。</p>"
+        },
+        "RTUxVXUyRM6mNwUX": {
+          "name": "位面之門",
+          "description": "<p class=\"Card-Feature\">進行一次 <strong>施法擲骰 (14)</strong>。每次長休一次，成功時，開啟一道通往你曾到訪過的另一個維度或存在位面中某個地點的門戶。此門戶持續到你下次休息。</p>"
+        }
+      }
+    },
+    "df4iRqQzRntrF6Qw": {
+      "name": "伊利亞特之書",
+      "description": "<p class=\"Card-Feature\"><em><strong>沉睡：</strong></em>對非常靠近距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，目標<em>沉睡</em>，直到其承受傷害，或 GM 在其回合消耗 1 點<strong>恐懼</strong>來清除此狀態。</p><p class=\"Card-Feature\"><em><strong>奧術彈幕：</strong></em>每次休息一次，<strong>消耗任意數量的希望</strong>並射出魔法投射物，擊中靠近距離內你選擇的一個目標。擲出等同於已消耗希望數量的 <strong>d6</strong>，並對目標造成等量魔法傷害。</p><p class=\"Card-Feature\"><em><strong>心靈感應：</strong></em><strong>消耗 1 點希望</strong>，與你能看見的一個目標開啟心靈溝通管道。此連結持續到你下次休息，或直到你再次施放心靈感應。</p>",
+      "actions": {
+        "gd4zjBV1UvXhgAid": {
+          "name": "沉睡",
+          "description": "<p></p><p class=\"Card-Feature\"><em><strong>沉睡：</strong></em>對非常靠近距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，目標<em>沉睡</em>，直到其承受傷害，或 GM 在其回合消耗 1 點<strong>恐懼</strong>來清除此狀態。</p>"
+        },
+        "tOHoeUFjdPw2TGrw": {
+          "name": "奧術彈幕",
+          "description": "<p class=\"Card-Feature\">每次休息一次，<strong>消耗任意數量的希望</strong>並射出魔法投射物，擊中靠近距離內你選擇的一個目標。擲出等同於已消耗希望數量的 <strong>d6</strong>，並對目標造成等量魔法傷害。</p>"
+        },
+        "Ya1vttriJRLbuyhk": {
+          "name": "心靈感應",
+          "description": "<p class=\"Card-Feature\"><strong>消耗 1 點希望</strong>，與你能看見的一個目標開啟心靈溝通管道。此連結持續到你下次休息，或直到你再次施放心靈感應。</p>"
+        }
+      },
+      "effects": {
+        "gfZTHSgwYSDKsePW": {
+          "name": "沉睡",
+          "description": "<p>沉睡，直到其承受傷害，或 GM 在其回合消耗 1 點恐懼來清除此狀態。</p>"
+        },
+        "zAEaETYSOE2fmcyB": {
+          "name": "心靈感應",
+          "description": "<p>持續到你下次休息，或直到施法者再次施放心靈感應。</p>"
+        }
+      }
+    },
+    "cWRFHJdxEZ0M1dAg": {
+      "name": "科瓦克斯之書",
+      "description": "<p class=\"Card-Feature\"><em><strong>浮空術：</strong></em>進行一次 <strong>施法擲骰</strong>，暫時將一個你能看見的目標抬升到空中，並使其在原本位置的靠近距離內移動。</p><p class=\"Card-Feature\"><em><strong>撤言：</strong></em><strong>消耗 1 點希望</strong>，迫使近接距離內一個目標進行一次反應擲骰 (15)。失敗時，他們忘記你們對話的最後一分鐘。</p><p class=\"Card-Feature\"><em><strong>符文法陣：</strong></em><strong>標記 1 點壓力</strong>，在你站立的地面上創造一個暫時的魔法法陣。所有位於近接距離內，或進入近接距離的敵手，都承受 <strong>2d12+4</strong> 魔法傷害，並被擊退到非常靠近距離。</p>",
+      "actions": {
+        "fgBLkAtuv9okxUd4": {
+          "name": "浮空術",
+          "description": "<p class=\"Card-Feature\">進行一次 <strong>施法擲骰</strong>，暫時將一個你能看見的目標抬升到空中，並使其在原本位置的靠近距離內移動。</p>"
+        },
+        "m4y7KXhjVNT30wUT": {
+          "name": "撤言",
+          "description": "<p class=\"Card-Feature\"><strong>消耗 1 點希望</strong>，迫使近接距離內一個目標進行一次反應擲骰 (15)。失敗時，他們忘記你們對話的最後一分鐘。</p>"
+        },
+        "fb2HYD9J759nHKhV": {
+          "name": "符文法陣",
+          "description": "<p class=\"Card-Feature\"><strong>標記 1 點壓力</strong>，在你站立的地面上創造一個暫時的魔法法陣。所有位於近接距離內，或進入近接距離的敵手，都承受 <strong>2d12+4</strong> 魔法傷害，並被擊退到非常靠近距離。</p>"
+        }
+      }
+    },
+    "WtwSWXTRZa7QVvmo": {
+      "name": "諾萊之書",
+      "description": "<p class=\"Card-Feature\"><em><strong>秘法繫索：</strong></em>對遙遠距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，目標暫時<em>被縛</em>且必須標記 1 點壓力。若你指定一個飛行生物，此法術會使其落地並暫時<em>被縛</em>。</p><p class=\"Card-Feature\"><em><strong>火球：</strong></em>對非常遙遠距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，向其投擲一顆火球，並在命中時爆炸。該目標與其非常靠近距離內所有生物都必須進行反應擲骰 (13)。失敗的目標使用你的熟練承受 <strong>d20+5</strong> 魔法傷害。成功的目標承受一半傷害。</p>",
+      "actions": {
+        "ywBVT5mbDKr485Jg": {
+          "name": "秘法繫索",
+          "description": "<p class=\"Card-Feature\">對遙遠距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，目標暫時<em>被縛</em>且必須標記 1 點壓力。若你指定一個飛行生物，此法術會使其落地並暫時<em>被縛</em>。</p>"
+        },
+        "GI2VkIcGDOjFRxpT": {
+          "name": "火球：施放",
+          "description": "<p class=\"Card-Feature\">對非常遙遠距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，向其投擲一顆火球，並在命中時爆炸。</p>"
+        },
+        "HJ749c2a8WTjkSHY": {
+          "name": "火球：爆炸",
+          "description": "<p>該目標與其非常靠近距離內所有生物都必須進行反應擲骰 (13)。失敗的目標使用你的熟練承受 <strong>d20+5</strong> 魔法傷害。成功的目標承受一半傷害。</p>"
+        }
+      },
+      "effects": {
+        "iPnT02apql16Zhjf": {
+          "name": "秘法繫索"
+        }
+      }
+    },
+    "SZMNR3uGNinJcN4N": {
+      "name": "羅寧之書",
+      "description": "<p class=\"Card-Feature\"><em><strong>變形：</strong></em>進行一次 <strong>施法擲骰 (15)</strong>。成功時，變形成一個非活物，其大小不超過你正常體型的兩倍。你可以保持此形態直到承受傷害。</p><p class=\"Card-Feature\"><em><strong>永恆衰弱：</strong> </em>每次長休一次，對靠近距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，目標永久<em>脆弱</em>。他們無法以任何方式清除此狀態。</p>",
+      "actions": {
+        "etnR1OKzpLWrx2os": {
+          "name": "變形",
+          "description": "<p class=\"Card-Feature\">進行一次 <strong>施法擲骰 (15)</strong>。成功時，變形成一個非活物，其大小不超過你正常體型的兩倍。你可以保持此形態直到承受傷害。</p>"
+        },
+        "h7i4ZuDYuYLnjze6": {
+          "name": "永恆衰弱",
+          "description": "<p>每次長休一次，對靠近距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，目標永久<em>脆弱</em>。他們無法以任何方式清除此狀態。</p>"
+        }
+      },
+      "effects": {
+        "ntQfpTcXyEL76vCK": {
+          "name": "變形",
+          "description": "<p>你已變形成一個非活物，其大小不超過你正常體型的兩倍。你可以保持此形態直到承受傷害。</p>"
+        },
+        "y44r3c91m06WKSiq": {
+          "name": "永恆衰弱",
+          "description": "<p>永久<em>脆弱</em>。目標無法以任何方式清除此狀態。</p>"
+        }
+      }
+    },
+    "eq8VNqYMRHhF9xw9": {
+      "name": "西提爾之書",
+      "description": "<p class=\"Card-Feature\"><em><strong>調整外貌：</strong></em>你以魔法改變自己的外貌與衣著，以避免被認出。</p><p class=\"Card-Feature\"><em><strong>平行術：</strong></em><strong>消耗 2 點希望</strong>，對自己或靠近距離內一名盟友施放此法術。目標下次進行攻擊時，可以命中距離內另一個其攻擊擲骰也會成功的目標。你同一時間只能在一個生物身上維持此法術。</p><p class=\"Card-Feature\"><em><strong>幻象：</strong></em>進行一次 <strong>施法擲骰 (14)</strong>。成功時，在靠近距離內創造一個不比你更大的暫時視覺幻象；只要你看著它，它就會持續。直到觀察者進入近接距離前，它都經得起審視。</p>",
+      "actions": {
+        "cc1ahwawL16OEu2r": {
+          "name": "調整外貌",
+          "description": "<p class=\"Card-Feature\">你以魔法改變自己的外貌與衣著，以避免被認出。</p>"
+        },
+        "wBQkw3P4Esj6kOx2": {
+          "name": "平行術",
+          "description": "<p class=\"Card-Feature\"><strong>消耗 2 點希望</strong>，對自己或靠近距離內一名盟友施放此法術。目標下次進行攻擊時，可以命中距離內另一個其攻擊擲骰也會成功的目標。你同一時間只能在一個生物身上維持此法術。</p>"
+        },
+        "rsyxORrTH5oU2DkV": {
+          "name": "幻象",
+          "description": "<p class=\"Card-Feature\">進行一次 <strong>施法擲骰 (14)</strong>。成功時，在靠近距離內創造一個不比你更大的暫時視覺幻象；只要你看著它，它就會持續。直到觀察者進入近接距離前，它都經得起審視。</p>"
+        }
+      },
+      "effects": {
+        "klUaU5KeQCu7KCBI": {
+          "name": "平行術",
+          "description": "<p>你下次進行攻擊時，可以命中距離內另一個你的攻擊擲骰也會成功的目標。</p>"
+        },
+        "wnrHSvvB6pydTVcC": {
+          "name": "調整外貌",
+          "description": "<p>你以魔法改變自己的外貌與衣著，以避免被認出。</p>"
+        }
+      }
+    },
+    "1VXzwRbvbBj5bd5V": {
+      "name": "泰法之書",
+      "description": "<p class=\"Card-Feature\"><em><strong>野焰：</strong></em>對近接距離內最多三名敵手進行一次 <strong>施法擲骰</strong>。你成功命中的目標承受 <strong>2d6</strong> 魔法傷害，且隨著火焰從你手中爆發，必須標記 1 點壓力。</p><p class=\"Card-Feature\"><em><strong>魔法之手：</strong></em>你在遙遠距離內召喚一隻大小與力量都和你自己的手相同的魔法手。</p><p class=\"Card-Feature\"><em><strong>神秘迷霧：</strong></em>進行一次 <strong>施法擲骰 (13)</strong>，施放一團暫時厚霧，聚集在非常靠近距離內一個固定區域。這團霧會重度遮蔽該區域與其中的一切。</p><p></p>",
+      "actions": {
+        "E3AnyfI7LDL0z9tT": {
+          "name": "野焰",
+          "description": "<p class=\"Card-Feature\">對近接距離內最多三名敵手進行一次 <strong>施法擲骰</strong>。你成功命中的目標承受 <strong>2d6</strong> 魔法傷害，且隨著火焰從你手中爆發，必須標記 1 點壓力。</p>"
+        },
+        "MYZWoU0clYEcsYDb": {
+          "name": "魔法之手",
+          "description": "<p class=\"Card-Feature\">你在遙遠距離內召喚一隻大小與力量都和你自己的手相同的魔法手。</p>"
+        },
+        "WQ9XzpbtXl4SmVet": {
+          "name": "神秘迷霧",
+          "description": "<p class=\"Card-Feature\">進行一次 <strong>施法擲骰 (13)</strong>，施放一團暫時厚霧，聚集在非常靠近距離內一個固定區域。這團霧會重度遮蔽該區域與其中的一切。</p><p>@Template[type:emanation|range:vc]</p>"
+        }
+      }
+    },
+    "aknDDYtN7EObv94t": {
+      "name": "瓦格拉斯之書",
+      "description": "<p class=\"Card-Feature\"><em><strong>符文鎖：</strong></em>對你正在觸碰、且能關閉的物體（例如鎖、箱子或盒子）進行一次 <strong>施法擲骰 (15)</strong>。每次休息一次，成功時，你可以鎖住該物體，使其只能由你選擇的生物開啟。能使用魔法且花一小時研究此法術的人可以破解它。</p><p class=\"Card-Feature\"><em><strong>奧術門：</strong></em>當你的近接距離內沒有敵手時，進行一次 <strong>施法擲骰 (13)</strong>。成功時，<strong>消耗 1 點希望</strong>，創造一道傳送門，從你所在位置通往你能看見且位於遙遠距離內的一點。當一個生物穿過後，傳送門即關閉。</p><p class=\"Card-Feature\"><em><strong>揭示：</strong></em>進行一次 <strong>施法擲骰</strong>。若靠近距離內有任何魔法隱藏之物會被該擲骰成功影響，則它會被揭示。</p>",
+      "actions": {
+        "kfJZdT3F4SH1h1dc": {
+          "name": "符文鎖",
+          "description": "<p class=\"Card-Feature\">對你正在觸碰、且能關閉的物體（例如鎖、箱子或盒子）進行一次 <strong>施法擲骰 (15)</strong>。每次休息一次，成功時，你可以鎖住該物體，使其只能由你選擇的生物開啟。能使用魔法且花一小時研究此法術的人可以破解它。</p>"
+        },
+        "Da3zkKkOljZfu5Xb": {
+          "name": "奧術門",
+          "description": "<p class=\"Card-Feature\">當你的近接距離內沒有敵手時，進行一次 <strong>施法擲骰 (13)</strong>。成功時，<strong>消耗 1 點希望</strong>，創造一道傳送門，從你所在位置通往你能看見且位於遙遠距離內的一點。當一個生物穿過後，傳送門即關閉。</p>"
+        },
+        "VOOND5icbz1WxUUD": {
+          "name": "揭示",
+          "description": "<p class=\"Card-Feature\">進行一次 <strong>施法擲骰</strong>。若靠近距離內有任何魔法隱藏之物會被該擲骰成功影響，則它會被揭示。</p><p>@Template[type:emanation|range:c]</p>"
+        }
+      }
+    },
+    "VOIgm2j2Ijszwc5m": {
+      "name": "維歐拉之書",
+      "description": "<p class=\"Card-Feature\"><em><strong>記憶深潛：</strong></em>對遙遠距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，窺入目標心智並向 GM 詢問一個問題。GM 描述目標擁有且與答案相關的任何記憶。</p><p class=\"Card-Feature\"><em><strong>共享澄明：</strong> </em>每次長休一次，<strong>消耗 1 點希望</strong>並選擇兩個自願生物。當其中一方即將標記壓力時，他們可以在兩者之間選擇由誰標記。此法術持續到他們下次休息。</p>",
+      "actions": {
+        "gV6i6Nn6Qolc6PuF": {
+          "name": "記憶深潛",
+          "description": "<p class=\"Card-Feature\">對遙遠距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，窺入目標心智並向 GM 詢問一個問題。GM 描述目標擁有且與答案相關的任何記憶。</p>"
+        },
+        "djZ0hQamdwzvYeKc": {
+          "name": "共享澄明",
+          "description": "<p class=\"Card-Feature\">每次長休一次，<strong>消耗 1 點希望</strong>並選擇兩個自願生物。當其中一方即將標記壓力時，他們可以在兩者之間選擇由誰標記。此法術持續到他們下次休息。</p>"
+        }
+      },
+      "effects": {
+        "6PPapwuwgKy23oHg": {
+          "name": "共享澄明",
+          "description": "<p class=\"Card-Feature\">當其中一方即將標記壓力時，他們可以在兩者之間選擇由誰標記。此法術持續到他們下次休息。</p>"
+        }
+      }
+    },
+    "J1ovx2FpNDvPq1o6": {
+      "name": "亞羅之書",
+      "description": "<p><p class=\"Card-Feature\"><em><strong>時間干擾：</strong></em>進行一次 <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>施法擲骰</strong></tooltip><strong> (18)</strong>。成功時，除你以外，<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">遙遠</tooltip>距離內所有人的時間暫時減緩至停滯。當你下次進行以另一個生物為目標的<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"action-roll\" nexus=\"daggerheart\">行動擲骰</tooltip>時，時間恢復流動。</p><p class=\"Card-Feature\"><em><strong>魔法免疫：</strong></em><strong>消耗 5 點</strong><tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\"><strong>希望</strong></tooltip>，直到你下次休息前，免疫<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"magic-damage-type\" nexus=\"daggerheart\">魔法</tooltip>傷害。</p></p>",
+      "actions": {
+        "IxoglRervMx9YdVn": {
+          "name": "時間干擾",
+          "description": "<p class=\"Card-Feature\">進行一次 <strong>施法擲骰 (18)</strong>。成功時，除你以外，遙遠距離內所有人的時間暫時減緩至停滯。當你下次進行以另一個生物為目標的行動擲骰時，時間恢復流動。</p>"
+        },
+        "ZcQfbtGet0KQWjWS": {
+          "name": "魔法免疫",
+          "description": "<p class=\"Card-Feature\"><strong>消耗 5 點希望</strong>，直到你下次休息前，免疫魔法傷害。</p>"
+        }
+      },
+      "effects": {
+        "HWJYhSegVLeAa3dE": {
+          "name": "魔法免疫",
+          "description": "<p class=\"Card-Feature\">直到你下次休息前，免疫魔法傷害。</p>"
+        }
+      }
+    },
+    "VKAHS6eWz28ukcDs": {
+      "name": "借力彈射",
+      "description": "<p class=\"Body-Foundation\"><strong>標記 1 點壓力</strong>，借靠近距離內一名自願盟友的力量彈起，將自己拋向空中，並對遙遠距離內一個目標進行空中攻擊。你在該攻擊上具有優勢，將 <strong>d10</strong> 加到傷害擲骰上，並在目標近接距離內結束移動。</p>",
+      "actions": {
+        "EA3lGjFhJAX1xoT4": {
+          "name": "標記壓力",
+          "description": "<p class=\"Body-Foundation\"><strong>標記 1 點壓力</strong>，借靠近距離內一名自願盟友的力量彈起，將自己拋向空中，並對遙遠距離內一個目標進行空中攻擊。你在該攻擊上具有優勢，將 <strong>d10</strong> 加到傷害擲骰上，並在目標近接距離內結束移動。</p>"
+        }
+      }
+    },
+    "QXs4vssSqNGQu5b8": {
+      "name": "固守",
+      "description": "<p class=\"Body-Foundation\">當你標記護甲格以降低即將承受的傷害時，可以<strong>標記 1 點壓力</strong>來額外標記一個護甲格。</p>",
+      "effects": {
+        "xSjqLOHfi5lImDHS": {
+          "name": "固守",
+          "description": "<p class=\"Body-Foundation\">當你標記護甲格以降低即將承受的傷害時，可以<strong>標記 1 點壓力</strong>來額外標記一個護甲格。</p>"
+        }
+      }
+    },
+    "8UANBgSdhMZ0sqfO": {
+      "name": "破擊",
+      "description": "<p class=\"Body-Foundation\">當你攻擊成功時，可以<strong>標記 1 點壓力</strong>，使下一次對同一目標成功的攻擊造成額外 <strong>2d12</strong> 傷害。</p>",
+      "actions": {
+        "aL83OMkU7hSQRlOA": {
+          "name": "標記壓力",
+          "description": "<p class=\"Body-Foundation\">當你攻擊成功時，可以<strong>標記 1 點壓力</strong>，使下一次對同一目標成功的攻擊造成額外 <strong>2d12</strong> 傷害。</p>"
+        }
+      },
+      "effects": {
+        "ETIeXRAib3DFBHpX": {
+          "name": "破擊",
+          "description": "<p class=\"Body-Foundation\">下一次對此目標成功的攻擊造成額外 <strong>2d12</strong> 傷害。</p>"
+        }
+      }
+    },
+    "0kAVO6rordCfZqYP": {
+      "name": "連鎖閃電",
+      "description": "<p class=\"Body-Foundation\"><strong>標記 2 點壓力</strong>來進行一次 <strong>施法擲骰</strong>，向靠近距離內所有目標釋放閃電。你成功影響的目標必須進行反應擲骰，其難度等同於你的施法擲骰結果。失敗的目標承受 <strong>2d8+4</strong> 魔法傷害。尚未成為連鎖閃電目標、且位於前一個承受傷害目標靠近距離內的其他敵手，也必須進行該反應擲骰。失敗的目標承受 <strong>2d8+4</strong> 魔法傷害。此連鎖會持續到距離內沒有更多敵手為止。</p>",
+      "actions": {
+        "2jjOspoj5HGgUBmE": {
+          "name": "施放",
+          "description": "<p><strong>標記 2 點壓力</strong>來進行一次 <strong>施法擲骰</strong>，向靠近距離內所有目標釋放閃電。你成功影響的目標必須進行反應擲骰，其難度等同於你的施法擲骰結果。失敗的目標承受 <strong>2d8+4</strong> 魔法傷害。</p>"
+        },
+        "tRJNO3DVvVYwW3tt": {
+          "name": "連鎖傷害",
+          "description": "<p>尚未成為連鎖閃電目標、且位於前一個承受傷害目標靠近距離內的其他敵手，也必須進行該反應擲骰。失敗的目標承受 <strong>2d8+4</strong> 魔法傷害。此連鎖會持續到距離內沒有更多敵手為止。</p>"
+        }
+      }
+    },
+    "rnejRbUQsNGX1GMC": {
+      "name": "英雄鋒芒",
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">當你在攻擊上大成功時，可以<strong>消耗最多 3 點希望</strong>；每消耗 1 點希望，從以下選項選擇一項：</p><ul><li class=\"vertical-card-list\"><p>你清除 1 HP。</p></li><li class=\"vertical-card-list\"><p>你清除 1 個護甲格。</p></li><li class=\"vertical-card-list\">目標必須額外標記 1 HP。</li></ul><p class=\"Card-Feature\">你不能重複選擇同一選項。</p>",
+      "actions": {
+        "CbKKgf1TboGPZitf": {
+          "name": "清除 1 HP",
+          "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">當你在攻擊上大成功時，可以<strong>消耗最多 3 點希望</strong>；每消耗 1 點希望，從以下選項選擇一項：</p><ul class=\"\"><li class=\"vertical-card-list\"><p>你清除 1 HP。</p></li><li class=\"vertical-card-list\"><p>你清除 1 個護甲格。</p></li><li class=\"vertical-card-list\">目標必須額外標記 1 HP。</li></ul><p class=\"Card-Feature\">你不能重複選擇同一選項。</p>"
+        },
+        "hsI4QDa6Br52P2mc": {
+          "name": "清除 1 個護甲格"
+        },
+        "IqLoK4KHMpoTGQIM": {
+          "name": "造成 1 HP 傷害"
+        }
+      }
+    },
+    "R5GYUalYXLLFRlNl": {
+      "name": "鎖喉",
+      "description": "<p></p><p class=\"Body-Foundation\">當你位於一個體型約與你相同的生物背後時，可以<strong>標記 1 點壓力</strong>，將其拉入鎖喉，使其暫時<em>脆弱</em>。</p><p class=\"Body-Foundation\">當一個生物攻擊以此方式<em>脆弱</em>的目標時，造成額外 <strong>2d6</strong> 傷害。</p><p></p>",
+      "actions": {
+        "QCMkze8rU0VB1VYL": {
+          "name": "拉入鎖喉",
+          "description": "<p>當你位於一個體型約與你相同的生物背後時，可以<strong>標記 1 點壓力</strong>，將其拉入鎖喉，使其暫時<em>脆弱</em>。</p>"
+        },
+        "IwiUBldoDTUgT6mh": {
+          "name": "傷害",
+          "description": "<p>當一個生物攻擊以此方式<em>脆弱</em>的目標時，造成額外 <strong>2d6</strong> 傷害。</p>"
+        }
+      },
+      "effects": {
+        "yzGem7IfViJdAv1H": {
+          "name": "鎖喉",
+          "description": "<p>暫時脆弱。</p>"
+        }
+      }
+    },
+    "5EP2Lgf7ojfrc0Is": {
+      "name": "燼火擒握",
+      "description": "<p class=\"Body-Foundation\">對近接距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，目標瞬間燃起火焰，承受 <strong>1d20+3</strong> 魔法傷害，並暫時<em>著火</em>。</p><p class=\"Body-Foundation\">當一個生物在<em>著火</em>時行動，若其行動結束時仍然<em>著火</em>，必須承受額外 <strong>2d6</strong> 魔法傷害。</p>",
+      "actions": {
+        "9qebkHgxdWVFhIqd": {
+          "name": "施放",
+          "description": "<p>對近接距離內一個目標進行一次 <strong>施法擲骰</strong>。成功時，目標瞬間燃起火焰，承受 <strong>1d20+3</strong> 魔法傷害，並暫時<em>著火</em>。</p>"
+        },
+        "z9vUmnLXfskowwsc": {
+          "name": "著火：傷害",
+          "description": "<p>當一個生物在<em>著火</em>時行動，若其行動結束時仍然<em>著火</em>，必須承受額外 <strong>2d6</strong> 魔法傷害。</p>"
+        }
+      },
+      "effects": {
+        "HNKkaWi507whJuYN": {
+          "name": "著火",
+          "description": "<p>當一個生物在<em>著火</em>時行動，若其行動結束時仍然<em>著火</em>，必須承受額外 <strong>2d6</strong> 魔法傷害。</p>"
+        }
+      }
+    },
+    "Zhw7PtK8nMPlsOqD": {
+      "name": "匿蹤爆發",
+      "description": "<p class=\"Body-Foundation\">當你進行成功的 <strong>施法擲骰</strong>來施放另一個法術時，可以<strong>消耗 1 點希望</strong>進入<em>匿蹤</em>狀態。處於<em>匿蹤</em>狀態時，若敵手移動到通常能看見你的位置，而你保持不動，則你依然不會被看見。當你移入或移動於敵手視線內，或進行攻擊時，你不再處於<em>匿蹤</em>狀態。</p>",
+      "actions": {
+        "A12J0jyQrOaQoLf7": {
+          "name": "進入匿蹤"
+        }
+      },
+      "effects": {
+        "twCBqXytmRkMz0kV": {
+          "name": "匿蹤",
+          "description": "<p>處於<em>匿蹤</em>狀態時，若敵手移動到通常能看見你的位置，而你保持不動，則你依然不會被看見。當你移入或移動於敵手視線內，或進行攻擊時，你不再處於<em>匿蹤</em>狀態。</p>"
+        }
+      }
+    },
+    "7Pu83ABdMukTxu3e": {
+      "name": "典籍觸痕",
+      "description": "<p><p class=\"Body-Foundation\">當你<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">配置</tooltip>中有 4 張或更多領域卡來自典籍領域時，獲得以下好處：</p><ul class=\"\"><li class=\"vertical-card-list\">你可以<strong>標記 1 點</strong><tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\"><strong>壓力</strong></tooltip>，將你的<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"proficiency\" nexus=\"daggerheart\">熟練</tooltip>加到一次<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\">施法擲骰</tooltip>上。</li><li class=\"vertical-card-list\">每次休息一次，不支付召回花費，將此卡替換為你寶庫中的任意卡牌。</li></ul></p>",
+      "actions": {
+        "OV23p0uWuzmrQsZi": {
+          "name": "標記壓力",
+          "description": "<p>你可以<strong>標記 1 點壓力</strong>，將你的熟練加到一次施法擲骰上。</p>"
+        },
+        "TGOGkEzH3HluH6YK": {
+          "name": "替換卡牌",
+          "description": "<p>每次休息一次，不支付召回花費，將此卡替換為你寶庫中的任意卡牌。</p>"
+        }
+      },
+      "effects": {
+        "oWs00mBY3onxGjF9": {
+          "name": "典籍觸痕",
+          "description": "<p>將你的熟練加到一次施法擲骰上。</p>"
+        }
+      }
+    },
+    "R8NDiJXJWmC48WSr": {
+      "name": "迷惑靈光",
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">進行一次 <strong>施法擲骰 (14)</strong>。每次長休一次，成功時，你在身體外創造一層幻象，使他人難以判斷你確切所在位置。<strong>標記任意數量的壓力</strong>，創造等量的額外層數。當敵手對你進行攻擊時，擲出數量等同於目前啟用層數的 <strong>d6</strong>。若任一顆擲出 5 或更高，一層靈光被摧毀，且該攻擊失敗。若所有結果皆為 4 或更低，你承受傷害且此法術結束。</p>",
+      "actions": {
+        "L2hCs7xXO6sD4tUa": {
+          "name": "創造第一層",
+          "description": "<p>進行一次 <strong>施法擲骰 (14)</strong>。每次長休一次，成功時，你在身體外創造一層幻象，使他人難以判斷你確切所在位置。</p>"
+        },
+        "oB5tyd2a7bmcJJmm": {
+          "name": "創造額外層數",
+          "description": "<p>標記任意數量的壓力，創造等量的額外層數。</p>"
+        }
+      }
+    },
+    "rZPH0BY8Sznc9sFG": {
+      "name": "召喚蟲群",
+      "description": "<p class=\"Card-Feature\"><em><strong>特凱拉裝甲甲蟲：</strong></em><strong>標記 1 點壓力</strong>，召喚圍繞你的裝甲甲蟲。當你下次承受傷害時，將嚴重程度降低一個門檻。你可以<strong>消耗 1 點希望</strong>，在承受傷害後繼續維持甲蟲召喚。</p><p class=\"Card-Feature\"><em><strong>火螢：</strong></em>對靠近距離內所有敵手進行一次 <strong>施法擲骰</strong>。<strong>消耗 1 點希望</strong>，對你成功影響的目標造成 <strong>2d8+3</strong> 魔法傷害。</p>",
+      "actions": {
+        "qygTUSNldYNbP7vN": {
+          "name": "特凱拉裝甲甲蟲：壓力",
+          "description": "<p><em><strong>特凱拉裝甲甲蟲：</strong></em><strong>標記 1 點壓力</strong>，召喚圍繞你的裝甲甲蟲。當你下次承受傷害時，將嚴重程度降低一個門檻。</p>"
+        },
+        "533qzPIjcccpiMey": {
+          "name": "維持甲蟲",
+          "description": "<p>你可以<strong>消耗 1 點希望</strong>，在承受傷害後繼續維持甲蟲召喚。</p>"
+        },
+        "nugW0yPOG08pqBAT": {
+          "name": "火螢：施放",
+          "description": "<p><em><strong>火螢：</strong></em>對靠近距離內所有敵手進行一次 <strong>施法擲骰</strong>。<strong>消耗 1 點希望</strong>，對你成功影響的目標造成 <strong>2d8+3</strong> 魔法傷害。</p>"
+        }
+      },
+      "effects": {
+        "dImnF8ZT2rVybiIP": {
+          "name": "降低傷害"
+        }
+      }
+    },
+    "Jkp6cMDiHHaBZQRS": {
+      "name": "召喚坐騎",
+      "description": "<p class=\"Body-Foundation\"><strong>消耗任意數量的希望</strong>，召喚等量的魔法坐騎（例如馬、駱駝或象），供你與盟友騎乘，直到你下次長休或坐騎承受任何傷害。旅行時，坐騎使你的陸地速度加倍；處於危險時，坐騎允許你不需擲骰就移動到遙遠距離內。騎乘坐騎的生物攻擊擲骰受到 −2 懲罰，傷害擲骰獲得 +2 加值。</p>",
+      "actions": {
+        "xMIMyRto9jgYLN3S": {
+          "name": "召喚",
+          "description": "<p class=\"Body-Foundation\"><strong>消耗任意數量的希望</strong>，召喚等量的魔法坐騎（例如馬、駱駝或象），供你與盟友騎乘，直到你下次長休或坐騎承受任何傷害。旅行時，坐騎使你的陸地速度加倍；處於危險時，坐騎允許你不需擲骰就移動到遙遠距離內。騎乘坐騎的生物攻擊擲骰受到 −2 懲罰，傷害擲骰獲得 +2 加值。</p>"
+        }
+      },
+      "effects": {
+        "cNSlGBGPKKBNnlH8": {
+          "name": "騎乘",
+          "description": "<p>騎乘坐騎的生物攻擊擲骰受到 −2 懲罰，傷害擲骰獲得 +2 加值。</p>"
+        }
+      }
+    },
+    "3A7LZ1xmDEMGa165": {
+      "name": "模仿者",
+      "description": "<p class=\"Body-Foundation\">每次長休一次，此卡可以模仿另一名玩家配置中一張等級 8 或更低的領域卡特性。<strong>消耗等同於該卡等級一半的希望</strong>以獲得該特性。此效果持續到你下次休息，或直到對方將該卡放入其寶庫。</p>",
+      "actions": {
+        "RKEceNKiQirYwN45": {
+          "name": "模仿",
+          "description": "<p class=\"Body-Foundation\">每次長休一次，此卡可以模仿另一名玩家配置中一張等級 8 或更低的領域卡特性。<strong>消耗等同於該卡等級一半的希望</strong>以獲得該特性。此效果持續到你下次休息，或直到對方將該卡放入其寶庫。</p>"
+        }
+      }
+    },
+    "qJaSNTuDfbPVr8Lb": {
+      "name": "腐蝕投射物",
+      "description": "<p class=\"Body-Foundation\">對遙遠距離內一個目標進行<strong>施法擲骰</strong>。成功時，使用你的熟練造成 <strong>d6+4</strong> 魔法傷害。此外，你可以<strong>標記 2 點或更多壓力</strong>，使其永久處於<em>腐蝕</em>狀態。目標處於<em>腐蝕</em>狀態時，你每標記 2 點壓力，該目標的難度便承受 -1 懲罰。此狀態可以疊加。</p>",
+      "actions": {
+        "WqHLiHxP2enmJaHx": {
+          "name": "施放",
+          "description": "<p class=\"Body-Foundation\">對遙遠距離內一個目標進行<strong>施法擲骰</strong>。成功時，使用你的熟練造成 <strong>d6+4</strong> 魔法傷害。</p>"
+        },
+        "maf0whws7wgRnFsH": {
+          "name": "腐蝕",
+          "description": "<p>此外，你可以<strong>標記 2 點或更多壓力</strong>，使其永久處於<em>腐蝕</em>狀態。目標處於<em>腐蝕</em>狀態時，你每標記 2 點壓力，該目標的難度便承受 -1 懲罰。此狀態可以疊加。</p>"
+        }
+      },
+      "effects": {
+        "zB95bjSSdVlApQnR": {
+          "name": "腐蝕",
+          "description": "<p>目標處於腐蝕狀態時，你每標記 2 點壓力，該目標的難度便承受 -1 懲罰。此狀態可以疊加。</p>"
+        }
+      }
+    },
+    "6dhqo1kzGxejCjHa": {
+      "name": "反制法術",
+      "description": "<p></p><p class=\"Body-Foundation\">你可以使用施法屬性進行反應擲骰，打斷正在發生的魔法效果。成功時，該效果停止並避免所有後果，然後將此卡牌放入你的寶庫。</p>",
+      "actions": {
+        "SeOcGdKAc7egwg9H": {
+          "name": "打斷",
+          "description": "<p>你可以使用施法屬性進行反應擲骰，打斷正在發生的魔法效果。成功時，該效果停止並避免所有後果，然後將此卡牌放入你的寶庫。</p>"
+        }
+      }
+    },
+    "ABp9pUfBS69NomTD": {
+      "name": "大成功鼓舞",
+      "description": "<p class=\"Body-Foundation\">每次休息一次，當你在攻擊中大成功時，非常靠近距離內所有盟友可以清除 1 點壓力或獲得 1 點希望。</p>",
+      "actions": {
+        "kyPCNwzwrbb3LhWm": {
+          "name": "大成功",
+          "description": "<p></p><p class=\"Body-Foundation\">每次休息一次，當你在攻擊中大成功時，非常靠近距離內所有盟友可以清除 1 點壓力或獲得 1 點希望。</p><p></p>"
+        }
+      }
+    },
+    "bap1eCWryPNowbyo": {
+      "name": "殘酷精準",
+      "description": "<p class=\"Body-Foundation\">當你使用武器成功攻擊時，你的傷害擲骰獲得等同於你的靈巧或敏捷的加值。</p>",
+      "effects": {
+        "Ha7c4XgmN5zGMSHG": {
+          "name": "殘酷精準（靈巧）",
+          "description": "<p class=\"Body-Foundation\">當你使用武器成功攻擊時，你的傷害擲骰獲得等同於你的靈巧或敏捷的加值。</p>"
+        },
+        "t5D10AL2W9LMGsX4": {
+          "name": "殘酷精準（敏捷）",
+          "description": "<p class=\"Body-Foundation\">當你使用武器成功攻擊時，你的傷害擲骰獲得等同於你的靈巧或敏捷的加值。</p>"
+        }
+      }
+    },
+    "yL2qrSWmTwXVOySH": {
+      "name": "黑暗低語",
+      "description": "<p class=\"Body-Foundation\">你可以向任何曾與你有肢體接觸的人心中說話。你與對方建立通道後，對方也能在你的心中回話。此外，你可以<strong>標記 1 點壓力</strong>，對其進行<strong>施法擲骰</strong>。成功時，你可以向 GM 詢問下列一個問題並獲得答案：</p><ul><li class=\"vertical-card-list-found\">他們在哪裡？</li><li class=\"vertical-card-list-found\">他們在做什麼？</li><li class=\"vertical-card-list-found\">他們害怕什麼？</li><li class=\"vertical-card-list-found\">他們在世上最珍視什麼？</li></ul>",
+      "actions": {
+        "3F2zSCsdMMeztQye": {
+          "name": "詢問問題"
+        }
+      }
+    },
+    "xxZOXC4tiZQ6kg1e": {
+      "name": "致命專注",
+      "description": "<p class=\"Body-Foundation\">每次休息一次，你可以將全部專注集中在你選擇的一個目標上。直到你攻擊另一個生物、該目標敗北，或戰鬥結束之前，你的熟練獲得 +1 加值。</p>",
+      "actions": {
+        "xdNbP1ggDxpXZ1HP": {
+          "name": "專注",
+          "description": "<p class=\"Body-Foundation\">每次休息一次，你可以將全部專注集中在你選擇的一個目標上。直到你攻擊另一個生物、該目標敗北，或戰鬥結束之前，你的熟練獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "TFWiAUDCfGaax5MU": {
+          "name": "致命專注",
+          "description": "<p class=\"Body-Foundation\">直到你攻擊另一個生物、該目標敗北，或戰鬥結束之前，你的熟練獲得 +1 加值。</p>"
+        }
+      }
+    },
+    "x0FVGE1YbfXalJiw": {
+      "name": "死亡擒握",
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">對靠近距離內一個目標進行<strong>施法擲骰</strong>，並選擇下列一個選項：</p><ul><li class=\"vertical-card-list\"><p>你將目標拉入近接距離，或將自己拉入與其近接的距離。</p></li><li class=\"vertical-card-list\"><p>你束縛目標，迫使其標記 2 點壓力。</p></li><li class=\"vertical-card-list\"><p>你與目標之間的所有敵手都必須成功通過反應擲骰 (13)，否則會被藤蔓擊中，受到 <strong>3d6+2</strong> 物理傷害。</p></li></ul><p class=\"Body-Foundation-No-BOLDITALIC\">成功時，藤蔓從你的手中伸出，造成所選效果，並使目標暫時<em>被縛</em>。</p>",
+      "actions": {
+        "wsXZCKqGKfOUHE1M": {
+          "name": "拉近",
+          "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">對靠近距離內一個目標進行<strong>施法擲骰</strong>，並選擇下列選項：</p><ul><li class=\"vertical-card-list\"><p>你將目標拉入近接距離，或將自己拉入與其近接的距離。</p></li></ul><p class=\"Body-Foundation-No-BOLDITALIC\">成功時，藤蔓從你的手中伸出，造成所選效果，並使目標暫時<em>被縛</em>。</p>"
+        },
+        "x62SXSpT9bjIEP5e": {
+          "name": "束縛",
+          "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">對靠近距離內一個目標進行<strong>施法擲骰</strong>，並選擇下列選項：</p><ul><li class=\"vertical-card-list\"><p>你束縛目標，迫使其標記 2 點壓力。</p></li></ul><p class=\"Body-Foundation-No-BOLDITALIC\">成功時，藤蔓從你的手中伸出，造成所選效果，並使目標暫時<em>被縛</em>。</p>"
+        },
+        "9416a3EogNFLRdUX": {
+          "name": "擊中中間敵手",
+          "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">對靠近距離內一個目標進行<strong>施法擲骰</strong>，並選擇下列選項：</p><ul><li class=\"vertical-card-list\"><p>你與目標之間的所有敵手都必須成功通過反應擲骰 (13)，否則會被藤蔓擊中，受到 <strong>3d6+2</strong> 物理傷害。</p></li></ul><p class=\"Body-Foundation-No-BOLDITALIC\">成功時，藤蔓從你的手中伸出，造成所選效果，並使目標暫時<em>被縛</em>。</p>"
+        }
+      },
+      "effects": {
+        "Oe95zWWY41nH8y5l": {
+          "name": "被縛"
+        },
+        "bZ0xgZ6TT2099OYp": {
+          "name": "被縛"
+        },
+        "wMXCIQxqLS9IbsEK": {
+          "name": "被縛"
+        }
+      }
+    },
+    "xFOSn8IVVNizgHFq": {
+      "name": "死亡奔襲",
+      "description": "<p class=\"Body-Foundation\"><strong>消耗 3 點希望</strong>，沿著穿越戰場的一條直線奔向遙遠距離內一點，並攻擊該路徑上位於你武器距離內的所有敵手。選擇你要對成功命中的目標造成傷害的順序。第一個目標受到傷害時，擲你的武器傷害，且熟練獲得 +1 加值。接著從你的傷害擲骰中移除一顆骰子，將剩餘傷害造成給下一個目標。每個後續目標都依此移除一顆骰子，直到你沒有更多傷害骰或敵手為止。</p><p class=\"Body-Foundation\">同一次攻擊中，你不能以同一名敵手為目標超過一次。</p>",
+      "actions": {
+        "Eo4z2ns80222m7lO": {
+          "name": "消耗希望",
+          "description": "<p class=\"Body-Foundation\"><strong>消耗 3 點希望</strong>，沿著穿越戰場的一條直線奔向遙遠距離內一點，並攻擊該路徑上位於你武器距離內的所有敵手。選擇你要對成功命中的目標造成傷害的順序。第一個目標受到傷害時，擲你的武器傷害，且熟練獲得 +1 加值。接著從你的傷害擲骰中移除一顆骰子，將剩餘傷害造成給下一個目標。每個後續目標都依此移除一顆骰子，直到你沒有更多傷害骰或敵手為止。</p><p class=\"Body-Foundation\">同一次攻擊中，你不能以同一名敵手為目標超過一次。</p>"
+        }
+      }
+    },
+    "38znCh6kHTkaPwYi": {
+      "name": "靈巧騙徒",
+      "description": "<p class=\"Body-Foundation\"><strong>消耗 1 點希望</strong>，在用謊言欺瞞或誘使某人相信你時，該擲骰具有優勢。</p><p></p>",
+      "actions": {
+        "8upofDpPl8wqSl77": {
+          "name": "獲得優勢",
+          "description": "<p><strong>消耗 1 點希望</strong>，在用謊言欺瞞或誘使某人相信你時，該擲骰具有優勢。</p>"
+        }
+      },
+      "effects": {
+        "qtHDKXJ1pH8Cu7by": {
+          "name": "靈巧騙徒",
+          "description": "<p>在用謊言欺瞞或誘使某人相信你時，該擲骰具有優勢。</p>"
+        }
+      }
+    },
+    "dc4rAXlv95srZUct": {
+      "name": "靈巧機動",
+      "description": "<p class=\"Body-Foundation\">每次休息一次，<strong>標記 1 點壓力</strong>，即可疾奔至遙遠距離內任意位置，無需為抵達該處進行敏捷擲骰。</p><p class=\"Body-Foundation\">如果你在一名敵手的近接距離內結束這次移動，並立即對其攻擊，該攻擊擲骰獲得 +1 加值。</p>",
+      "actions": {
+        "AKexQGjS5HwPTo19": {
+          "name": "標記壓力",
+          "description": "<p class=\"Body-Foundation\">每次休息一次，<strong>標記 1 點壓力</strong>，即可疾奔至遙遠距離內任意位置，無需為抵達該處進行敏捷擲骰。</p><p class=\"Body-Foundation\">如果你在一名敵手的近接距離內結束這次移動，並立即對其攻擊，該攻擊擲骰獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "gEDGcbsgWY2D2nOo": {
+          "name": "靈巧機動",
+          "description": "<p>如果你在一名敵手的近接距離內結束這次移動，並立即對其攻擊，該攻擊擲骰獲得 +1 加值。</p>"
+        }
+      }
+    },
+    "kja5qvh4rdeDBB96": {
+      "name": "解離波",
+      "description": "<p class=\"Body\">進行<strong>施法擲骰 (18)</strong>。每長休一次，成功時，GM 會告訴你遙遠距離內有哪些敵手的難度為 18 或更低。你每想以此法術擊中其中一名敵手，就<strong>標記 1 點壓力</strong>。他們會被殺死，且無法透過任何手段復生。</p>",
+      "actions": {
+        "38A4Q7WVvGCFlRpc": {
+          "name": "施法擲骰",
+          "description": "<p class=\"Body\">進行<strong>施法擲骰 (18)</strong>。每長休一次，成功時，GM 會告訴你遙遠距離內有哪些敵手的難度為 18 或更低。你每想以此法術擊中其中一名敵手，就<strong>標記 1 點壓力</strong>。他們會被殺死，且無法透過任何手段復生。</p>"
+        }
+      }
+    },
+    "K8oFepK24UVsAX8B": {
+      "name": "占卜",
+      "description": "<p class=\"Body-Foundation\">每長休一次，<strong>消耗 3 點希望</strong>，向彼方力量伸出感知，詢問一個關於近期事件、人物、地點或情勢的「是或否」問題。短暫一瞬，當下消退，你看見答案呈現在眼前。</p>",
+      "actions": {
+        "wKwNncd5XKH312Lz": {
+          "name": "提出一個問題",
+          "description": "<p>每長休一次，<strong>消耗 3 點希望</strong>，向彼方力量伸出感知，詢問一個關於近期事件、人物、地點或情勢的「是或否」問題。短暫一瞬，當下消退，你看見答案呈現在眼前。</p>"
+        }
+      }
+    },
+    "C0qLOwSSvZ6PG3Ws": {
+      "name": "地震",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (16)</strong>。每次休息一次，成功時，所有非常遙遠距離內且未在飛行的目標都必須進行反應擲骰 (18)。失敗的目標受到 <strong>3d10+8</strong> 物理傷害，並暫時處於<em>脆弱</em>狀態。成功的目標受到一半傷害。</p><p class=\"Body-Foundation\">此外，當你的施法擲骰成功時，非常遙遠距離內所有地形都變得難以穿越，此距離內的建築可能受損或崩塌。</p>",
+      "actions": {
+        "h9PMdatB6EPvJx9N": {
+          "name": "施放",
+          "description": "<p>進行<strong>施法擲骰 (16)</strong>。每次休息一次，成功時，所有非常遙遠距離內且未在飛行的目標都必須進行反應擲骰 (18)。失敗的目標受到 <strong>3d10+8</strong> 物理傷害，並暫時處於<em>脆弱</em>狀態。成功的目標受到一半傷害。</p><p>此外，當你的施法擲骰成功時，非常遙遠距離內所有地形都變得難以穿越，此距離內的建築可能受損或崩塌。</p>"
+        }
+      },
+      "effects": {
+        "Z31XqmGUKWYcZdMY": {
+          "name": "脆弱",
+          "description": "<p>暫時處於脆弱狀態。</p>"
+        }
+      }
+    },
+    "62Sj67PdPFzwWVe3": {
+      "name": "蝕影",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (16)</strong>。每長休一次，成功時，使遙遠距離內整個區域陷入完全黑暗，只有你與你的盟友能看穿。以你或這片陰影內的一名盟友為目標時，攻擊擲骰具有劣勢。</p><p class=\"Body-Foundation\">此外，當你或盟友在這片陰影內對敵手擲出帶有希望的成功時，該目標必須標記 1 點壓力。</p><p class=\"Body-Foundation\">此法術持續到 GM 在其回合消耗 <strong>1 點恐懼</strong>清除此效果，或你受到致命傷為止。</p>",
+      "actions": {
+        "7vU2EBQ1bp3OF3G3": {
+          "name": "施放",
+          "description": "<p>進行<strong>施法擲骰 (16)</strong>。每長休一次，成功時，使遙遠距離內整個區域陷入完全黑暗，只有你與你的盟友能看穿。以你或這片陰影內的一名盟友為目標時，攻擊擲骰具有劣勢。</p>"
+        },
+        "rvkNiqCr8N6t6KPo": {
+          "name": "目標標記壓力"
+        }
+      },
+      "effects": {
+        "ARMcw2FtKfaYr902": {
+          "name": "蝕影中",
+          "description": "<p>以你或這片陰影內的一名盟友為目標時，攻擊擲骰具有劣勢。</p>"
+        }
+      }
+    },
+    "klahWDFwihqqEhXP": {
+      "name": "安可",
+      "description": "<p><p class=\"Body-Foundation\">當一名盟友在 <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"close\" nexus=\"daggerheart\">靠近</tooltip> 距離內對敵手造成傷害時，你可以對同一個目標進行<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>施法擲骰</strong></tooltip>。成功時，你對該目標造成與盟友相同的傷害。若你的施法擲骰擲出帶有 <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"fear\" nexus=\"daggerheart\">恐懼</tooltip> 的成功，將此卡牌放入你的 <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">寶庫</tooltip>。</p></p>",
+      "actions": {
+        "raz0BnldcCkMrKfn": {
+          "name": "重複攻擊"
+        }
+      }
+    },
+    "tNzFNlVHghloKsFi": {
+      "name": "無盡魅力",
+      "description": "<p class=\"Body-Foundation\">當你進行用來說服、撒謊或博取好感的行動擲骰後，你可以<strong>消耗 1 點希望</strong>，重擲希望骰或恐懼骰。</p>",
+      "actions": {
+        "EPhd2d8lHEnBd1pO": {
+          "name": "消耗希望重擲",
+          "description": "<p class=\"Body-Foundation\">當你進行用來說服、撒謊或博取好感的行動擲骰後，你可以<strong>消耗 1 點希望</strong>，重擲希望骰或恐懼骰。</p>"
+        }
+      }
+    },
+    "a8lFiKX1o8T924ze": {
+      "name": "迷醉",
+      "description": "<p class=\"Body-Foundation\">對靠近距離內一個目標進行<strong>施法擲骰</strong>。成功時，該目標暫時處於<em>迷醉</em>狀態。目標處於<em>迷醉</em>狀態時，其注意力會固定在你身上，視野縮窄，除了你的聲音外聽不見任何聲響。每次休息一次，當你成功時，可以<strong>標記 1 點壓力</strong>，迫使該<em>迷醉</em>目標也標記 1 點壓力。</p>",
+      "actions": {
+        "G6RBFMbCuHlM45t0": {
+          "name": "迷醉",
+          "description": "<p>對靠近距離內一個目標進行<strong>施法擲骰</strong>。成功時，該目標暫時處於<em>迷醉</em>狀態。目標處於<em>迷醉</em>狀態時，其注意力會固定在你身上，視野縮窄，除了你的聲音外聽不見任何聲響。</p>"
+        },
+        "oJDiE9egDyfdLbR7": {
+          "name": "標記壓力",
+          "description": "<p>每次休息一次，當你成功時，可以<strong>標記 1 點壓力</strong>，迫使該<em>迷醉</em>目標也標記 1 點壓力。</p>"
+        }
+      },
+      "effects": {
+        "EYG5dLImk6GkmfRd": {
+          "name": "迷醉",
+          "description": "<p>目標處於<em>迷醉</em>狀態時，其注意力會固定在你身上，視野縮窄，除了你的聲音外聽不見任何聲響。</p>"
+        }
+      }
+    },
+    "hZJp9mdkMnqKDROe": {
+      "name": "天穹墜落",
+      "description": "<p class=\"Body-Foundation\">對遙遠距離內所有敵手進行<strong>施法擲骰</strong>。<strong>標記任意點壓力</strong>，使奧祕碎片自上方如雨墜落。你成功對抗的目標，每標記 1 點壓力便受到 <strong>1d20+2</strong> 魔法傷害。</p>",
+      "actions": {
+        "xJfXJDVsBayGaqkr": {
+          "name": "攻擊"
+        }
+      }
+    },
+    "F2m9wvZ3v5c3yCtv": {
+      "name": "荒野聖所",
+      "description": "<p class=\"Body-Foundation\">長休後，在此卡牌上放置數量等同於你配置與寶庫中賢者領域卡牌張數的指示物。</p><p class=\"Body-Foundation\">當你將要進行施法擲骰時，你可以在擲骰後消耗任意數量的指示物；每消耗 1 個指示物，該擲骰獲得 +1 加值。</p><p class=\"Body-Foundation\">當你為賢者領域法術進行施法擲骰並大成功時，獲得 1 個指示物。</p><p class=\"Body-Foundation\">當你進行長休時，清除所有未消耗的指示物。</p>"
+    },
+    "jSQsSP61CX4MhSN7": {
+      "name": "凶猛",
+      "description": "<p class=\"Body-Foundation\">當你使敵手標記 1 點或更多 HP 時，你可以<strong>消耗 2 點希望</strong>，使你的閃避提高，數值等同於其標記的 HP 數量。此加值持續到下一次對你進行的攻擊結束後。</p>",
+      "actions": {
+        "2X4CqDTpEQjfSE8r": {
+          "name": "消耗希望",
+          "description": "<p class=\"Body-Foundation\">當你使敵手標記 1 點或更多 HP 時，你可以<strong>消耗 2 點希望</strong>，使你的閃避提高，數值等同於其標記的 HP 數量。此加值持續到下一次對你進行的攻擊結束後。</p>"
+        }
+      }
+    },
+    "Nbw6Jnh1vRZzwHQI": {
+      "name": "臨終遺言",
+      "description": "<p class=\"Body-Foundation\">你可以向一具屍體注入片刻生命，與其交談。進行<strong>施法擲骰 (13)</strong>。帶有希望的成功時，屍體回答最多三個問題。帶有恐懼的成功時，屍體回答一個問題。屍體會如實回答，但無法提供其生前不知道的資訊。失敗時，或屍體回答完你的問題後，遺體化為塵土。</p>",
+      "actions": {
+        "XQD9kHORVBowly4H": {
+          "name": "注入屍體"
+        }
+      }
+    },
+    "54GUjNuBEy7xdzMz": {
+      "name": "飛行",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (15)</strong>。成功時，在此卡牌上放置數量等同於你敏捷的指示物（最少 1 個）。當你在飛行時進行行動擲骰，從此卡牌消耗 1 個指示物。消耗最後一個指示物的行動結算後，你降落到正下方的地面。</p>",
+      "actions": {
+        "sAE4ZDLyU9CmNzES": {
+          "name": "施放",
+          "description": "<p>進行<strong>施法擲骰 (15)</strong>。成功時，在此卡牌上放置數量等同於你敏捷的指示物（最少 1 個）。</p>"
+        },
+        "2wzlrOPefdowBtRr": {
+          "name": "消耗指示物",
+          "description": "<p>當你在飛行時進行行動擲骰，從此卡牌消耗 1 個指示物。消耗最後一個指示物的行動結算後，你降落到正下方的地面。</p>"
+        }
+      },
+      "effects": {
+        "gd8crfrvMGWXLWGP": {
+          "name": "飛行中",
+          "description": "<p>你可以飛行。當你在飛行時進行行動擲骰，從此卡牌消耗 1 個指示物。消耗最後一個指示物的行動結算後，你降落到正下方的地面。</p>"
+        }
+      }
+    },
+    "wOQLu7nLMQ7v6Ogw": {
+      "name": "浮游眼",
+      "description": "<p><p class=\"Body-Foundation\"><strong>消耗 1 點</strong><tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\"><strong>希望</strong></tooltip>，創造一顆小型浮游球體，你可以將其移動到<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"very-far\" nexus=\"daggerheart\">非常遙遠</tooltip>距離內任意位置。此法術啟用期間，你可以透過球體視物，如同從它的位置向外觀看。你可以自由切換使用自己的感官或透過球體觀看。若球體受到傷害或移出距離，法術結束。        </p></p>",
+      "actions": {
+        "pO8E1Bf4GDAU0efI": {
+          "name": "創造球體",
+          "description": "<p><strong>消耗 1 點希望</strong>，創造一顆小型浮游球體，你可以將其移動到非常遙遠距離內任意位置。此法術啟用期間，你可以透過球體視物，如同從它的位置向外觀看。你可以自由切換使用自己的感官或透過球體觀看。若球體受到傷害或移出距離，法術結束。</p>"
+        }
+      },
+      "effects": {
+        "ahKlKAc9TuGgx9Zm": {
+          "name": "浮游眼",
+          "description": "<p>此法術啟用期間，你可以透過球體視物，如同從它的位置向外觀看。你可以自由切換使用自己的感官或透過球體觀看。若球體受到傷害或移出距離，法術結束。</p>"
+        }
+      }
+    },
+    "06UapZuaA5S6fAKl": {
+      "name": "採集者",
+      "description": "<p class=\"Domain-Ability\">作為你可以選擇的額外休整行動，擲一顆 d6 來決定你採集到什麼。與 GM 一起描述它，並將其作為消耗品加入你的物品欄。你的隊伍同時最多可以攜帶五個採集來的消耗品。</p><ol><li><p>獨特食物（清除 2 點壓力）</p></li><li><p>美麗遺物（獲得 2 點希望）</p></li><li><p>奧祕符文（施法擲骰 +2）</p></li><li>治療小瓶（清除 2 點 HP）</li><li>幸運護符（重擲任意骰子）</li><li>選擇上述任一選項。</li></ol>",
+      "actions": {
+        "bOjFayylsEZmRhmX": {
+          "name": "1. 獨特食物（壓力）",
+          "description": "<ol><li><p>獨特食物（清除 2 點壓力）</p></li></ol>"
+        },
+        "gNjJLRtEvKB9SCS2": {
+          "name": "2. 美麗遺物（希望）",
+          "description": "<p></p><ol start=\"2\"><li><p>美麗遺物（獲得 2 點希望）</p></li></ol>"
+        },
+        "mZGaBlk8JBcXVCrw": {
+          "name": "3. 奧祕符文（施法擲骰）",
+          "description": "<p></p><ol start=\"3\"><li><p>奧祕符文（施法擲骰 +2）</p></li></ol>"
+        },
+        "8RE4q25nr2SJii0W": {
+          "name": "4. 治療小瓶（HP）",
+          "description": "<ol start=\"4\"><li><p>治療小瓶（清除 2 點 HP）</p></li></ol>"
+        }
+      },
+      "effects": {
+        "cTf5gEem5Gt4fLS4": {
+          "name": "奧祕符文",
+          "description": "<p>施法擲骰 +2。</p>"
+        }
+      }
+    },
+    "LzVpMkD5I4QeaIHf": {
+      "name": "自然之力",
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\"><strong>標記 1 點壓力</strong>，變形成巨大的自然精魂，並獲得下列益處：</p><ul><li class=\"vertical-card-list\"><p>當你在攻擊或施法擲骰上成功時，傷害擲骰獲得 +10 加值。</p></li><li class=\"vertical-card-list\"><p>當你造成足以擊敗靠近距離內一個生物的傷害時，你吸收他們並清除 1 個護甲格。</p></li><li class=\"vertical-card-list\"><p>你不會處於<em>被縛</em>狀態。</p></li></ul><p class=\"Body-Foundation\">你進行行動擲骰前，必須<strong>消耗 1 點希望</strong>。若你不能如此做，便變回你的正常形態。</p>",
+      "actions": {
+        "Yf4L0fo5vq4dIZFM": {
+          "name": "變形",
+          "description": "<p class=\"Body-Foundation-No-BOLDITALIC\"><strong>標記 1 點壓力</strong>，變形成巨大的自然精魂，並獲得下列益處：</p><ul><li class=\"vertical-card-list\"><p>當你在攻擊或施法擲骰上成功時，傷害擲骰獲得 +10 加值。</p></li><li class=\"vertical-card-list\"><p>當你造成足以擊敗靠近距離內一個生物的傷害時，你吸收他們並清除 1 個護甲格。</p></li><li class=\"vertical-card-list\"><p>你不會處於<em>被縛</em>狀態。</p></li></ul><p class=\"Body-Foundation\">你進行行動擲骰前，必須<strong>消耗 1 點希望</strong>。若你不能如此做，便變回你的正常形態。</p>"
+        },
+        "1rLoYS90AZizJujS": {
+          "name": "為行動消耗希望",
+          "description": "<p class=\"Body-Foundation\">你進行行動擲骰前，必須<strong>消耗 1 點希望</strong>。若你不能如此做，便變回你的正常形態。</p>"
+        }
+      },
+      "effects": {
+        "ptBC882plZW39Ld9": {
+          "name": "自然之力",
+          "description": "<ul><li><p>當你在攻擊或施法擲骰上成功時，傷害擲骰獲得 +10 加值。</p></li><li><p>當你造成足以擊敗靠近距離內一個生物的傷害時，你吸收他們並清除 1 個護甲格。</p></li><li><p>你不會處於<em>被縛</em>狀態。</p></li><li><p>你進行行動擲骰前，必須消耗 1 點希望。若你不能如此做，便變回你的正常形態。</p></li></ul>"
+        }
+      }
+    },
+    "JrkUMTzaFmQNBHVm": {
+      "name": "森林精靈",
+      "description": "<p class=\"Body\">進行<strong>施法擲骰 (13)</strong>。成功時，<strong>消耗任意點希望</strong>，創造等量的小型森林精靈；牠們會出現在你於遙遠距離內選擇的地點，並提供下列益處：</p><ul><li class=\"vertical-card-list\"><p>你的盟友對精靈近接距離內敵手的攻擊擲骰獲得 +3 加值。</p></li><li class=\"vertical-card-list\"><p>在精靈近接距離內標記護甲格的一名盟友，可以額外標記 1 個護甲格。</p></li></ul><p class=\"Body\">精靈提供一次益處或受到任何傷害後便消失。</p>",
+      "actions": {
+        "TVepLgRNQLhZWDu6": {
+          "name": "施放",
+          "description": "<p class=\"Body\">進行<strong>施法擲骰 (13)</strong>。成功時，<strong>消耗任意點希望</strong>，創造等量的小型森林精靈；牠們會出現在你於遙遠距離內選擇的地點，並提供下列益處：</p><ul class=\"\"><li class=\"vertical-card-list\"><p>你的盟友對精靈近接距離內敵手的攻擊擲骰獲得 +3 加值。</p></li><li class=\"vertical-card-list\"><p>在精靈近接距離內標記護甲格的一名盟友，可以額外標記 1 個護甲格。</p></li></ul><p class=\"Body\">精靈提供一次益處或受到任何傷害後便消失。</p>"
+        }
+      },
+      "effects": {
+        "SuiUFAPyB37Qr6sO": {
+          "name": "精靈",
+          "description": "<p>對精靈近接距離內敵手的攻擊擲骰獲得 +3 加值。</p><p>在精靈近接距離內標記護甲格的一名盟友，可以額外標記 1 個護甲格。</p><p>精靈提供一次益處或受到任何傷害後便消失。</p>"
+        }
+      }
+    },
+    "oVa49lI107eZILZr": {
+      "name": "強化護甲",
+      "description": "<p class=\"Body\">當你穿戴護甲時，你的傷害門檻獲得 +2 加值。</p>",
+      "effects": {
+        "jx8KWAdyoPV2hV0s": {
+          "name": "強化護甲"
+        }
+      }
+    },
+    "MMl7abdGRLl7TJLO": {
+      "name": "狂亂",
+      "description": "<p class=\"Body-Foundation\">每長休一次，你可以進入<em>狂亂</em>狀態，直到視線內不再有敵手為止。</p><p class=\"Body-Foundation\">處於<em>狂亂</em>狀態時，你不能使用護甲格，且你的傷害擲骰獲得 +10 加值，致命傷害門檻獲得 +8 加值。</p>",
+      "actions": {
+        "xEpwnkNppHe3aoEs": {
+          "name": "狂亂"
+        }
+      },
+      "effects": {
+        "1POoAgObPOWDpUco": {
+          "name": "狂亂",
+          "description": "<p class=\"Body-Foundation\">每長休一次，你可以進入<em>狂亂</em>狀態，直到視線內不再有敵手為止。</p><p class=\"Body-Foundation\">處於<em>狂亂</em>狀態時，你不能使用護甲格，且你的傷害擲骰獲得 +10 加值，致命傷害門檻獲得 +8 加值。</p>"
+        }
+      }
+    },
+    "SgvjJfMyubZowPxS": {
+      "name": "全力爆發",
+      "description": "<p class=\"Body-Foundation\">每長休一次，<strong>標記 3 點壓力</strong>，將你的身體逼到極限。直到你下次休息前，你所有角色屬性都獲得 +2 加值。</p>",
+      "actions": {
+        "GB1MKw1nnkSgDhBd": {
+          "name": "標記壓力",
+          "description": "<p class=\"Body-Foundation\">每長休一次，<strong>標記 3 點壓力</strong>，將你的身體逼到極限。直到你下次休息前，你所有角色屬性都獲得 +2 加值。</p>"
+        }
+      },
+      "effects": {
+        "H5q5iYImr69TfZcp": {
+          "name": "全力爆發",
+          "description": "<p>直到你下次休息前，你所有角色屬性都獲得 +2 加值。</p>"
+        }
+      }
+    },
+    "VZ2b4zfRzV73XTuT": {
+      "name": "天賦追蹤者",
+      "description": "<p class=\"Body-Foundation\">當你根據特定生物或一群生物經過的跡象追蹤他們時，你<strong>可以消耗任意點希望</strong>，並向 GM 詢問等量的下列問題。</p><ul><li class=\"vertical-card-list\">他們往哪個方向走？</li><li class=\"vertical-card-list\">他們多久以前經過？</li><li class=\"vertical-card-list\">他們在這個地點做什麼？</li><li class=\"vertical-card-list\">當時有多少人在這裡？</li></ul><p class=\"Body-Foundation\">當你遭遇以此方式追蹤到的生物時，你對抗他們的閃避獲得 +1 加值。</p>",
+      "actions": {
+        "7rHfF3ck1FuixcIC": {
+          "name": "詢問問題",
+          "description": "<p>當你根據特定生物或一群生物經過的跡象追蹤他們時，你<strong>可以消耗任意點希望</strong>，並向 GM 詢問等量的下列問題。</p><ul><li class=\"vertical-card-list\">他們往哪個方向走？</li><li class=\"vertical-card-list\">他們多久以前經過？</li><li class=\"vertical-card-list\">他們在這個地點做什麼？</li><li class=\"vertical-card-list\">當時有多少人在這裡？</li></ul><p class=\"Body-Foundation\">當你遭遇以此方式追蹤到的生物時，你對抗他們的閃避獲得 +1 加值。</p>"
+        }
+      },
+      "effects": {
+        "47Oh2weCdmuvKHM9": {
+          "name": "天賦追蹤者",
+          "description": "<p>當你遭遇以此方式追蹤到的生物時，你對抗他們的閃避獲得 +1 加值。</p>"
+        }
+      }
+    },
+    "nCNCqSH7UgW4O3To": {
+      "name": "擦擊",
+      "description": "<p class=\"Body-Foundation\">當你的攻擊失敗時，你可以<strong>標記 1 點壓力</strong>，使用一半熟練造成武器傷害。</p>",
+      "actions": {
+        "DUojhK0OtvsotiE6": {
+          "name": "標記 1 點壓力",
+          "description": "<p class=\"Body-Foundation\">當你的攻擊失敗時，你可以<strong>標記 1 點壓力</strong>，使用一半熟練造成武器傷害。</p>"
+        }
+      }
+    },
+    "B5HXqYRJiL3xMNKT": {
+      "name": "夜幕符印",
+      "description": "<p class=\"Body-Foundation\">對非常靠近距離內一個目標進行<strong>施法擲骰</strong>。成功時，<strong>消耗 1 點希望</strong>，在其身上召出黑暗符印，暴露其弱點，暫時使目標的難度降低，數值等同於你的知識（最少 1）。</p>",
+      "actions": {
+        "9jzYsHQc8vlPOL3o": {
+          "name": "施放",
+          "description": "<p class=\"Body-Foundation\">對非常靠近距離內一個目標進行<strong>施法擲骰</strong>。成功時，<strong>消耗 1 點希望</strong>，在其身上召出黑暗符印，暴露其弱點，暫時使目標的難度降低，數值等同於你的知識（最少 1）。</p>"
+        }
+      },
+      "effects": {
+        "9avDhppIdTqAR56f": {
+          "name": "夜幕符印",
+          "description": "<p>在目標身上召出黑暗符印，暴露其弱點，暫時使目標的難度降低，數值等同於你的知識（最少 1）。</p>"
+        }
+      }
+    },
+    "HufF5KzuNfEb9RTi": {
+      "name": "挑釁上前",
+      "description": "<p class=\"Body-Foundation\">描述你如何嘲弄靠近距離內的一個目標，然後對其進行<strong>風度擲骰</strong>。成功時，目標必須標記 1 點壓力；且下次 GM 將聚焦交給該目標時，他們必須以你為目標進行攻擊，且該攻擊具有劣勢。</p>",
+      "actions": {
+        "kiKrK30UMopx3izN": {
+          "name": "挑釁",
+          "description": "<p class=\"Body-Foundation\">描述你如何嘲弄靠近距離內的一個目標，然後對其進行<strong>風度擲骰</strong>。成功時，目標必須標記 1 點壓力；且下次 GM 將聚焦交給該目標時，他們必須以你為目標進行攻擊，且該攻擊具有劣勢。</p>"
+        }
+      },
+      "effects": {
+        "Jccsuc48gmA6QAni": {
+          "name": "受挑釁",
+          "description": "<p>下次此敵手被聚焦時，必須以挑釁者為目標進行攻擊，且該攻擊具有劣勢。</p>"
+        }
+      }
+    },
+    "3zvjgZ5Od343wHzx": {
+      "name": "血與榮耀",
+      "description": "<p class=\"Body-Foundation\">當你在武器攻擊上大成功時，額外獲得 1 點希望或額外清除 1 點壓力。</p><p class=\"Body-Foundation\">此外，當你造成足以擊敗一名敵人的傷害時，獲得 1 點希望或清除 1 點壓力。</p>",
+      "actions": {
+        "crvDbD8V8linpzeg": {
+          "name": "清除壓力",
+          "description": "<p class=\"Body-Foundation\">當你在武器攻擊上大成功時，額外獲得 1 點希望或額外清除 1 點壓力。</p><p class=\"Body-Foundation\">此外，當你造成足以擊敗一名敵人的傷害時，獲得 1 點希望或清除 1 點壓力。</p>"
+        },
+        "r7MFU8khXqsEpx16": {
+          "name": "獲得希望",
+          "description": "<p class=\"Body-Foundation\">當你在武器攻擊上大成功時，額外獲得 1 點希望或額外清除 1 點壓力。</p><p class=\"Body-Foundation\">此外，當你造成足以擊敗一名敵人的傷害時，獲得 1 點希望或清除 1 點壓力。</p>"
+        }
+      }
+    },
+    "KAuNb51AwhD8KEXk": {
+      "name": "優雅眷顧",
+      "description": "<p class=\"Body-Foundation\">當你配置中的領域卡有 4 張或以上來自優雅領域時，獲得下列益處：</p><ul><li class=\"vertical-card-list-found\"><p>你可以<strong>標記 1 個護甲格</strong>，以取代標記 1 點壓力。</p></li><li class=\"vertical-card-list-found\"><p>當你將迫使目標標記若干 HP 時，你可以改為迫使其標記同等數量的壓力。</p></li></ul>",
+      "actions": {
+        "VkPMSuoowd7hnsR5": {
+          "name": "標記護甲格"
+        },
+        "YzrQmUhNZoDYawo0": {
+          "name": "標記 1 點壓力"
+        }
+      },
+      "effects": {
+        "KK5m2slpFuXDxFaL": {
+          "name": "優雅眷顧",
+          "description": "<p>當你配置中的領域卡有 4 張或以上來自優雅領域時，獲得下列益處：</p><ul><li class=\"vertical-card-list-found\"><p>你可以<strong>標記 1 個護甲格</strong>，以取代標記 1 點壓力。</p></li><li class=\"vertical-card-list-found\"><p>當你將迫使目標標記若干 HP 時，你可以改為迫使其標記同等數量的壓力。</p></li></ul>"
+        }
+      }
+    },
+    "WnGldYhJPDhx8v9X": {
+      "name": "震地猛擊",
+      "description": "<p class=\"Body-Foundation\"><strong>消耗 2 點希望</strong>，重擊你腳下的地面，並對非常靠近距離內所有目標進行<strong>力量擲骰</strong>。你成功對抗的目標會被擊退到遙遠距離，並且必須進行反應擲骰 (17)。失敗的目標受到 <strong>4d10+8</strong> 傷害。成功的目標受到一半傷害。</p>",
+      "actions": {
+        "FOrohOCnzfdBl4sM": {
+          "name": "重擊地面"
+        }
+      }
+    },
+    "GlRm1Dxlc0Z1b04o": {
+      "name": "治癒原野",
+      "description": "<p class=\"Body-Foundation\">每長休一次，你可以在身邊召出一片治癒植物原野。你靠近距離內的各處都迸發蓬勃生機，讓你與該區域內所有盟友清除 1 點 HP。</p><p class=\"Body-Foundation\"><strong>消耗 2 點希望</strong>，改為讓你與所有盟友清除 2 點 HP。</p>",
+      "actions": {
+        "oQ4nCYdwCXqd7NWt": {
+          "name": "治療 1 點 HP",
+          "description": "<p>每長休一次，你可以在身邊召出一片治癒植物原野。你靠近距離內的各處都迸發蓬勃生機，讓你與該區域內所有盟友清除 1 點 HP。</p><p class=\"Body-Foundation\"><strong>消耗 2 點希望</strong>，改為讓你與所有盟友清除 2 點 HP。</p>"
+        },
+        "EqamWsxO86ZjY8WV": {
+          "name": "治療 2 點 HP",
+          "description": "<p>每長休一次，你可以在身邊召出一片治癒植物原野。你靠近距離內的各處都迸發蓬勃生機，讓你與該區域內所有盟友清除 1 點 HP。</p><p class=\"Body-Foundation\"><strong>消耗 2 點希望</strong>，改為讓你與所有盟友清除 2 點 HP。</p>"
+        }
+      }
+    },
+    "WTlhnQMajc1r8i50": {
+      "name": "治癒之手",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (13)</strong>，並以近接距離內一個你以外的生物為目標。成功時，<strong>標記 1 點壓力</strong>，為目標清除 2 點 HP 或 2 點壓力。失敗時，<strong>標記 1 點壓力</strong>，為目標清除 1 點 HP 或 1 點壓力。直到你的下次長休前，你不能再次治癒同一個目標。</p>",
+      "actions": {
+        "PjXt807MYg1JbAfO": {
+          "name": "施放",
+          "description": "<p>進行<strong>施法擲骰 (13)</strong>，並以近接距離內一個你以外的生物為目標。</p>"
+        },
+        "vmWku5XYmakLdwX2": {
+          "name": "治療 1 點 HP",
+          "description": "<p>失敗時，<strong>標記 1 點壓力</strong>，為目標清除 1 點 HP 或 1 點壓力。直到你的下次長休前，你不能再次治癒同一個目標。</p>"
+        },
+        "FYHLuVtFCR9A6Nvt": {
+          "name": "治療 2 點 HP",
+          "description": "<p>成功時，<strong>標記 1 點壓力</strong>，為目標清除 2 點 HP 或 2 點壓力。直到你的下次長休前，你不能再次治癒同一個目標。</p>"
+        },
+        "8ElTYMjIM7YI6Kb8": {
+          "name": "治療 1 點壓力",
+          "description": "<p>失敗時，<strong>標記 1 點壓力</strong>，為目標清除 1 點 HP 或 1 點壓力。直到你的下次長休前，你不能再次治癒同一個目標。</p>"
+        },
+        "lQMhidLodJn9Nj7e": {
+          "name": "治療 2 點壓力",
+          "description": "<p>成功時，<strong>標記 1 點壓力</strong>，為目標清除 2 點 HP 或 2 點壓力。直到你的下次長休前，你不能再次治癒同一個目標。</p>"
+        }
+      },
+      "effects": {
+        "sd5liP4ZcVeTMAoW": {
+          "name": "受治癒之手治療",
+          "description": "<p>直到長休前，不能再被同一施法者的治癒之手治療。</p>"
+        }
+      }
+    },
+    "XtSc0jIJLOoMTMYS": {
+      "name": "治癒打擊",
+      "description": "<p class=\"Body-Foundation\">當你對敵手造成傷害時，你可以<strong>消耗 2 點希望</strong>，為靠近距離內一名盟友清除 1 點 HP。</p>",
+      "actions": {
+        "ECYp5SeXDAQzRTgC": {
+          "name": "清除 HP",
+          "description": "<p>當你對敵手造成傷害時，你可以<strong>消耗 2 點希望</strong>，為靠近距離內一名盟友清除 1 點 HP。</p><p></p>"
+        }
+      }
+    },
+    "kdFoLo3KXwn4LqTG": {
+      "name": "守住陣線",
+      "description": "<p class=\"Body-Foundation\">描述你採取的防禦姿態並<strong>消耗 1 點希望</strong>。若敵手移動到非常靠近距離內，他們會被拉入近接距離並<em>被縛</em>。</p><p class=\"Body-Foundation\">此狀態持續到你移動、擲出帶有恐懼的失敗，或 GM 在其回合消耗 2 點恐懼清除此效果為止。</p>",
+      "actions": {
+        "hxupFx3czFHz3xfG": {
+          "name": "消耗希望",
+          "description": "<p class=\"Body-Foundation\">描述你採取的防禦姿態並<strong>消耗 1 點希望</strong>。若敵手移動到非常靠近距離內，他們會被拉入近接距離並<em>被縛</em>。</p><p class=\"Body-Foundation\">此狀態持續到你移動、擲出帶有恐懼的失敗，或 GM 在其回合消耗 2 點恐懼清除此效果為止。</p>"
+        },
+        "SKG6Gu0uJZxtYTnz": {
+          "name": "被縛",
+          "description": "<p class=\"Body-Foundation\">若敵手移動到非常靠近距離內，他們會被拉入近接距離並<em>被縛</em>。</p>"
+        }
+      },
+      "effects": {
+        "WTYg0b8nE1XbnMiA": {
+          "name": "守住陣線",
+          "description": "<p class=\"Body-Foundation\">若敵手移動到非常靠近距離內，他們會被拉入近接距離並<em>被縛</em>。</p>"
+        },
+        "y82y3nUStyL8DIJL": {
+          "name": "守住陣線",
+          "description": "<p class=\"Body-Foundation\">若敵手移動到非常靠近距離內，他們會被拉入近接距離並<em>被縛</em>。</p><p class=\"Body-Foundation\">此狀態持續到你移動、擲出帶有恐懼的失敗，或 GM 在其回合消耗 2 點恐懼清除此效果為止。</p>"
+        }
+      }
+    },
+    "gwmYasmfgXZ7tFS6": {
+      "name": "噤聲",
+      "description": "<p class=\"Body-Foundation\">對靠近距離內一個目標進行<strong>施法擲骰</strong>。成功時，<strong>消耗 1 點希望</strong>，在目標周圍召出壓制魔法，籠罩其非常靠近距離內的一切，並會隨其移動。</p><p class=\"Body-Foundation\">目標與該區域內的一切都會<em>沉默</em>，直到 GM 在其回合消耗 1 點恐懼清除此狀態、你再次施放噤聲，或你受到重傷為止。處於<em>沉默</em>狀態時，他們不能發出聲音，也不能施放法術。</p>",
+      "actions": {
+        "GrblHtCL5fOD2OQ7": {
+          "name": "施放",
+          "description": "<p class=\"Body-Foundation\">對靠近距離內一個目標進行<strong>施法擲骰</strong>。成功時，<strong>消耗 1 點希望</strong>，在目標周圍召出壓制魔法，籠罩其非常靠近距離內的一切，並會隨其移動。</p><p class=\"Body-Foundation\">目標與該區域內的一切都會<em>沉默</em>，直到 GM 在其回合消耗 1 點恐懼清除此狀態、你再次施放噤聲，或你受到重傷為止。處於<em>沉默</em>狀態時，他們不能發出聲音，也不能施放法術。</p>"
+        }
+      },
+      "effects": {
+        "pZ5YpjKidaj48IYF": {
+          "name": "沉默",
+          "description": "<p>目標周圍的壓制魔法籠罩其非常靠近距離內的一切，並會隨其移動。目標與該區域內的一切都會沉默，直到 GM 在其回合消耗 1 點恐懼清除此狀態、你再次施放噤聲，或你受到重傷為止。處於沉默狀態時，他們不能發出聲音，也不能施放法術。</p>"
+        }
+      }
+    },
+    "2ZeuCGVatQdPOVC6": {
+      "name": "催眠微光",
+      "description": "<p class=\"Body-Foundation\">對你前方靠近距離內所有敵手進行<strong>施法擲骰</strong>。每次休息一次，成功時，創造閃爍色彩與光芒的幻象，使你成功對抗的目標暫時<em>暈眩</em>，並迫使其標記 1 點壓力。處於<em>暈眩</em>狀態時，他們不能使用反應，且在清除此狀態前不能採取任何其他行動。</p>",
+      "actions": {
+        "kLMAuyZktmohOSXa": {
+          "name": "施放",
+          "description": "<p>對你前方靠近距離內所有敵手進行<strong>施法擲骰</strong>。每次休息一次，成功時，創造閃爍色彩與光芒的幻象，使你成功對抗的目標暫時<em>暈眩</em>，並迫使其標記 1 點壓力。處於<em>暈眩</em>狀態時，他們不能使用反應，且在清除此狀態前不能採取任何其他行動。</p>"
+        }
+      },
+      "effects": {
+        "xAG75UWUz3aDZH3m": {
+          "name": "暈眩",
+          "description": "<p>閃爍色彩與光芒的幻象使目標暫時暈眩。處於暈眩狀態時，他們不能使用反應，且在清除此狀態前不能採取任何其他行動。</p>"
+        }
+      }
+    },
+    "Kp6RejHGimnuoBom": {
+      "name": "我早料到了",
+      "description": "<p class=\"Body-Foundation\">當你成為近接距離以外攻擊的目標時，你可以<strong>標記 1 點壓力</strong>來擲一顆 <strong>d4</strong>，並使你對抗該攻擊的閃避獲得等同於結果的加值。</p>",
+      "actions": {
+        "lVyTDd44pGJgF3w7": {
+          "name": "擲 d4",
+          "description": "<p class=\"Body-Foundation\">當你成為近接距離以外攻擊的目標時，你可以<strong>標記 1 點壓力</strong>來擲一顆 <strong>d4</strong>，並使你對抗該攻擊的閃避獲得等同於結果的加值。</p>"
+        }
+      }
+    },
+    "XTT8c8uJ4D7fvtbL": {
+      "name": "必然",
+      "description": "<p class=\"Body-Foundation\">當你的行動擲骰失敗時，你下一次行動擲骰具有優勢。</p>",
+      "effects": {
+        "wX4BFGaM0bdzHPn2": {
+          "name": "必然",
+          "description": "<p>當你的行動擲骰失敗時，你下一次行動擲骰具有優勢。</p>"
+        }
+      }
+    },
+    "cWu1o82ZF7GvnbXc": {
+      "name": "激勵之言",
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">你的言語蘊含力量。長休後，在此卡牌上放置數量等同於你風度的指示物。當你與一名盟友交談時，你可以從此卡牌消耗 1 個指示物，使其獲得下列一項益處：</p><ul><li class=\"vertical-card-list-found\"><p>你的盟友清除 1 點壓力。</p></li><li class=\"vertical-card-list-found\"><p>你的盟友清除 1 點 HP。</p></li><li class=\"vertical-card-list-found\"><p>你的盟友獲得 1 點希望。</p></li></ul><p class=\"Body-Foundation\">當你進行長休時，清除所有未消耗的指示物。</p>",
+      "actions": {
+        "5sGMd6m6Ltahit4h": {
+          "name": "清除壓力",
+          "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">從此卡牌消耗 1 個指示物，使其獲得下列益處：</p><ul class=\"\"><li class=\"vertical-card-list-found\"><p>你的盟友清除 1 點壓力。</p></li></ul>"
+        },
+        "QKS3vo3Nf5CK8rkF": {
+          "name": "清除 HP",
+          "description": "<p>從此卡牌消耗 1 個指示物，使其獲得下列益處：</p><ul class=\"\"><li class=\"vertical-card-list-found\"><p>你的盟友清除 1 點 HP。</p></li></ul>"
+        },
+        "5xn70wYZW7k9aiVl": {
+          "name": "給予希望",
+          "description": "<p>從此卡牌消耗 1 個指示物，使其獲得下列益處：</p><ul class=\"\"><li class=\"vertical-card-list-found\"><p>你的盟友獲得 1 點希望。</p></li></ul>"
+        }
+      }
+    },
+    "X8OfkEoI5gLTRf1B": {
+      "name": "振奮",
+      "description": "<p class=\"Body-Foundation\">當你或靠近距離內一名盟友已使用具有耗竭限制的特性（例如每次休息一次或每場聚會一次）時，你可以<strong>消耗任意點希望</strong>，並擲等量的 <strong>d6</strong>。若任一骰擲出 6，該特性可以再次使用。</p>",
+      "actions": {
+        "bbWofyWTChZVuW60": {
+          "name": "擲骰池",
+          "description": "<p>當你或靠近距離內一名盟友已使用具有耗竭限制的特性（例如每次休息一次或每場聚會一次）時，你可以<strong>消耗任意點希望</strong>，並擲等量的 <strong>d6</strong>。若任一骰擲出 6，該特性可以再次使用。</p>"
+        }
+      }
+    },
+    "KHkzA4Zrw8EWN1CH": {
+      "name": "隱形",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (10)</strong>。成功時，<strong>標記 1 點壓力</strong>，並選擇你自己或近接距離內一名盟友，使其變為<em>隱形</em>。<em>隱形</em>生物除非透過魔法手段，否則無法被看見，且對其進行的攻擊擲骰具有劣勢。在此卡牌上放置數量等同於你施法屬性的指示物。當<em>隱形</em>生物採取一個行動時，從此卡牌消耗 1 個指示物。消耗最後一個指示物的行動結算後，此效果結束。</p><p class=\"Body-Foundation\">你同一時間只能維持一個生物的隱形。</p>",
+      "actions": {
+        "aIERmFBWCRLVv184": {
+          "name": "施放",
+          "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (10)</strong>。成功時，<strong>標記 1 點壓力</strong>，並選擇你自己或近接距離內一名盟友，使其變為<em>隱形</em>。<em>隱形</em>生物除非透過魔法手段，否則無法被看見，且對其進行的攻擊擲骰具有劣勢。在此卡牌上放置數量等同於你施法屬性的指示物。當<em>隱形</em>生物採取一個行動時，從此卡牌消耗 1 個指示物。消耗最後一個指示物的行動結算後，此效果結束。</p><p class=\"Body-Foundation\">你同一時間只能維持一個生物的隱形。</p>"
+        }
+      },
+      "effects": {
+        "bRJy0MoIPQEQOMzZ": {
+          "name": "隱形",
+          "description": "<p><em>隱形</em>生物除非透過魔法手段，否則無法被看見，且對其進行的攻擊擲骰具有劣勢。在此卡牌上放置數量等同於你施法屬性的指示物。當<em>隱形</em>生物採取一個行動時，從此卡牌消耗 1 個指示物。消耗最後一個指示物的行動結算後，此效果結束。</p>"
+        }
+      }
+    },
+    "O38MQMhJWdZnXi6b": {
+      "name": "知己知彼",
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">觀察一個生物時，你可以對其進行<strong>本能擲骰</strong>。成功時，<strong>消耗 1 點希望</strong>，並向 GM 詢問下列一組關於目標的資訊：</p><ul><li class=\"vertical-card-list-found\"><p>其未標記的 HP 與壓力。</p></li><li class=\"vertical-card-list-found\"><p>其難度與傷害門檻。</p></li><li class=\"vertical-card-list-found\">其戰術與標準攻擊傷害骰。</li><li class=\"vertical-card-list-found\"><p>其特性與經歷。</p></li></ul><p class=\"Body-Foundation-No-BOLDITALIC\">此外，成功時，你可以<strong>標記 1 點壓力</strong>，從 GM 的恐懼池中移除 1 點恐懼。</p>",
+      "actions": {
+        "CTIjJn5xFME0DCWm": {
+          "name": "本能擲骰",
+          "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">觀察一個生物時，你可以對其進行<strong>本能擲骰</strong>。成功時，<strong>消耗 1 點希望</strong>，並向 GM 詢問下列一組關於目標的資訊：</p><ul class=\"\"><li class=\"vertical-card-list-found\"><p>其未標記的 HP 與壓力。</p></li><li class=\"vertical-card-list-found\"><p>其難度與傷害門檻。</p></li><li class=\"vertical-card-list-found\">其戰術與標準攻擊傷害骰。</li><li class=\"vertical-card-list-found\"><p>其特性與經歷。</p></li></ul>"
+        },
+        "ADRUe0WJktpHFz1o": {
+          "name": "標記壓力",
+          "description": "<p>成功時，你可以<strong>標記 1 點壓力</strong>，從 GM 的恐懼池中移除 1 點恐懼。</p>"
+        }
+      }
+    },
+    "YWCRplmtwpCjpq5i": {
+      "name": "以身作則",
+      "description": "<p class=\"Body-Foundation\">當你對敵手造成傷害時，你可以<strong>標記 1 點壓力</strong>，並描述你如何鼓舞盟友。下一名對該敵手進行攻擊的 PC 可以清除 1 點壓力或獲得 1 點希望。</p>",
+      "actions": {
+        "h5j4TcmhwtAhPScT": {
+          "name": "標記壓力",
+          "description": "<p class=\"Body-Foundation\">當你對敵手造成傷害時，你可以<strong>標記 1 點壓力</strong>，並描述你如何鼓舞盟友。下一名對該敵手進行攻擊的 PC 可以清除 1 點壓力或獲得 1 點希望。</p>"
+        }
+      },
+      "effects": {
+        "BbBs2XYXMsLwkHKh": {
+          "name": "以身作則",
+          "description": "<p class=\"Body-Foundation\">下一名對該敵手進行攻擊的 PC 可以清除 1 點壓力或獲得 1 點希望。</p>"
+        }
+      }
+    },
+    "BdePs1ZWpZTZvY1Z": {
+      "name": "倚靠我",
+      "description": "<p class=\"Body-Foundation\">每長休一次，當你安慰或激勵一名行動擲骰失敗的盟友時，你們兩人都可以清除 2 點壓力。</p>",
+      "actions": {
+        "ByT4FdZX9YSLmKcL": {
+          "name": "療癒",
+          "description": "<p class=\"Body-Foundation\">每長休一次，當你安慰或激勵一名行動擲骰失敗的盟友時，你們兩人都可以清除 2 點壓力。</p>"
+        }
+      }
+    },
+    "OszbCj0jTqq2ADx9": {
+      "name": "生命守護",
+      "description": "<p><p class=\"Body-Foundation\"><strong>消耗 3 點</strong><tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\"><strong>希望</strong></tooltip>，並選擇<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"close\" nexus=\"daggerheart\">靠近</tooltip>距離內一名盟友。他們身上會被標記一道發光的守護符印。當該盟友將要進行<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"death\" nexus=\"daggerheart\">死亡</tooltip>行動時，改為清除 1 點<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hit-points\" nexus=\"daggerheart\">HP</tooltip>。        </p><p class=\"Body-Foundation\">此效果會在其使目標免於死亡行動、你對另一個目標施放生命守護，或你進行<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"long-rest\" nexus=\"daggerheart\">長休</tooltip>時結束。</p></p>",
+      "actions": {
+        "i99aNWZqVC8PHAIx": {
+          "name": "標記符印",
+          "description": "<p><strong>消耗 3 點希望</strong>，並選擇靠近距離內一名盟友。他們身上會被標記一道發光的守護符印。當該盟友將要進行死亡行動時，改為清除 1 點 HP。</p><p class=\"Body-Foundation\">此效果會在其使目標免於死亡行動、你對另一個目標施放生命守護，或你進行長休時結束。</p>"
+        }
+      },
+      "effects": {
+        "E7Ou4OMEy3TeK1Gf": {
+          "name": "生命守護",
+          "description": "<p>身上被標記一道發光的守護符印。當該盟友將要進行死亡行動時，改為清除 1 點 HP。</p><p class=\"Body-Foundation\">此效果會在其使目標免於死亡行動、你對另一個目標施放生命守護，或你進行長休時結束。</p>"
+        }
+      }
+    },
+    "TtGOtWkbr23VhHfH": {
+      "name": "具現之牆",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (15)</strong>。每次休息一次，成功時，<strong>消耗 1 點希望</strong>，在遙遠距離內兩點之間創造一道暫時的魔法牆。它最高可達 50 呎，並能以任意角度形成。路徑上的生物或物件會被推到你選擇的一側。此牆持續到你的下次休息，或你再次施放具現之牆為止。</p>",
+      "actions": {
+        "nFzMCrW7wuXCCmJW": {
+          "name": "消耗希望"
+        }
+      }
+    },
+    "dT95m0Jam8sWbeuC": {
+      "name": "集體偽裝",
+      "description": "<p class=\"Body-Foundation\">當你有數分鐘安靜時間可以專注時，你可以<strong>標記 1 點壓力</strong>，改變靠近距離內所有自願生物的外貌。他們的新形態必須大致擁有相同的身體構造與體型，可以是你曾見過的人或事物，也可以完全憑空捏造。偽裝中的生物在用來避免審視的風度擲骰上具有優勢。</p><p class=\"Body-Foundation\">啟動一個倒數 (8)。它會因 GM 選擇的後果而遞減。觸發時，偽裝解除。</p>",
+      "actions": {
+        "Gl41dsOBTG2p8qwo": {
+          "name": "施放",
+          "description": "<p>當你有數分鐘安靜時間可以專注時，你可以<strong>標記 1 點壓力</strong>，改變靠近距離內所有自願生物的外貌。他們的新形態必須大致擁有相同的身體構造與體型，可以是你曾見過的人或事物，也可以完全憑空捏造。偽裝中的生物在用來避免審視的風度擲骰上具有優勢。</p><p class=\"Body-Foundation\">啟動一個倒數 (8)。它會因 GM 選擇的後果而遞減。觸發時，偽裝解除。</p>"
+        },
+        "ZM96wFu3YuAeUXel": {
+          "name": "開始倒數",
+          "description": "<p>啟動一個<em>倒數 (8)</em>。它會因 GM 選擇的後果而遞減。觸發時，偽裝解除。</p>"
+        }
+      },
+      "effects": {
+        "HgF4n0idPcdz8Bi7": {
+          "name": "偽裝中",
+          "description": "<p>偽裝中的生物在用來避免審視的風度擲骰上具有優勢。</p>"
+        }
+      }
+    },
+    "ubpixIgZrJXKyM3b": {
+      "name": "群體迷醉",
+      "description": "<p class=\"Body-Foundation\">對遙遠距離內所有目標進行<strong>施法擲骰</strong>。你成功對抗的目標暫時處於<em>迷醉</em>狀態。目標處於<em>迷醉</em>狀態時，其注意力會固定在你身上，視野縮窄，除了你的聲音外聽不見任何聲響。<strong>標記 1 點壓力</strong>，迫使所有<em>迷醉</em>目標標記 1 點壓力，並結束此法術。</p>",
+      "actions": {
+        "r5eA3tAH7EplOQCP": {
+          "name": "迷醉"
+        },
+        "QhBaM0LU9tmSI3IO": {
+          "name": "標記壓力",
+          "description": "<p><strong>標記 1 點壓力</strong>，迫使所有<em>迷醉</em>目標標記 1 點壓力，並結束此法術。</p>"
+        }
+      },
+      "effects": {
+        "QNbnelRylVB0yCm0": {
+          "name": "迷醉",
+          "description": "<p>目標處於<em>迷醉</em>狀態時，其注意力會固定在你身上，視野縮窄，除了你的聲音外聽不見任何聲響。</p>"
+        }
+      }
+    },
+    "yAGTwXHUC3qxpTeK": {
+      "name": "工藝大師",
+      "description": "<p><p class=\"Body-Foundation\">你的兩個<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"experience\" nexus=\"daggerheart\">經歷</tooltip>永久獲得 +2 加值，或你的一個經歷永久獲得 +3 加值。然後將此卡牌永久放入你的寶庫。</p></p>"
+    },
+    "TGjR4vJVNbQRV8zr": {
+      "name": "修復之觸",
+      "description": "<p class=\"Body-Foundation\">你將手放在一個生物身上，引導治癒魔法癒合其傷口。當你能花幾分鐘專注於你正在幫助的目標時，你可以<strong>消耗 2 點希望</strong>，為其清除 1 點 HP 或 1 點壓力。</p><p class=\"Body-Foundation\">每長休一次，當你在這段治療時間中了解對方的新事物，或揭露關於自己的事時，你可以改為為其清除 2 點 HP 或 2 點壓力。</p>",
+      "actions": {
+        "sDoL9p1cpIx8Vdbb": {
+          "name": "治療 1 點 HP",
+          "description": "<p>當你能花幾分鐘專注於你正在幫助的目標時，你可以<strong>消耗 2 點希望</strong>，為其清除 1 點 HP 或 1 點壓力。</p>"
+        },
+        "NCDSgZBLoq9fQvku": {
+          "name": "治療 1 點壓力"
+        },
+        "FsbOSV8eR2PEb1aS": {
+          "name": "治療 2 點 HP",
+          "description": "<p>當你能花幾分鐘專注於你正在幫助的目標時，你可以<strong>消耗 2 點希望</strong>，為其清除 1 點 HP 或 1 點壓力。</p><p class=\"Body-Foundation\">每長休一次，當你在這段治療時間中了解對方的新事物，或揭露關於自己的事時，你可以改為為其清除 2 點 HP 或 2 點壓力。</p>"
+        },
+        "mqDV9s6oMRQjJF4U": {
+          "name": "治療 2 點壓力",
+          "description": "<p>當你能花幾分鐘專注於你正在幫助的目標時，你可以<strong>消耗 2 點希望</strong>，為其清除 1 點 HP 或 1 點壓力。</p><p class=\"Body-Foundation\">每長休一次，當你在這段治療時間中了解對方的新事物，或揭露關於自己的事時，你可以改為為其清除 2 點 HP 或 2 點壓力。</p>"
+        }
+      }
+    },
+    "FXLsB3QbQvTtqX5B": {
+      "name": "午夜精魂",
+      "description": "<p class=\"Body-Foundation\"><strong>消耗 1 點希望</strong>，召喚一個人形大小的精魂；直到你的下次休息前，它可以為你移動或搬運物品。</p><p class=\"Body-Foundation\">你也可以派它攻擊一名敵手。這麼做時，對非常遙遠距離內一個目標進行<strong>施法擲骰</strong>。成功時，精魂移動到該目標的近接距離。擲數量等同於你施法屬性的 <strong>d6</strong>，並對目標造成等量魔法傷害。隨後精魂消散。你同一時間只能擁有一個精魂。</p>",
+      "actions": {
+        "BDKCP4FvntHkYqXp": {
+          "name": "召喚精魂",
+          "description": "<p><strong>消耗 1 點希望</strong>，召喚一個人形大小的精魂；直到你的下次休息前，它可以為你移動或搬運物品。</p>"
+        },
+        "YVSMa2Igxp6DhNpG": {
+          "name": "攻擊敵手",
+          "description": "<p>你也可以派它攻擊一名敵手。這麼做時，對非常遙遠距離內一個目標進行<strong>施法擲骰</strong>。成功時，精魂移動到該目標的近接距離。擲數量等同於你施法屬性的 <strong>d6</strong>，並對目標造成等量魔法傷害。隨後精魂消散。你同一時間只能擁有一個精魂。</p>"
+        }
+      }
+    },
+    "uSyGKVxOJcnp28po": {
+      "name": "午夜眷顧",
+      "description": "<p class=\"Body-Foundation\">當你配置中的領域卡有 4 張或以上來自午夜領域時，獲得下列益處：</p><ul><li class=\"vertical-card-list-found\"><p>每次休息一次，當你有 0 點希望且 GM 將獲得 1 點恐懼時，你可以改為獲得 1 點希望。</p></li><li class=\"vertical-card-list-found\"><p>當你成功攻擊時，你可以<strong>標記 1 點壓力</strong>，將你的恐懼骰結果加入傷害擲骰。</p></li></ul>",
+      "actions": {
+        "ksl1CcxcuwYxObiS": {
+          "name": "獲得希望",
+          "description": "<p>每次休息一次，當你有 0 點希望且 GM 將獲得 1 點恐懼時，你可以改為獲得 1 點希望。</p>"
+        },
+        "Ky5wcwBqgm5bJCK1": {
+          "name": "標記壓力",
+          "description": "<p>當你成功攻擊時，你可以<strong>標記 1 點壓力</strong>，將你的恐懼骰結果加入傷害擲骰。</p>"
+        }
+      },
+      "effects": {
+        "sNBuI2xIZAI4RgZy": {
+          "name": "午夜眷顧",
+          "description": "<p class=\"Body-Foundation\">當你配置中的領域卡有 4 張或以上來自午夜領域時，獲得下列益處：</p><ul><li class=\"vertical-card-list-found\"><p>每次休息一次，當你有 0 點希望且 GM 將獲得 1 點恐懼時，你可以改為獲得 1 點希望。</p></li><li class=\"vertical-card-list-found\"><p>當你成功攻擊時，你可以<strong>標記 1 點壓力</strong>，將你的恐懼骰結果加入傷害擲骰。</p></li></ul>"
+        }
+      }
+    },
+    "Tag303LoRNC5zGgl": {
+      "name": "自然魔寵",
+      "description": "<p class=\"Body-Foundation\"><strong>消耗 1 點希望</strong>，召喚一個小型自然精魂或林間小生物到你身邊，直到你的下次休息、你再次施放自然魔寵，或該魔寵成為攻擊目標為止。若你<strong>額外消耗 1 點希望</strong>，你可以召喚會飛行的魔寵。你可以與其溝通，進行<strong>施法擲骰</strong>來命令其執行簡單任務，並<strong>標記 1 點壓力</strong>來透過其眼睛觀看。</p><p class=\"Body-Foundation\">當你對魔寵近接距離內的一名敵手造成傷害時，將一顆 <strong>d6</strong> 加入你的傷害擲骰。</p>",
+      "actions": {
+        "BhVDgty2nqoOhn97": {
+          "name": "召喚魔寵",
+          "description": "<p><strong>消耗 1 點希望</strong>，召喚一個小型自然精魂或林間小生物到你身邊，直到你的下次休息、你再次施放自然魔寵，或該魔寵成為攻擊目標為止。若你<strong>額外消耗 1 點希望</strong>，你可以召喚會飛行的魔寵。</p>"
+        },
+        "kHAwq8lfsEPd9Qga": {
+          "name": "執行任務",
+          "description": "<p>你可以與其溝通，進行<strong>施法擲骰</strong>來命令其執行簡單任務。</p>"
+        },
+        "8Y03LcPgXF30DfzZ": {
+          "name": "透過眼睛觀看",
+          "description": "<p><strong>標記 1 點壓力</strong>來透過其眼睛觀看。</p><p class=\"Body-Foundation\"></p>"
+        }
+      },
+      "effects": {
+        "0BumAWKw2aK4A5al": {
+          "name": "魔寵傷害"
+        }
+      }
+    },
+    "atWLorlCOxcrq8WB": {
+      "name": "自然之語",
+      "description": "<p class=\"Body-Foundation\">你能說自然世界的語言。當你想與周遭植物和動物交談時，進行<strong>本能擲骰 (12)</strong>。成功時，它們會告訴你它們知道的資訊。若擲骰帶有恐懼，它們的知識可能有限，或需要付出代價。</p><p class=\"Body-Foundation\">此外，當你身處自然環境中，在你進行施法擲骰前，可以<strong>消耗 1 點希望</strong>，使該擲骰獲得 +2 加值。</p>",
+      "actions": {
+        "qQEeyIGs0wKjW3a1": {
+          "name": "與自然交談",
+          "description": "<p>你能說自然世界的語言。當你想與周遭植物和動物交談時，進行<strong>本能擲骰 (12)</strong>。成功時，它們會告訴你它們知道的資訊。若擲骰帶有恐懼，它們的知識可能有限，或需要付出代價。</p>"
+        },
+        "IIJC4HGdilVv3YMo": {
+          "name": "獲得加值",
+          "description": "<p>此外，當你身處自然環境中，在你進行施法擲骰前，可以<strong>消耗 1 點希望</strong>，使該擲骰獲得 +2 加值。</p>"
+        }
+      },
+      "effects": {
+        "0JYDk5CQ66bHGQO0": {
+          "name": "施法加值"
+        }
+      }
+    },
+    "McdncxmO9K1YNP7Y": {
+      "name": "絕不被搶戲",
+      "description": "<p class=\"Body-Foundation\">當你因攻擊標記 1 點或更多 HP 時，你可以<strong>標記 1 點壓力</strong>，在此卡牌上放置數量等同於你所標記 HP 數量的指示物。你的下一次成功攻擊，每有 1 個此卡牌上的指示物，傷害擲骰便獲得 +5 加值，然後清除所有指示物。</p>",
+      "actions": {
+        "R5wGBhMUcnhCsfH2": {
+          "name": "標記壓力（1 個指示物）",
+          "description": "<p>當你因攻擊標記 1 點或更多 HP 時，你可以<strong>標記 1 點壓力</strong>，在此卡牌上放置數量等同於你所標記 HP 數量的指示物。你的下一次成功攻擊，每有 1 個此卡牌上的指示物，傷害擲骰便獲得 +5 加值，然後清除所有指示物。</p>"
+        },
+        "Mne0mqkibrTGwPYR": {
+          "name": "標記壓力（2 個指示物）",
+          "description": "<p>當你因攻擊標記 1 點或更多 HP 時，你可以<strong>標記 1 點壓力</strong>，在此卡牌上放置數量等同於你所標記 HP 數量的指示物。你的下一次成功攻擊，每有 1 個此卡牌上的指示物，傷害擲骰便獲得 +5 加值，然後清除所有指示物。</p>"
+        },
+        "En7AF3g51P9ud9qj": {
+          "name": "標記壓力（3 個指示物）",
+          "description": "<p>當你因攻擊標記 1 點或更多 HP 時，你可以<strong>標記 1 點壓力</strong>，在此卡牌上放置數量等同於你所標記 HP 數量的指示物。你的下一次成功攻擊，每有 1 個此卡牌上的指示物，傷害擲骰便獲得 +5 加值，然後清除所有指示物。</p>"
+        },
+        "WuPJlQ0wSRlGGIkh": {
+          "name": "標記壓力（4 個指示物）",
+          "description": "<p>當你因攻擊標記 1 點或更多 HP 時，你可以<strong>標記 1 點壓力</strong>，在此卡牌上放置數量等同於你所標記 HP 數量的指示物。你的下一次成功攻擊，每有 1 個此卡牌上的指示物，傷害擲骰便獲得 +5 加值，然後清除所有指示物。</p>"
+        }
+      },
+      "effects": {
+        "3eTaSgHlmNDcymnW": {
+          "name": "絕不被搶戲（4 個指示物）",
+          "description": "<p>你的傷害擲骰獲得 +20 加值。</p>"
+        },
+        "C6e1T2oEx6PFoRUP": {
+          "name": "絕不被搶戲（1 個指示物）",
+          "description": "<p>你的傷害擲骰獲得 +5 加值。</p>"
+        },
+        "bMMxsBungVYB1rI8": {
+          "name": "絕不被搶戲（2 個指示物）",
+          "description": "<p>你的傷害擲骰獲得 +10 加值。</p>"
+        },
+        "tsQRbrurzi8iqs0o": {
+          "name": "絕不被搶戲（3 個指示物）",
+          "description": "<p>你的傷害擲骰獲得 +15 加值。</p>"
+        }
+      }
+    },
+    "zcldCuqOg3dphUVI": {
+      "name": "夜魘",
+      "description": "<p class=\"Body-Foundation\">每長休一次，選擇非常靠近距離內任意數量的目標，使其將你感知為惡夢般的恐怖存在。這些目標必須成功通過反應擲骰 (16)，否則暫時處於<em>驚駭</em>狀態。處於<em>驚駭</em>狀態時，他們也處於<em>脆弱</em>狀態。從 GM 竊取數量等同於<em>驚駭</em>目標數量的恐懼（最多不超過 GM 恐懼池中的恐懼數量）。擲數量等同於所竊取恐懼的 <strong>d6</strong>，並對每個<em>驚駭</em>目標造成合計傷害。棄掉竊取的恐懼。</p>",
+      "actions": {
+        "e4A6GQERsn08IBby": {
+          "name": "驚駭"
+        },
+        "ELzQvftGxZigPkBH": {
+          "name": "竊取恐懼",
+          "description": "<p>從 GM 竊取數量等同於<em>驚駭</em>目標數量的恐懼（最多不超過 GM 恐懼池中的恐懼數量）。擲數量等同於所竊取恐懼的 <strong>d6</strong>，並對每個<em>驚駭</em>目標造成合計傷害。棄掉竊取的恐懼。</p>"
+        }
+      },
+      "effects": {
+        "32j3ZeNMMCk1QLlM": {
+          "name": "驚駭",
+          "description": "<p>處於驚駭狀態時，他們也處於脆弱狀態。</p>"
+        }
+      }
+    },
+    "xheQZOIYp0ERQhT9": {
+      "name": "還不夠好",
+      "description": "<p><p class=\"Body-Foundation\">當你擲傷害骰時，你可以重擲任何結果為 1 或 2 的骰子。</p></p>"
+    },
+    "IqxzvvjZiYbgx21A": {
+      "name": "聲名狼藉",
+      "description": "<p class=\"Body-Foundation\">人們知道你是誰、做過什麼，也因此以不同方式對待你。當你利用自己的惡名取得想要的東西時，你可以在擲骰前<strong>標記 1 點壓力</strong>，使結果獲得 +10 加值。不論你走到哪裡，飲食永遠免費；你購買其他所有東西時，價格都降低一袋金幣（最低降至一把金幣）。</p><p class=\"Body-Foundation\">此卡牌不計入你配置的 5 張領域卡上限，且不能放入你的寶庫。</p>",
+      "actions": {
+        "Cb39VXOUPVWl3ea4": {
+          "name": "獲得加值",
+          "description": "<p class=\"Body-Foundation\">當你利用自己的惡名取得想要的東西時，你可以在擲骰前<strong>標記 1 點壓力</strong>，使結果獲得 +10 加值。</p><p class=\"Body-Foundation\">此卡牌不計入你配置的 5 張領域卡上限，且不能放入你的寶庫。</p>"
+        }
+      }
+    },
+    "zbxPl81kbWEegKQN": {
+      "name": "懸於一線",
+      "description": "<p class=\"Body\">當你有 2 點或更少未標記 HP 時，你不會受到輕傷。</p>",
+      "effects": {
+        "UJTsJlnhi5Zi0XQ2": {
+          "name": "懸於一線",
+          "description": "<p class=\"Body\">當你有 2 點或更少未標記 HP 時，你不會受到輕傷。</p>"
+        }
+      }
+    },
+    "I7pNsQ9Yx6mRJX4V": {
+      "name": "猛攻",
+      "description": "<p class=\"Body-Foundation\">當你使用武器成功攻擊時，你造成的傷害永遠不會低於目標的重傷門檻（目標最少總是標記 2 點 HP）。</p><p class=\"Body-Foundation\">此外，當你武器距離內的一個生物以未包含你的攻擊對盟友造成傷害時，你可以<strong>標記 1 點壓力</strong>，迫使其進行反應擲骰 (15)。失敗時，目標必須標記 1 點 HP。</p>",
+      "actions": {
+        "MxaqNvY9IfWnFe5P": {
+          "name": "標記 1 點壓力",
+          "description": "<p class=\"Body-Foundation\">當你使用武器成功攻擊時，你造成的傷害永遠不會低於目標的重傷門檻（目標最少總是標記 2 點 HP）。</p><p class=\"Body-Foundation\">此外，當你武器距離內的一個生物以未包含你的攻擊對盟友造成傷害時，你可以<strong>標記 1 點壓力</strong>，迫使其進行反應擲骰 (15)。失敗時，目標必須標記 1 點 HP。</p>"
+        }
+      }
+    },
+    "iEBLySZD9z8CLdz7": {
+      "name": "壓倒性氣場",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (15)</strong>，以魔法強化你的氣場。成功時，<strong>消耗 2 點希望</strong>，使你的風度等同於你的施法屬性，直到你的下次長休。</p><p class=\"Body-Foundation\">此法術啟用期間，敵手以你為攻擊目標時，必須標記 1 點壓力。</p>",
+      "actions": {
+        "r2XblKJyZyamOOXq": {
+          "name": "施放",
+          "description": "<p>進行<strong>施法擲骰 (15)</strong>，以魔法強化你的氣場。成功時，<strong>消耗 2 點希望</strong>，使你的風度等同於你的施法屬性，直到你的下次長休。此法術啟用期間，敵手以你為攻擊目標時，必須標記 1 點壓力。</p>"
+        }
+      },
+      "effects": {
+        "ba9GO4NtQHYkaRR9": {
+          "name": "壓倒性氣場",
+          "description": "<p>你的風度等同於你的施法屬性，直到你的下次長休。<br />此法術啟用期間，敵手以你為攻擊目標時，必須標記 1 點壓力。</p>"
+        }
+      }
+    },
+    "0vdpIn06ifF3xxqZ": {
+      "name": "幻影撤退",
+      "description": "<p class=\"Body-Foundation\"><strong>消耗 1 點希望</strong>，在你目前站立的位置啟動幻影撤退。在你的下次休息前，你可以隨時<strong>再消耗 1 點希望</strong>，從所在位置消失，並重新出現在你啟動幻影撤退時站立的位置。你重新出現後，此法術結束。</p>",
+      "actions": {
+        "SE2C9Andtlw3OQLL": {
+          "name": "啟動",
+          "description": "<p><strong>消耗 1 點希望</strong>，在你目前站立的位置啟動幻影撤退。</p>"
+        },
+        "1AJRAbFtDx8Pm26q": {
+          "name": "撤退",
+          "description": "<p><strong>再消耗 1 點希望</strong>，在你的下次休息前隨時從所在位置消失，並重新出現在你啟動幻影撤退時站立的位置。你重新出現後，此法術結束。</p><p></p>"
+        }
+      }
+    },
+    "HdgZUfWd7Hyj7nBW": {
+      "name": "撬鎖扒竊",
+      "description": "<p class=\"Body-Foundation\">當你進行用來撬開非魔法鎖、解除非魔法陷阱，或從目標身上竊取物品（無論是透過潛行或強行奪取）的行動擲骰時，具有優勢。</p>",
+      "effects": {
+        "6IkjF8qNR0NVvvv8": {
+          "name": "撬鎖扒竊",
+          "description": "<p>當你進行用來撬開非魔法鎖、解除非魔法陷阱，或從目標身上竊取物品（無論是透過潛行或強行奪取）的行動擲骰時，具有優勢。</p>"
+        }
+      }
+    },
+    "9a6xP5pxhVvdugk9": {
+      "name": "植物支配",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (18)</strong>。每長休一次，成功時，你重塑自然世界，改變你遙遠距離內任意位置的周遭植物。例如，你可以讓樹木瞬間生長、在濃密藤蔓中清出道路，或創造一面根牆。</p>",
+      "actions": {
+        "7yUMXSJVnDBB25jP": {
+          "name": "重塑自然世界",
+          "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (18)</strong>。每長休一次，成功時，你重塑自然世界，改變你遙遠距離內任意位置的周遭植物。例如，你可以讓樹木瞬間生長、在濃密藤蔓中清出道路，或創造一面根牆。</p>"
+        }
+      }
+    },
+    "aC43NiFQLpOADyjO": {
+      "name": "預兆",
+      "description": "<p><p class=\"Body-Foundation\">你可以引導奧祕能量，看見未來的景象。每<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"long-rest\" nexus=\"daggerheart\">長休</tooltip>一次，在 GM 告知你一次擲骰的後果後，你可以立刻撤回該行動與後果，視為它們從未發生，並改為採取另一個行動。</p></p>",
+      "actions": {
+        "OR0EkGeqY25BhO1h": {
+          "name": "撤回行動",
+          "description": "<p>每長休一次，在 GM 告知你一次擲骰的後果後，你可以立刻撤回該行動與後果，視為它們從未發生，並改為採取另一個行動。</p>"
+        }
+      }
+    },
+    "1p1cOmbnRd5CoKBp": {
+      "name": "守護爆破",
+      "description": "<p><p class=\"Body-Foundation\">對<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"melee\" nexus=\"daggerheart\">近接</tooltip>距離內所有目標進行<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>施法擲骰</strong></tooltip>。你成功對抗的目標會被逼退到<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">遙遠</tooltip>距離，並使用你的施法屬性受到 <strong>d8+3</strong> 魔法傷害。 </p></p>",
+      "actions": {
+        "QiUrqjOnvkzIymzC": {
+          "name": "施放",
+          "description": "<p>對近接距離內所有目標進行<strong>施法擲骰</strong>。你成功對抗的目標會被逼退到遙遠距離，並使用你的施法屬性受到 <strong>d8+3</strong> 魔法傷害。</p>"
+        }
+      }
+    },
+    "GRL0cvs96vrTDckZ": {
+      "name": "怒氣升騰",
+      "description": "<p class=\"Body-Foundation\">在你進行攻擊前，你可以<strong>標記 1 點壓力</strong>，使你的傷害擲骰獲得等同於你力量兩倍的加值。</p><p class=\"Body-Foundation\">每次攻擊中，你可以使用怒氣升騰兩次。</p>",
+      "actions": {
+        "LmjwPg03xLnoGTHm": {
+          "name": "標記壓力",
+          "description": "<p>你可以<strong>標記 1 點壓力</strong>，使你的傷害擲骰獲得等同於你力量兩倍的加值。</p>"
+        }
+      },
+      "effects": {
+        "bq1MhcmoP6Wo5CXF": {
+          "name": "怒氣升騰",
+          "description": "<p>你的下一次攻擊，其傷害擲骰獲得等同於你力量兩倍的加值。</p>"
+        },
+        "t6SIjQxB6UBUJ98f": {
+          "name": "怒氣升騰（2）"
+        }
+      }
+    },
+    "Ucenef6JpjQxwXni": {
+      "name": "刃雨",
+      "description": "<p class=\"Body-Foundation\"><strong>消耗 1 點希望</strong>進行<strong>施法擲骰</strong>，召出投擲刀刃，攻擊非常靠近距離內所有目標。你成功對抗的目標使用你的熟練受到 <strong>d8+2</strong> 魔法傷害。</p><p class=\"Body-Foundation\">若你命中的目標處於<em>脆弱</em>狀態，他們額外受到 <strong>1d8</strong> 傷害。</p>",
+      "actions": {
+        "WTnjKQs2uI1TuF9r": {
+          "name": "施放",
+          "description": "<p><strong>消耗 1 點希望</strong>進行<strong>施法擲骰</strong>，召出投擲刀刃，攻擊非常靠近距離內所有目標。你成功對抗的目標使用你的熟練受到 <strong>d8+2</strong> 魔法傷害。</p>"
+        }
+      }
+    },
+    "tceJDcCUefrMS2Ov": {
+      "name": "快速還擊",
+      "description": "<p class=\"Body-Foundation\">當近接距離內對你進行的一次攻擊失敗時，你可以<strong>標記 1 點壓力</strong>並抓住機會，對攻擊者造成你一把啟用武器的武器傷害。</p>",
+      "actions": {
+        "4mdm2rcPDfm8tEIA": {
+          "name": "標記壓力",
+          "description": "<p class=\"Body-Foundation\">當近接距離內對你進行的一次攻擊失敗時，你可以<strong>標記 1 點壓力</strong>並抓住機會，對攻擊者造成你一把啟用武器的武器傷害。</p>"
+        }
+      }
+    },
+    "MCgNRlh0s5XUPCfl": {
+      "name": "收割者打擊",
+      "description": "<p class=\"Body-Foundation\">每長休一次，<strong>消耗 1 點希望</strong>來進行攻擊擲骰。GM 會告訴你距離內有哪些目標會被這次擲骰成功命中。選擇其中一個目標，迫使其標記 5 點 HP。</p>",
+      "actions": {
+        "bFW8Qgv6fUswbA6s": {
+          "name": "消耗 1 點希望",
+          "description": "<p class=\"Body-Foundation\">每長休一次，<strong>消耗 1 點希望</strong>來進行攻擊擲骰。GM 會告訴你距離內有哪些目標會被這次擲骰成功命中。選擇其中一個目標，迫使其標記 5 點 HP。</p>"
+        }
+      }
+    },
+    "iYNVTB7uAD1FTCZu": {
+      "name": "安撫",
+      "description": "<p class=\"Body-Foundation\">每次休息一次，當一名盟友嘗試行動擲骰後、後果發生前，你可以提供協助或支持的話語。這麼做時，該盟友可以重擲其骰子。</p>",
+      "actions": {
+        "QZGSuYgLE6BMbFsD": {
+          "name": "安撫",
+          "description": "<p>每次休息一次，當一名盟友嘗試行動擲骰後、後果發生前，你可以提供協助或支持的話語。這麼做時，該盟友可以重擲其骰子。</p>"
+        }
+      }
+    },
+    "2ooUo2yoilGifY81": {
+      "name": "魯莽",
+      "description": "<p class=\"Body-Foundation\"><strong>標記 1 點壓力</strong>，使一次攻擊具有優勢。</p>",
+      "actions": {
+        "1vOYZjiUbRBmLcVr": {
+          "name": "標記 1 點壓力",
+          "description": "<p class=\"Body-Foundation\"><strong>標記 1 點壓力</strong>，使一次攻擊具有優勢。</p>"
+        }
+      }
+    },
+    "gsiQFT6q3WOgqerJ": {
+      "name": "復原",
+      "description": "<p class=\"Body-Foundation\">短休期間，你可以改為選擇一個長休休整行動。你可以<strong>消耗 1 點希望</strong>，讓一名盟友也如此做。</p>",
+      "actions": {
+        "ASZpyf3WqjgbjBl6": {
+          "name": "消耗希望",
+          "description": "<p class=\"Body-Foundation\">短休期間，你可以改為選擇一個長休休整行動。你可以<strong>消耗 1 點希望</strong>，讓一名盟友也如此做。</p>"
+        }
+      },
+      "effects": {
+        "7GsHTQCtNB8PEVgr": {
+          "name": "復原",
+          "description": "<p class=\"Body-Foundation\">短休期間，你可以改為選擇一個長休休整行動。</p>"
+        },
+        "smTjINqIldErFD3q": {
+          "name": "復原（盟友）",
+          "description": "<p class=\"Body-Foundation\">本次短休期間，你可以改為選擇一個長休休整行動。</p>"
+        }
+      }
+    },
+    "HtWx5IIemCoorMj2": {
+      "name": "回春屏障",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (15)</strong>。每次休息一次，成功時，在你周圍非常靠近距離處創造一道暫時的防護能量屏障。施放此法術時，屏障內的你與所有盟友清除 <strong>1d4</strong> HP。屏障存在期間，你與屏障內所有盟友對來自屏障外的物理傷害具有傷害抗性。</p><p class=\"Body-Foundation\">當你移動時，屏障會跟隨你。</p>",
+      "actions": {
+        "XdAwXl2uWNinInFe": {
+          "name": "施放"
+        }
+      },
+      "effects": {
+        "obul9k0P4CjFuxJD": {
+          "name": "回春屏障",
+          "description": "<p>屏障存在期間，施法者與屏障內所有盟友對來自屏障外的物理傷害具有傷害抗性。當施法者移動時，屏障會跟隨他們。</p>"
+        }
+      }
+    },
+    "wUQFsRtww18naYaq": {
+      "name": "恢復",
+      "description": "<p class=\"Body-Foundation\">長休後，在此卡牌上放置數量等同於你施法屬性的指示物。觸碰一個生物並消耗任意數量的指示物；每消耗 1 個指示物，便為其清除 2 點 HP 或 2 點壓力。</p><p class=\"Body-Foundation\">你也可以在觸碰一個生物時，從此卡牌消耗 1 個指示物，清除<em>脆弱</em>狀態，或治癒一項物理或魔法病症（GM 可能依病症強度要求額外指示物）。</p><p class=\"Body-Foundation\">當你進行長休時，清除所有未消耗的指示物。</p>",
+      "actions": {
+        "udmHKUtCDClxeB4h": {
+          "name": "治療 HP",
+          "description": "<p>觸碰一個生物並消耗任意數量的指示物；每消耗 1 個指示物，便為其清除 2 點 HP 或 2 點壓力。</p>"
+        },
+        "TvF88tS5x3Yof8Q1": {
+          "name": "減少壓力",
+          "description": "<p>觸碰一個生物並消耗任意數量的指示物；每消耗 1 個指示物，便為其清除 2 點 HP 或 2 點壓力。</p>"
+        },
+        "LFDgLQ2CjnBEoTH9": {
+          "name": "移除狀態",
+          "description": "<p>你也可以在觸碰一個生物時，從此卡牌消耗 1 個指示物，清除<em>脆弱</em>狀態，或治癒一項物理或魔法病症（GM 可能依病症強度要求額外指示物）。</p>"
+        }
+      }
+    },
+    "z30ciOwQI7g3tHla": {
+      "name": "復活",
+      "description": "<p><p class=\"Body-Foundation\">進行<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>施法擲骰</strong></tooltip><strong> (20)</strong>。成功時，使一個死亡未超過 100 年的生物完全恢復。然後擲一顆 <strong>d6</strong>。若結果為 5 或更低，將此卡牌永久放入你的<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">寶庫</tooltip>。</p><p class=\"Body-Foundation\">失敗時，你一週內不能再次施放復活。</p></p>",
+      "actions": {
+        "znSDInMjOlFZn7Vp": {
+          "name": "施放",
+          "description": "<p>進行<strong>施法擲骰 (20)</strong>。成功時，使一個死亡未超過 100 年的生物完全恢復。</p>"
+        },
+        "NurXUfoPDSVptejR": {
+          "name": "保留卡牌",
+          "description": "<p>然後擲一顆 <strong>d6</strong>。若結果為 5 或更低，將此卡牌永久放入你的寶庫。失敗時，你一週內不能再次施放復活。</p>"
+        }
+      }
+    },
+    "vd5STqX29RpYbGxa": {
+      "name": "裂隙行者",
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">進行<strong>施法擲骰 (15)</strong>。成功時，你在目前站立的地面放置一道奧祕標記。下次你成功施放裂隙行者時，空間裂隙會開啟，提供安全通道，回到放置標記的精確位置。此裂隙會持續開啟，直到你選擇關閉它，或你施放另一個法術。</p><p class=\"Body-Foundation-No-BOLDITALIC\">你可以隨時放棄此法術，以再次施放裂隙行者並在新位置放置標記。</p>",
+      "actions": {
+        "KV6Vt4prS15q2UV9": {
+          "name": "施放",
+          "description": "<p>進行<strong>施法擲骰 (15)</strong>。成功時，你在目前站立的地面放置一道奧祕標記。下次你成功施放裂隙行者時，空間裂隙會開啟，提供安全通道，回到放置標記的精確位置。此裂隙會持續開啟，直到你選擇關閉它，或你施放另一個法術。</p><p>你可以隨時放棄此法術，以再次施放裂隙行者並在新位置放置標記。</p>"
+        }
+      }
+    },
+    "oDIZoC4l19Nli0Fj": {
+      "name": "奮起",
+      "description": "<p class=\"Body-Foundation\">你的致命門檻獲得等同於你熟練的加值。</p><p class=\"Body-Foundation\">當你因攻擊標記 1 點或更多 HP 時，清除 1 點壓力。</p>",
+      "actions": {
+        "DAsnjDomrlupo1aw": {
+          "name": "清除壓力",
+          "description": "<p class=\"Body-Foundation\">當你因攻擊標記 1 點或更多 HP 時，清除 1 點壓力。</p>"
+        }
+      },
+      "effects": {
+        "ulQpnnRFwW4BwMlE": {
+          "name": "奮起",
+          "description": "<p>你的致命門檻獲得等同於你熟練的加值。</p>"
+        }
+      }
+    },
+    "pcbYD33rBBdAo5f9": {
+      "name": "振奮打擊",
+      "description": "<p class=\"Body-Foundation\">每次休息一次，當你在攻擊上大成功時，你與所有能看見或聽見你的盟友可以清除 1 點 HP 或 <strong>1d4</strong> 點壓力。</p>",
+      "actions": {
+        "rnt24R8xyeyBrJS0": {
+          "name": "大成功",
+          "description": "<p class=\"Body-Foundation\">每次休息一次，當你在攻擊上大成功時，你與所有能看見或聽見你的盟友可以清除 1 點 HP 或 <strong>1d4</strong> 點壓力。</p>"
+        }
+      }
+    },
+    "GEhBUmv9Bj7oJfHk": {
+      "name": "符文守護",
+      "description": "<p><p class=\"Body-Foundation\">你有一件極具個人意義的小飾物，可以注入防護魔法，並由你或一名盟友持有作為護符。描述它是什麼，以及它為何對你重要。護符持有者可以消耗 1 點<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\">希望</tooltip>，使即將受到的傷害減少 <strong>1d8</strong>。 </p><p class=\"Body-Foundation\">若守護骰結果為 8，護符的力量在本回合降低傷害後結束。它可以在你的下次休息時免費重新充能。</p></p>",
+      "actions": {
+        "VwtkvnNeU9tZQMDT": {
+          "name": "降低傷害",
+          "description": "<p>護符持有者可以消耗 1 點希望，使即將受到的傷害減少 <strong>1d8</strong>。</p><p class=\"Body-Foundation\">若守護骰結果為 8，護符的力量在本回合降低傷害後結束。它可以在你的下次休息時免費重新充能。</p>"
+        }
+      }
+    },
+    "lmBLMPuR8qLbuzNf": {
+      "name": "安全庇護所",
+      "description": "<p class=\"Body-Foundation\">當你有幾分鐘平靜時間可以專注時，你可以<strong>消耗 2 點希望</strong>，召喚你的安全庇護所；這是一座大型跨維度居所，你與盟友可以在其中避難。這麼做時，一扇魔法門會出現在靠近距離內某處。只有你選擇的生物可以進入。進入後，你可以使入口隱形。你與裡面的任何人都隨時可以離開。一旦你離開，必須再次召喚門口。</p><p class=\"Body-Foundation\">當你在自己的安全庇護所中休息時，你可以選擇一個額外休整行動。</p>",
+      "actions": {
+        "Q4397FZe96rIto0m": {
+          "name": "消耗希望",
+          "description": "<p class=\"Body-Foundation\">當你有幾分鐘平靜時間可以專注時，你可以<strong>消耗 2 點希望</strong>，召喚你的安全庇護所；這是一座大型跨維度居所，你與盟友可以在其中避難。這麼做時，一扇魔法門會出現在靠近距離內某處。只有你選擇的生物可以進入。進入後，你可以使入口隱形。你與裡面的任何人都隨時可以離開。一旦你離開，必須再次召喚門口。</p><p class=\"Body-Foundation\">當你在自己的安全庇護所中休息時，你可以選擇一個額外休整行動。</p>"
+        }
+      },
+      "effects": {
+        "UaqohKZnokIPLeYf": {
+          "name": "安全庇護所",
+          "description": "<p class=\"Body-Foundation\">當你在自己的安全庇護所中休息時，你可以選擇一個額外休整行動。</p>"
+        }
+      }
+    },
+    "VOSFaQHZbmhMyXwi": {
+      "name": "賢者眷顧",
+      "description": "<p class=\"Body-Foundation\">當你配置中的領域卡有 4 張或以上來自賢者領域時，獲得下列益處：</p><ul><li class=\"vertical-card-list\"><p>當你身處自然環境中，你的施法擲骰獲得 +2 加值。</p></li><li class=\"vertical-card-list\"><p>每次休息一次，當你進行使用敏捷或本能的擲骰時，可以使該屬性翻倍。你必須在擲骰前選擇如此做。</p><p></p></li></ul>",
+      "actions": {
+        "JVrYhunJ2qr5uOcx": {
+          "name": "敏捷翻倍",
+          "description": "<p>每次休息一次，當你進行使用敏捷或本能的擲骰時，可以使該屬性翻倍。你必須在擲骰前選擇如此做。</p>"
+        },
+        "zdu8GkVWby3nz8Pa": {
+          "name": "本能翻倍",
+          "description": "<p>每次休息一次，當你進行使用敏捷或本能的擲骰時，可以使該屬性翻倍。你必須在擲骰前選擇如此做。</p>"
+        }
+      },
+      "effects": {
+        "7zMpgedPII5GIYUl": {
+          "name": "強化施法",
+          "description": "<p>當你身處自然環境中，你的施法擲骰獲得 +2 加值。</p>"
+        },
+        "Mmax64mlLPYxJPB7": {
+          "name": "敏捷翻倍"
+        },
+        "p03IjcyigL4b2WD1": {
+          "name": "本能翻倍",
+          "description": "<p>每次休息一次，當你進行使用敏捷或本能的擲骰時，可以使該屬性翻倍。你必須在擲骰前選擇如此做。</p>"
+        }
+      }
+    },
+    "5bBU9jWHOuOY12lR": {
+      "name": "倉促脫身",
+      "description": "<p class=\"Body-Foundation\">每次休息一次，當近接距離內的一個生物將對你造成傷害時，你可以避開該攻擊，並安全移出該敵人的近接距離。</p>",
+      "actions": {
+        "lcEmS1XXO5wH54cQ": {
+          "name": "避開",
+          "description": "<p class=\"Body-Foundation\">每次休息一次，當近接距離內的一個生物將對你造成傷害時，你可以避開該攻擊，並安全移出該敵人的近接距離。</p>"
+        }
+      }
+    },
+    "ffPbSEvLuFrFsMxl": {
+      "name": "再振",
+      "description": "<p class=\"Body-Foundation\">每次休息一次，當你對敵手成功攻擊時，你可以清除 3 點壓力或 1 點 HP。帶有希望的成功時，你也可以為靠近距離內一名盟友清除 3 點壓力或 1 點 HP。</p>",
+      "actions": {
+        "1w6rcNGdI6H9wVIz": {
+          "name": "清除 3 點壓力",
+          "description": "<p class=\"Body-Foundation\">每次休息一次，當你對敵手成功攻擊時，你可以清除 3 點壓力或 1 點 HP。帶有希望的成功時，你也可以為靠近距離內一名盟友清除 3 點壓力或 1 點 HP。</p>"
+        },
+        "OIrSjtVdt4b2yJ2t": {
+          "name": "清除 HP",
+          "description": "<p>每次休息一次，當你對敵手成功攻擊時，你可以清除 3 點壓力或 1 點 HP。帶有希望的成功時，你也可以為靠近距離內一名盟友清除 3 點壓力或 1 點 HP。</p>"
+        }
+      }
+    },
+    "gZOMzskSOfeiXn54": {
+      "name": "感官投射",
+      "description": "<p><p class=\"Body-Foundation\">每次休息一次，進行<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>施法擲骰</strong></tooltip><strong> (15)</strong>。成功時，你進入一段視象，能清楚看見並聽見你曾去過的任意地點，如同此刻正站在那裡。你可以在視象中自由移動，不受物理身體的法則或阻礙限制。此法術無法被凡俗或魔法手段偵測。當你受到傷害或施放另一個法術時，會脫離此視象。</p></p>",
+      "actions": {
+        "DAM8Q4vezuUsz8xG": {
+          "name": "施放"
+        }
+      }
+    },
+    "kguhWlidhxe2GbT0": {
+      "name": "影縛",
+      "description": "<p class=\"Body-Foundation\">對非常靠近距離內所有敵手進行<strong>施法擲骰</strong>。你成功對抗的目標會因自身影子將其束縛在原地，而暫時<em>被縛</em>。</p>",
+      "actions": {
+        "Llr9uIDUCrfsiZNn": {
+          "name": "施放"
+        }
+      },
+      "effects": {
+        "RFB4V0V4bDJ6vCL2": {
+          "name": "被縛"
+        }
+      }
+    },
+    "A0XzD6MmBXYdk7Ps": {
+      "name": "暗影獵手",
+      "description": "<p class=\"Body\">在陰影掩護下，你的本領會被強化。當你籠罩於昏暗光線或黑暗中時，你的閃避獲得 +1 加值，且攻擊擲骰具有優勢。</p>",
+      "effects": {
+        "A6gMv7TbMu3nV3NT": {
+          "name": "暗影獵手閃避",
+          "description": "<p>當你籠罩於昏暗光線或黑暗中時，你的閃避獲得 +1 加值，且攻擊擲骰具有優勢。</p>"
+        },
+        "a1hDCNYDvF4dWt58": {
+          "name": "暗影獵手優勢提示"
+        }
+      }
+    },
+    "db4xV3YErHRslbVE": {
+      "name": "塑造材料",
+      "description": "<p class=\"Body-Foundation\"><strong>消耗 1 點希望</strong>，塑造一段你正在觸碰的天然材料（例如石頭、冰或木頭），使其符合你的目的。該材料區域不能比你更大。例如，你可以形成一件粗糙工具或創造一扇門。</p><p class=\"Body-Foundation\">你只能影響距離觸碰位置靠近距離內的材料。</p>",
+      "actions": {
+        "TQ830KcZOKCdTFuD": {
+          "name": "塑造",
+          "description": "<p><strong>消耗 1 點希望</strong>，塑造一段你正在觸碰的天然材料（例如石頭、冰或木頭），使其符合你的目的。該材料區域不能比你更大。例如，你可以形成一件粗糙工具或創造一扇門。</p><p class=\"Body-Foundation\">你只能影響距離觸碰位置靠近距離內的材料。</p>"
+        }
+      }
+    },
+    "8nRle10pw1HO8QVu": {
+      "name": "分擔負荷",
+      "description": "<p class=\"Body-Foundation\">每次休息一次，承受近接距離內一個自願生物的壓力。目標描述在你們之間的這一刻，哪些私密知識或情感透過心靈感應從其心中流露。將其任意數量已標記壓力轉移給你，然後每轉移 1 點壓力，你獲得 1 點希望。</p>",
+      "actions": {
+        "MjSx44ovuKBGVKGs": {
+          "name": "承受壓力",
+          "description": "<p class=\"Body-Foundation\">每次休息一次，承受近接距離內一個自願生物的壓力。目標描述在你們之間的這一刻，哪些私密知識或情感透過心靈感應從其心中流露。將其任意數量已標記壓力轉移給你，然後每轉移 1 點壓力，你獲得 1 點希望。</p>"
+        }
+      }
+    },
+    "rfIv6lln40Fh6EIl": {
+      "name": "護盾氣場",
+      "description": "<p><p class=\"Body-Foundation\"><strong>標記 1 點</strong><tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\"><strong>壓力</strong></tooltip>，對<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"very-close\" nexus=\"daggerheart\">非常靠近</tooltip>距離內一個目標施放防護氣場。當目標標記<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"armor-slot\" nexus=\"daggerheart\">護甲格</tooltip>時，他們額外降低一個門檻的攻擊嚴重度。若此法術使原本會受傷的生物改為不標記任何<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hit-points\" nexus=\"daggerheart\">HP</tooltip>，此效果結束。        </p><p class=\"Body-Foundation\">你同一時間只能維持一個生物的護盾氣場。</p></p>",
+      "actions": {
+        "vox5fIIFsOnraXgK": {
+          "name": "施放防護氣場",
+          "description": "<p><strong>標記 1 點壓力</strong>，對非常靠近距離內一個目標施放防護氣場。當目標標記護甲格時，他們額外降低一個門檻的攻擊嚴重度。若此法術使原本會受傷的生物改為不標記任何 HP，此效果結束。</p><p class=\"Body-Foundation\">你同一時間只能維持一個生物的護盾氣場。</p>"
+        }
+      },
+      "effects": {
+        "OQreUqdAfIt3V6uq": {
+          "name": "防護氣場",
+          "description": "<p>當目標標記護甲格時，他們額外降低一個門檻的攻擊嚴重度。若此法術使原本會受傷的生物改為不標記任何 HP，此效果結束。</p>"
+        }
+      }
+    },
+    "JwfhtgmmuRxg4zhI": {
+      "name": "甩開傷勢",
+      "description": "<p class=\"Body-Foundation\">當你將受到傷害時，你可以<strong>標記 1 點壓力</strong>，使該傷害的嚴重度降低一個門檻。這麼做時，擲一顆 <strong>d6</strong>。若結果為 3 或更低，將此卡牌放入你的寶庫。</p>",
+      "actions": {
+        "h9odg7Tk94O0M5l1": {
+          "name": "擲 d6",
+          "description": "<p class=\"Body-Foundation\">當你將受到傷害時，你可以<strong>標記 1 點壓力</strong>，使該傷害的嚴重度降低一個門檻。這麼做時，擲一顆 <strong>d6</strong>。若結果為 3 或更低，將此卡牌放入你的寶庫。</p>"
+        }
+      },
+      "effects": {
+        "5DTQDVU8Jy5Nnp5V": {
+          "name": "甩開傷勢",
+          "description": "<p class=\"Body-Foundation\">當你將受到傷害時，你可以<strong>標記 1 點壓力</strong>，使該傷害的嚴重度降低一個門檻。這麼做時，擲一顆 <strong>d6</strong>。若結果為 3 或更低，將此卡牌放入你的寶庫。</p>"
+        }
+      }
+    },
+    "RiuN0lMlfoTAhLJz": {
+      "name": "報應符印",
+      "description": "<p class=\"Body-Foundation\">以報應符印標記靠近距離內一名敵手。GM 獲得 1 點恐懼。當被標記的敵手對你或你的盟友造成傷害時，在此卡牌上放置一顆 <strong>d8</strong>。你可以持有數量等同於你等級的 <strong>d8</strong>。當你成功攻擊被標記的敵手時，擲此卡牌上的骰子，將總值加入你的傷害擲骰，然後清除這些骰子。當被標記的敵手敗北，或你再次施放報應符印時，此效果結束。</p>",
+      "actions": {
+        "Nhp93LBwnBg5DyY9": {
+          "name": "標記",
+          "description": "<p class=\"Body-Foundation\">以報應符印標記靠近距離內一名敵手。GM 獲得 1 點恐懼。當被標記的敵手對你或你的盟友造成傷害時，在此卡牌上放置一顆 <strong>d8</strong>。你可以持有數量等同於你等級的 <strong>d8</strong>。當你成功攻擊被標記的敵手時，擲此卡牌上的骰子，將總值加入你的傷害擲骰，然後清除這些骰子。當被標記的敵手敗北，或你再次施放報應符印時，此效果結束。</p>"
+        }
+      },
+      "effects": {
+        "pJntjutNO7bYX6td": {
+          "name": "報應符印",
+          "description": "<p class=\"Body-Foundation\">當被標記的敵手對你或你的盟友造成傷害時，在此卡牌上放置一顆 <strong>d8</strong>。你可以持有數量等同於你等級的 <strong>d8</strong>。當你成功攻擊被標記的敵手時，擲此卡牌上的骰子，將總值加入你的傷害擲骰，然後清除這些骰子。當被標記的敵手敗北，或你再次施放報應符印時，此效果結束。</p>"
+        }
+      }
+    },
+    "LWRkhNY968Cu2Zl5": {
+      "name": "招牌招式",
+      "description": "<p><p class=\"Body-Foundation\">命名並描述你的招牌戰鬥招式。每次休息一次，當你在正在採取的行動中施展此招牌招式時，你可以擲一顆<strong> d20</strong> 作為你的<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\">希望</tooltip>骰。成功時，清除 1 點<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\">壓力</tooltip>。</p></p>"
+    },
+    "U1uWJE94HZVudujz": {
+      "name": "懲擊",
+      "description": "<p class=\"Body-Foundation\">每次休息一次，<strong>消耗 3 點希望</strong>，為你的強力懲擊充能。你下一次使用武器成功攻擊時，將傷害擲骰結果翻倍。無論武器的傷害類型為何，此攻擊都造成魔法傷害。</p>",
+      "actions": {
+        "GYEbUY5m30Uw8yf5": {
+          "name": "懲擊充能",
+          "description": "<p>每次休息一次，<strong>消耗 3 點希望</strong>，為你的強力懲擊充能。你下一次使用武器成功攻擊時，將傷害擲骰結果翻倍。無論武器的傷害類型為何，此攻擊都造成魔法傷害。</p>"
+        }
+      },
+      "effects": {
+        "mqZSae8J9d7o3lon": {
+          "name": "懲擊",
+          "description": "<p>你下一次使用武器成功攻擊時，將傷害擲骰結果翻倍。無論武器的傷害類型為何，此攻擊都造成魔法傷害。</p>"
+        }
+      }
+    },
+    "QED2PDYePOSTbLtC": {
+      "name": "撫慰之言",
+      "description": "<p class=\"Body-Foundation\">短休期間，當你花時間安慰另一名角色，並對其使用照料傷口休整行動時，為該角色額外清除 1 點 HP。這麼做時，你也清除 2 點 HP。</p>",
+      "actions": {
+        "r9mQqwdwL6J15IEf": {
+          "name": "治療他人",
+          "description": "<p>短休期間，當你花時間安慰另一名角色，並對其使用照料傷口休整行動時，為該角色額外清除 1 點 HP。</p>"
+        },
+        "s4KRqnNHNrSsOoNi": {
+          "name": "治療自己",
+          "description": "<p>這麼做時，你也清除 2 點 HP。</p>"
+        }
+      }
+    },
+    "iQhgqmLwhcSTYnvr": {
+      "name": "黑暗幽魂",
+      "description": "<p class=\"Body-Foundation\"><strong>標記 1 點壓力</strong>，變為<em>幽魂</em>，直到你進行以另一個生物為目標的行動擲骰為止。處於<em>幽魂</em>狀態時，你免疫物理傷害，且可以漂浮並穿過固體物件。當你處於此形態時，其他生物仍能看見你。</p>",
+      "actions": {
+        "K91pB8O1ak8fikUj": {
+          "name": "變為幽魂",
+          "description": "<p><strong>標記 1 點壓力</strong>，變為<em>幽魂</em>，直到你進行以另一個生物為目標的行動擲骰為止。處於<em>幽魂</em>狀態時，你免疫物理傷害，且可以漂浮並穿過固體物件。當你處於此形態時，其他生物仍能看見你。</p>"
+        }
+      },
+      "effects": {
+        "d9bZJl0yZnvOe2f3": {
+          "name": "幽魂"
+        }
+      }
+    },
+    "ewhIzXQ2h9fS9I8c": {
+      "name": "法術充能",
+      "description": "<p class=\"Body-Foundation\">當你受到魔法傷害時，在此卡牌上放置等同於你所標記 HP 數量的指示物。你可以儲存數量等同於你施法屬性的指示物。</p><p class=\"Body-Foundation\">當你對目標成功攻擊時，你可以消耗任意數量的指示物；每消耗 1 個指示物，將一顆 <strong>d6</strong> 加入你的傷害擲骰。</p>",
+      "actions": {
+        "jCgZ0yCoIhSAVEw3": {
+          "name": "消耗指示物",
+          "description": "<p>當你對目標成功攻擊時，你可以消耗任意數量的指示物；每消耗 1 個指示物，將一顆 <strong>d6</strong> 加入你的傷害擲骰。</p>"
+        }
+      }
+    },
+    "JT5dM3gVL6chDBYU": {
+      "name": "輝耀眷顧",
+      "description": "<p><p class=\"Body-Foundation-No-BOLDITALIC\">當你<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">配置</tooltip>中的領域卡有 4 張或以上來自輝耀領域時，獲得下列益處：</p><ul class=\"\"><li class=\"vertical-card-list\">你的<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"severe-damage\" nexus=\"daggerheart\">致命</tooltip>門檻獲得 +3 加值</li><li class=\"vertical-card-list\">每<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"long-rest\" nexus=\"daggerheart\">長休</tooltip>一次，當即將受到的傷害會要求你標記若干 <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hit-points\" nexus=\"daggerheart\">HP</tooltip> 時，你可以改為標記等量<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\">壓力</tooltip>或消耗等量<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\">希望</tooltip>。</li></ul></p>",
+      "effects": {
+        "u13fiOMD8B36PkiZ": {
+          "name": "輝耀眷顧",
+          "description": "<ul><li class=\"vertical-card-list\"><p>你的致命門檻獲得 +3 加值。</p></li><li class=\"vertical-card-list\"><p>每長休一次，當即將受到的傷害會要求你標記若干 HP 時，你可以改為標記等量壓力或消耗等量希望。</p></li></ul>"
+        }
+      }
+    },
+    "TYKfM3H9vBXyWiH4": {
+      "name": "碎裂打擊",
+      "description": "<p><strong>消耗 1 點希望</strong>，並對你武器距離內所有敵手進行攻擊。每長休一次，若你對任意目標成功，擲你的武器傷害，並在你成功對抗的目標之間任意分配該傷害。對每個目標造成傷害前，額外擲一顆傷害骰，並將其結果加入你對該目標造成的傷害。</p>",
+      "actions": {
+        "yjEcSlzsWGX79gpB": {
+          "name": "消耗希望"
+        }
+      }
+    },
+    "NIUhmuQGwbb3UClZ": {
+      "name": "潛行專精",
+      "description": "<p class=\"Body-Foundation\">當你試圖在危險區域中不被注意地移動，且擲出帶有恐懼時，你可以<strong>標記 1 點壓力</strong>，改為擲出帶有希望。</p><p class=\"Body-Foundation\">若靠近距離內的一名盟友也正試圖不被注意地移動並擲出帶有恐懼，你可以<strong>標記 1 點壓力</strong>，將其結果改為帶有希望的擲骰。</p>",
+      "actions": {
+        "Auocpi3okFJyXRS5": {
+          "name": "將恐懼改為希望"
+        }
+      }
+    },
+    "5b1awkgTmMp3FVrm": {
+      "name": "策略進逼",
+      "description": "<p class=\"Body-Foundation\">長休後，在此卡牌上放置數量等同於你知識的指示物（最少 1 個）。你第一次移動到一名敵手的靠近距離內並對其攻擊時，可以消耗 1 個指示物，選擇下列一個選項：</p><ul><li class=\"vertical-card-list-found\"><p>你以優勢進行該攻擊。</p></li><li class=\"vertical-card-list-found\"><p>你為該敵手近接距離內一名盟友清除 1 點壓力。</p></li><li class=\"vertical-card-list-found\"><p>將一顆 <strong>d8</strong> 加入你的傷害擲骰。</p></li></ul><p class=\"Body-Foundation\">當你進行長休時，清除所有未消耗的指示物。</p>",
+      "actions": {
+        "jTC0GbsBpGmaQLi7": {
+          "name": "消耗指示物",
+          "description": "<p class=\"Body-Foundation\">你第一次移動到一名敵手的靠近距離內並對其攻擊時，可以消耗 1 個指示物，選擇下列一個選項：</p><ul class=\"\"><li class=\"vertical-card-list-found\"><p>你以優勢進行該攻擊。</p></li><li class=\"vertical-card-list-found\"><p>你為該敵手近接距離內一名盟友清除 1 點壓力。</p></li><li class=\"vertical-card-list-found\"><p>將一顆 <strong>d8</strong> 加入你的傷害擲骰。</p></li></ul>"
+        }
+      }
+    },
+    "lRHo6ZkK1zybeEoG": {
+      "name": "暈眩日光",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰</strong>，對你前方遙遠距離內所有敵手釋放灼熱日光的強烈光束。成功時，<strong>消耗任意點希望</strong>，迫使等量你成功對抗的目標進行反應擲骰 (14)。</p><p class=\"Body-Foundation\">成功的目標受到 <strong>3d20+3</strong> 魔法傷害。失敗的目標受到 <strong>4d20+5</strong> 魔法傷害，並暫時<em>暈眩</em>。處於<em>暈眩</em>狀態時，他們不能使用反應，且在清除此狀態前不能採取任何其他行動。</p>",
+      "actions": {
+        "eiUQZbHvPkEV03c1": {
+          "name": "施放",
+          "description": "<p>進行<strong>施法擲骰</strong>，對你前方遙遠距離內所有敵手釋放灼熱日光的強烈光束。成功時，<strong>消耗任意點希望</strong>，迫使等量你成功對抗的目標進行反應擲骰 (14)。</p><p class=\"Body-Foundation\">成功的目標受到 <strong>3d20+3</strong> 魔法傷害。失敗的目標受到 <strong>4d20+5</strong> 魔法傷害，並暫時<em>暈眩</em>。處於<em>暈眩</em>狀態時，他們不能使用反應，且在清除此狀態前不能採取任何其他行動。</p>"
+        },
+        "AI8sGbUXLw4gG8mW": {
+          "name": "豁免成功傷害",
+          "description": "<p class=\"Body-Foundation\">成功的目標受到 <strong>3d20+3</strong> 魔法傷害。</p>"
+        }
+      },
+      "effects": {
+        "kSLuGSI6FLhOJaGp": {
+          "name": "暈眩日光",
+          "description": "<p>暫時暈眩。處於暈眩狀態時，他們不能使用反應，且在清除此狀態前不能採取任何其他行動。</p>"
+        }
+      }
+    },
+    "stId5syX7YpP2JGz": {
+      "name": "支援坦克",
+      "description": "<p class=\"Body-Foundation\">當靠近距離內一名盟友擲骰失敗時，你可以<strong>消耗 2 點希望</strong>，讓他們重擲希望骰或恐懼骰其中之一。</p>",
+      "actions": {
+        "YEzqOIIV4HqzCKx4": {
+          "name": "消耗希望",
+          "description": "<p class=\"Body-Foundation\">當靠近距離內一名盟友擲骰失敗時，你可以<strong>消耗 2 點希望</strong>，讓他們重擲希望骰或恐懼骰其中之一。</p>"
+        }
+      }
+    },
+    "H6TqCJBaa1eWEQ1z": {
+      "name": "迅捷步伐",
+      "description": "<p class=\"Body-Foundation\">當對你進行的一次攻擊失敗時，清除 1 點壓力。若你無法清除壓力，獲得 1 點希望。</p>",
+      "actions": {
+        "Yqyfl459M3q3TACB": {
+          "name": "清除壓力",
+          "description": "<p class=\"Body-Foundation\">當對你進行的一次攻擊失敗時，清除 1 點壓力。若你無法清除壓力，獲得 1 點希望。</p>"
+        },
+        "Py9Mx4nMfCRr4tpk": {
+          "name": "獲得希望",
+          "description": "<p class=\"Body-Foundation\">當對你進行的一次攻擊失敗時，清除 1 點壓力。若你無法清除壓力，獲得 1 點希望。</p>"
+        }
+      }
+    },
+    "WChWEH36lUpXAC0K": {
+      "name": "戰術家",
+      "description": "<p><p class=\"Body-Foundation\">當你<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"help-an-ally\" nexus=\"daggerheart\">幫助盟友</tooltip>時，對方可以消耗 1 點<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\">希望</tooltip>，將你的一個<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"experience\" nexus=\"daggerheart\">經歷</tooltip>與你的<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"advantage-and-disadvantage\" nexus=\"daggerheart\">優勢</tooltip>骰一同加入其擲骰。 </p><p class=\"Body-Foundation\">進行<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"tag-team-roll\" nexus=\"daggerheart\">聯手擲骰</tooltip>時，你可以擲一顆 <strong>d20</strong> 作為你的希望骰。</p></p>"
+    },
+    "FgzBppvLjXr0UbUI": {
+      "name": "念動力",
+      "description": "<p class=\"Body-Foundation\">對遙遠距離內一個目標進行<strong>施法擲骰</strong>。成功時，你可以用意念將其移動到距離原本位置遙遠距離內任意處。你可以將被舉起的目標丟出作為攻擊，對你試圖攻擊的第二個目標額外進行一次施法擲骰。成功時，使用你的熟練對第二個目標造成<strong> d12+4</strong> 物理傷害。隨後此法術結束。</p>",
+      "actions": {
+        "IPtULQVFaBoeWDfz": {
+          "name": "移動目標",
+          "description": "<p>對遙遠距離內一個目標進行<strong>施法擲骰</strong>。成功時，你可以用意念將其移動到距離原本位置遙遠距離內任意處。</p>"
+        },
+        "rgDZzUg8ivTTctsM": {
+          "name": "投擲目標",
+          "description": "<p>你可以將被舉起的目標丟出作為攻擊，對你試圖攻擊的第二個目標額外進行一次施法擲骰。成功時，使用你的熟練對第二個目標造成<strong> d12+4</strong> 物理傷害。隨後此法術結束。</p>"
+        }
+      }
+    },
+    "HnPwVrWblYa9hwSt": {
+      "name": "傳送",
+      "description": "<p class=\"Body-Foundation\">每長休一次，你可以立刻將自己與靠近距離內任意數量的自願目標傳送到你曾去過的地方。選擇下列一個選項，然後進行<strong>施法擲骰 (16)</strong>：</p><ul><li class=\"vertical-card-list\">若你非常熟悉該地點，獲得 +3 加值。</li><li class=\"vertical-card-list\">若你經常造訪該地點，獲得 +1 加值。</li><li class=\"vertical-card-list\">若你很少造訪該地點，沒有調整值。</li><li class=\"vertical-card-list\">若你只去過一次，受到 -2 懲罰。</li></ul><p class=\"Body-Foundation\">成功時，你出現在你意圖前往的地方。失敗時，你出現在偏離的位置，失敗差距決定偏離多遠。</p>",
+      "actions": {
+        "Fc38nN8i4z2VYW2T": {
+          "name": "施法擲骰",
+          "description": "<p class=\"Body-Foundation\">每長休一次，你可以立刻將自己與靠近距離內任意數量的自願目標傳送到你曾去過的地方。選擇下列一個選項，然後進行<strong>施法擲骰 (16)</strong>：</p><ul class=\"\"><li class=\"vertical-card-list\">若你非常熟悉該地點，獲得 +3 加值。</li><li class=\"vertical-card-list\">若你經常造訪該地點，獲得 +1 加值。</li><li class=\"vertical-card-list\">若你很少造訪該地點，沒有調整值。</li><li class=\"vertical-card-list\">若你只去過一次，受到 -2 懲罰。</li></ul><p class=\"Body-Foundation\">成功時，你出現在你意圖前往的地方。失敗時，你出現在偏離的位置，失敗差距決定偏離多遠。</p>"
+        }
+      }
+    },
+    "HTv9QEPS466WsstP": {
+      "name": "不許說謊",
+      "description": "<p><p class=\"Body-Foundation\">對<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"very-close\" nexus=\"daggerheart\">非常靠近</tooltip>距離內一個目標進行<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>施法擲骰</strong></tooltip><strong> </strong>。成功時，只要他們仍在<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"close\" nexus=\"daggerheart\">靠近</tooltip>距離內，就不能對你說謊，但不會被強迫開口。若你問他們問題，而他們拒絕回答，他們必須標記 1 點<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\">壓力</tooltip>，且此效果結束。目標通常不會察覺此法術已施加在他們身上，直到它迫使他們說出真相。</p></p>",
+      "actions": {
+        "Et9JXoAULa2EAZfa": {
+          "name": "施放",
+          "description": "<p>對非常靠近距離內一個目標進行<strong>施法擲骰 </strong>。成功時，只要他們仍在靠近距離內，就不能對你說謊，但不會被強迫開口。若你問他們問題，而他們拒絕回答，他們必須標記 1 點壓力，且此效果結束。目標通常不會察覺此法術已施加在他們身上，直到它迫使他們說出真相。</p>"
+        }
+      },
+      "effects": {
+        "5L6fC80VfbPfGmcA": {
+          "name": "不能說謊",
+          "description": "<p>只要他們仍在靠近距離內，就不能對你說謊，但不會被強迫開口。若你問他們問題，而他們拒絕回答，他們必須標記 1 點壓力，且此效果結束。目標通常不會察覺此法術已施加在他們身上，直到它迫使他們說出真相。</p>"
+        }
+      }
+    },
+    "X7YaZgFieBlqaPdZ": {
+      "name": "暴風",
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">選擇下列一種暴風，並對遙遠距離內所有目標進行<strong>施法擲骰</strong>。你成功對抗的目標會承受其效果，直到 GM 在其回合消耗 1 點恐懼來結束此法術。</p><ul><li class=\"vertical-card-list\"><p><em><strong>暴雪：</strong></em>造成 <strong>2d20+8</strong> 魔法傷害，且目標暫時處於<em>脆弱</em>狀態。</p></li><li class=\"vertical-card-list\"><em><strong>颶風：</strong></em>造成 <strong>3d10+10</strong> 魔法傷害，並選擇風吹的方向。目標不能逆風移動。</li><li class=\"vertical-card-list\"><p><em><strong>沙暴：</strong></em>造成 <strong>5d6+9</strong> 魔法傷害。從近接距離以外進行的攻擊具有劣勢。</p><p></p></li></ul>",
+      "actions": {
+        "ZqnziDBlh5Re7SKs": {
+          "name": "暴雪",
+          "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">選擇下列暴風，並對遙遠距離內所有目標進行<strong>施法擲骰</strong>。你成功對抗的目標會承受其效果，直到 GM 在其回合消耗 1 點恐懼來結束此法術。</p><ul class=\"\"><li class=\"vertical-card-list\"><p><em><strong>暴雪：</strong></em>造成 <strong>2d20+8</strong> 魔法傷害，且目標暫時處於<em>脆弱</em>狀態。</p><p></p></li></ul>"
+        },
+        "FEPhujGa5lvu5fXr": {
+          "name": "颶風",
+          "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">選擇下列暴風，並對遙遠距離內所有目標進行<strong>施法擲骰</strong>。你成功對抗的目標會承受其效果，直到 GM 在其回合消耗 1 點恐懼來結束此法術。</p><ul class=\"\"><li class=\"vertical-card-list\"><em><strong>颶風：</strong></em>造成 <strong>3d10+10</strong> 魔法傷害，並選擇風吹的方向。目標不能逆風移動。</li></ul>"
+        },
+        "CzMlqo91kuTgg1As": {
+          "name": "沙暴",
+          "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">選擇下列暴風，並對遙遠距離內所有目標進行<strong>施法擲骰</strong>。你成功對抗的目標會承受其效果，直到 GM 在其回合消耗 1 點恐懼來結束此法術。</p><ul class=\"\"><li class=\"vertical-card-list\"><p><em><strong>沙暴：</strong></em>造成 <strong>5d6+9</strong> 魔法傷害。從近接距離以外進行的攻擊具有劣勢。</p><p></p></li></ul>"
+        }
+      },
+      "effects": {
+        "S4Vpgf3FMmq8MGrb": {
+          "name": "沙暴",
+          "description": "<p>從近接距離以外進行的攻擊具有劣勢。</p>"
+        },
+        "oqPY3I9oO9J6l5Aj": {
+          "name": "脆弱"
+        },
+        "tB7AyDy0pbE9q5hM": {
+          "name": "風",
+          "description": "<p>目標不能逆風移動。</p>"
+        }
+      }
+    },
+    "oUipGK84E2KjoKqh": {
+      "name": "荊棘皮膚",
+      "description": "<p class=\"Body-Foundation\">每次休息一次，<strong>消耗 1 點希望</strong>，使全身冒出荊棘。這麼做時，在此卡牌上放置數量等同於你施法屬性的指示物。當你受到傷害時，你可以消耗任意數量的指示物，擲等量的 <strong>d6</strong>。將結果相加，並使即將受到的傷害減少該數值。若你在攻擊者近接距離內，對其造成等量傷害。</p><p class=\"Body-Foundation\">當你進行休息時，清除所有未消耗的指示物。</p>",
+      "actions": {
+        "vGgUNZMcchMsQoYb": {
+          "name": "消耗希望",
+          "description": "<p class=\"Body-Foundation\">每次休息一次，<strong>消耗 1 點希望</strong>，使全身冒出荊棘。這麼做時，在此卡牌上放置數量等同於你施法屬性的指示物。</p>"
+        },
+        "IVAyyVf8gqFWB7bP": {
+          "name": "使用指示物",
+          "description": "<p>當你受到傷害時，你可以消耗任意數量的指示物，擲等量的 <strong>d6</strong>。將結果相加，並使即將受到的傷害減少該數值。若你在攻擊者近接距離內，對其造成等量傷害。</p><p class=\"Body-Foundation\">當你進行休息時，清除所有未消耗的指示物。</p>"
+        }
+      },
+      "effects": {
+        "KPA1okccsR7AQH0x": {
+          "name": "荊棘皮膚"
+        }
+      }
+    },
+    "B4choj481tqajWb9": {
+      "name": "探思者",
+      "description": "<p class=\"Body-Foundation\">你可以窺探他人的心智。<strong>消耗 1 點希望</strong>，讀取遙遠距離內一個目標模糊的表層想法。對該目標進行<strong>施法擲骰</strong>，以探入更深、更隱藏的想法。</p><p class=\"Body-Foundation\">若擲骰帶有恐懼，目標可能會依 GM 裁定察覺你正在讀取其想法。</p>",
+      "actions": {
+        "7ilDNYo2nfRZF1cj": {
+          "name": "讀取表層想法",
+          "description": "<p>你可以窺探他人的心智。<strong>消耗 1 點希望</strong>，讀取遙遠距離內一個目標模糊的表層想法。</p>"
+        },
+        "nuYCkANsYDtZJO6f": {
+          "name": "深入探查",
+          "description": "<p>對該目標進行<strong>施法擲骰</strong>，以探入更深、更隱藏的想法。若擲骰帶有恐懼，目標可能會依 GM 裁定察覺你正在讀取其想法。</p>"
+        }
+      },
+      "effects": {
+        "obbNjDhwN60YhH1s": {
+          "name": "讀心",
+          "description": "<p>讀取遙遠距離內一個目標模糊的表層想法。對該目標進行<strong>施法擲骰</strong>，以探入更深、更隱藏的想法。</p>"
+        }
+      }
+    },
+    "7b0mzV5QMPjVPT4o": {
+      "name": "透過你的眼",
+      "description": "<p class=\"Body-Foundation\">選擇非常遙遠距離內一個目標。你可以透過其眼睛觀看，透過其耳朵聆聽。直到你施放另一個法術或你的下次休息前，你可以自由切換使用自己的感官或該目標的感官。</p>",
+      "actions": {
+        "8ACwa5tqAGyNZ0sR": {
+          "name": "施放",
+          "description": "<p>選擇非常遙遠距離內一個目標。你可以透過其眼睛觀看，透過其耳朵聆聽。直到你施放另一個法術或你的下次休息前，你可以自由切換使用自己的感官或該目標的感官。</p>"
+        }
+      },
+      "effects": {
+        "TCOHV7tWpunCZDxn": {
+          "name": "視覺與聽覺",
+          "description": "<p>可以透過其眼睛觀看，透過其耳朵聆聽。</p>"
+        }
+      }
+    },
+    "n0P3VS1WfxvmXbB6": {
+      "name": "高聳藤莖",
+      "description": "<p class=\"Body-Foundation\">每次休息一次，你可以在靠近距離內召出一株粗壯扭曲且容易攀爬的藤莖。它的高度最高可長到遙遠距離。</p><p class=\"Body-Foundation\"><strong>標記 1 點壓力</strong>，將此法術作為攻擊使用。對靠近距離內一名敵手或一群敵手進行<strong>施法擲骰</strong>。爆發而出的藤莖會將你成功對抗的目標抬到空中再摔下，使用你的熟練造成 <strong>d8</strong> 物理傷害。</p>",
+      "actions": {
+        "KzEDeofyjxeg3pV5": {
+          "name": "作為攻擊使用",
+          "description": "<p><strong>標記 1 點壓力</strong>，將此法術作為攻擊使用。對靠近距離內一名敵手或一群敵手進行<strong>施法擲骰</strong>。爆發而出的藤莖會將你成功對抗的目標抬到空中再摔下，使用你的熟練造成 <strong>d8</strong> 物理傷害。</p>"
+        },
+        "I6eSBTpuYDU1nEgr": {
+          "name": "召出藤莖",
+          "description": "<p class=\"Body-Foundation\">每次休息一次，你可以在靠近距離內召出一株粗壯扭曲且容易攀爬的藤莖。它的高度最高可長到遙遠距離。</p>"
+        }
+      }
+    },
+    "kVkoCLBXLAIifqpz": {
+      "name": "超越聯結",
+      "description": "<p class=\"Body-Foundation\">每長休一次，<strong>消耗 5 點希望</strong>，對兩個或更多自願生物施放此法術。直到你的下次休息前，當被此聯結連接的生物將標記壓力或 HP 時，被連接的生物可以選擇由誰標記。</p>",
+      "actions": {
+        "FhpWZpXoyXxB13BM": {
+          "name": "消耗希望",
+          "description": "<p class=\"Body-Foundation\">每長休一次，<strong>消耗 5 點希望</strong>，對兩個或更多自願生物施放此法術。直到你的下次休息前，當被此聯結連接的生物將標記壓力或 HP 時，被連接的生物可以選擇由誰標記。</p>"
+        }
+      },
+      "effects": {
+        "kMcvp2QKmBP4uinB": {
+          "name": "超越聯結",
+          "description": "<p class=\"Body-Foundation\">直到你的下次休息前，當被此聯結連接的生物將標記壓力或 HP 時，被連接的生物可以選擇由誰標記。</p><p></p>"
+        }
+      }
+    },
+    "JrdZedm1BFKeV7Yb": {
+      "name": "惹事者",
+      "description": "<p class=\"Body-Foundation\">當你嘲弄或挑釁遙遠距離內一個目標時，對其進行<strong>風度擲骰</strong>。每次休息一次，成功時，擲數量等同於你熟練的 <strong>d4</strong>。目標必須標記等同於最高擲骰結果的壓力。</p>",
+      "actions": {
+        "8fv9Rk2Nq6kalkEQ": {
+          "name": "挑釁",
+          "description": "<p>當你嘲弄或挑釁遙遠距離內一個目標時，對其進行<strong>風度擲骰</strong>。每次休息一次，成功時，擲數量等同於你熟練的 <strong>d4</strong>。目標必須標記等同於最高擲骰結果的壓力。</p>"
+        }
+      }
+    },
+    "SDjjV61TC1NceV1m": {
+      "name": "暮光喪鐘",
+      "description": "<p class=\"Body-Foundation\">選擇遙遠距離內一個目標。當你對其成功進行一次不會導致傷害擲骰的行動擲骰時，在此卡牌上放置 1 個指示物。當你對此目標造成傷害時，可以消耗任意數量的指示物；每消耗 1 個指示物，將一顆<strong> d12</strong> 加入你的傷害擲骰。你同一時間只能維持一個生物的暮光喪鐘。</p><p class=\"Body-Foundation\">當你選擇新目標或進行休息時，清除所有未消耗的指示物。</p>",
+      "actions": {
+        "hdMFgH17KyxENDAJ": {
+          "name": "消耗指示物",
+          "description": "<p>當你對此目標造成傷害時，可以消耗任意數量的指示物；每消耗 1 個指示物，將一顆<strong> d12</strong> 加入你的傷害擲骰。你同一時間只能維持一個生物的暮光喪鐘。當你選擇新目標或進行休息時，清除所有未消耗的指示物。</p>"
+        }
+      },
+      "effects": {
+        "65UMKq0epBx5DbMC": {
+          "name": "暮光喪鐘"
+        }
+      }
+    },
+    "CUIQmrPjf9VCHmwJ": {
+      "name": "堅不可摧",
+      "description": "<p class=\"Body-Foundation\">當你標記最後 1 點 HP 時，你可以不進行死亡行動，而是擲一顆 <strong>d6</strong>，並清除等同於結果的 HP。然後將此卡牌放入你的寶庫。</p>",
+      "actions": {
+        "NXWbijHKKgqgcAMB": {
+          "name": "擲 d6",
+          "description": "<p class=\"Body-Foundation\">當你標記最後 1 點 HP 時，你可以不進行死亡行動，而是擲一顆 <strong>d6</strong>，並清除等同於結果的 HP。然後將此卡牌放入你的寶庫。</p>"
+        }
+      }
+    },
+    "TV56wSysbU5xAlOa": {
+      "name": "詭異偽裝",
+      "description": "<p class=\"Body-Foundation\">當你有幾分鐘時間可以準備時，你可以<strong>標記 1 點壓力</strong>，披上你能在腦中清楚想像的任意類人生物外貌。偽裝期間，你在用來避免審視的風度擲骰上具有優勢。</p><p class=\"Body-Foundation\">在此卡牌上放置數量等同於你施法屬性的指示物。當你在偽裝期間採取行動時，從此卡牌消耗 1 個指示物。消耗最後一個指示物的行動結算後，偽裝解除。</p>",
+      "actions": {
+        "Rncq6VD6B9ugC0AO": {
+          "name": "披上偽裝",
+          "description": "<p>當你有幾分鐘時間可以準備時，你可以<strong>標記 1 點壓力</strong>，披上你能在腦中清楚想像的任意類人生物外貌。偽裝期間，你在用來避免審視的風度擲骰上具有優勢。</p>"
+        },
+        "OoNND7VcWoBQdtFK": {
+          "name": "消耗指示物",
+          "description": "<p>在此卡牌上放置數量等同於你施法屬性的指示物。當你在偽裝期間採取行動時，從此卡牌消耗 1 個指示物。消耗最後一個指示物的行動結算後，偽裝解除。</p>"
+        }
+      },
+      "effects": {
+        "ZMDyDwI5RHe427O4": {
+          "name": "偽裝中",
+          "description": "<p>披上你能在腦中清楚想像的任意類人生物外貌。偽裝期間，你在用來避免審視的風度擲骰上具有優勢。</p>"
+        }
+      }
+    },
+    "o62i0QdbUDIiAhSq": {
+      "name": "釋放混沌",
+      "description": "<p class=\"Body-Foundation\">每場聚會開始時，在此卡牌上放置數量等同於你施法屬性的指示物。</p><p class=\"Body-Foundation\">對遙遠距離內一個目標進行<strong>施法擲骰</strong>，並消耗任意數量的指示物，將你體內的原始能量引導出來向其釋放。成功時，擲數量等同於你所消耗指示物的<strong> d10</strong>，並對目標造成等量魔法傷害。<strong>標記 1 點壓力</strong>，為此卡牌補充指示物（最多補至你的施法屬性）。</p><p class=\"Body-Foundation\">每場聚會結束時，清除所有未消耗的指示物。</p>",
+      "actions": {
+        "MWvrKuwejWcQm7N1": {
+          "name": "施放",
+          "description": "<p>對遙遠距離內一個目標進行<strong>施法擲骰</strong>，並消耗任意數量的指示物，將你體內的原始能量引導出來向其釋放。成功時，擲數量等同於你所消耗指示物的<strong> d10</strong>，並對目標造成等量魔法傷害。</p>"
+        },
+        "MPBIzxemh61S9xDB": {
+          "name": "補充指示物",
+          "description": "<p><strong>標記 1 點壓力</strong>，為此卡牌補充指示物（最多補至你的施法屬性）。</p>"
+        }
+      },
+      "effects": {
+        "F2yHIwHeZmLlrkkS": {
+          "name": "釋放混沌"
+        }
+      }
+    },
+    "9QElncQUDSakuSdR": {
+      "name": "不可觸及",
+      "description": "<p class=\"Body-Foundation\">你的閃避獲得等同於你敏捷一半的加值。</p>",
+      "effects": {
+        "H8hazlQe4Wj4JFO6": {
+          "name": "不可觸及",
+          "description": "<p class=\"Body-Foundation\">你的閃避獲得等同於你敏捷一半的加值。</p>"
+        }
+      }
+    },
+    "s3zRsOMeUkuDwgd8": {
+      "name": "不屈護甲",
+      "description": "<p class=\"Body-Foundation\">當你將標記護甲格時，擲數量等同於你熟練的 <strong>d6</strong>。若任一骰擲出 6，則不標記護甲格，並使嚴重度降低一個門檻。</p>"
+    },
+    "k1AtYd3lSchIymBr": {
+      "name": "英勇眷顧",
+      "description": "<p class=\"Body-Foundation\">當你配置中的領域卡有 4 張或以上來自英勇領域時，獲得下列益處：</p><ul><li class=\"vertical-card-list-found\"><p>你的護甲值獲得 +1 加值</p></li><li class=\"vertical-card-list-found\"><p>當你未標記護甲格而標記 1 點或更多 HP 時，清除 1 個護甲格。</p></li></ul>",
+      "actions": {
+        "F04596OgMgpnhpQp": {
+          "name": "清除護甲格",
+          "description": "<p>當你未標記護甲格而標記 1 點或更多 HP 時，清除 1 個護甲格。</p>"
+        }
+      },
+      "effects": {
+        "Ma8Zp005QYKPWIEN": {
+          "name": "英勇眷顧",
+          "description": "<ul><li class=\"vertical-card-list-found\"><p>你的護甲值獲得 +1 加值</p></li><li class=\"vertical-card-list-found\"><p>當你未標記護甲格而標記 1 點或更多 HP 時，清除 1 個護甲格。</p></li></ul>"
+        }
+      }
+    },
+    "GBMIElIpk4cvk1Bd": {
+      "name": "消影閃避",
+      "description": "<p class=\"Body-Foundation\">當對你進行、原本會造成物理傷害的一次攻擊失敗時，你可以<strong>消耗 1 點希望</strong>，使自己被陰影包覆，變為<em>隱匿</em>，並傳送到攻擊者靠近距離內一點。你會維持<em>隱匿</em>，直到你下次進行行動擲骰為止。</p>",
+      "actions": {
+        "sKF4yJISBeOX8gGH": {
+          "name": "消失",
+          "description": "<p>當對你進行、原本會造成物理傷害的一次攻擊失敗時，你可以<strong>消耗 1 點希望</strong>，使自己被陰影包覆，變為<em>隱匿</em>，並傳送到攻擊者靠近距離內一點。你會維持<em>隱匿</em>，直到你下次進行行動擲骰為止。</p><p></p>"
+        }
+      },
+      "effects": {
+        "kxal5WfDr3hTHYpb": {
+          "name": "隱匿",
+          "description": "<p>使自己被陰影包覆，變為<em>隱匿</em>，並傳送到攻擊者靠近距離內一點。你會維持<em>隱匿</em>，直到你下次進行行動擲骰為止。</p>"
+        }
+      }
+    },
+    "gV4L5ZZmfPrEbIDh": {
+      "name": "夜幕帷幕",
+      "description": "<p><p class=\"Body-Foundation\">進行<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>施法擲骰</strong></tooltip><strong> (13)</strong>。成功時，你可以在<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">遙遠</tooltip>距離內兩點之間創造一道暫時的黑暗帷幕。只有你能看穿這片黑暗。對帷幕另一側的敵手而言，你視為<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hidden\" nexus=\"daggerheart\"><em>隱匿</em></tooltip>，且你穿過黑暗進行的攻擊具有<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"advantage-and-disadvantage\" nexus=\"daggerheart\">優勢</tooltip>。帷幕會持續到你施放另一個法術為止。</p></p>",
+      "actions": {
+        "br6UQ0toK4ZYpP2s": {
+          "name": "施放",
+          "description": "<p>進行<strong>施法擲骰 (13)</strong>。成功時，你可以在遙遠距離內兩點之間創造一道暫時的黑暗帷幕。只有你能看穿這片黑暗。對帷幕另一側的敵手而言，你視為<em>隱匿</em>，且你穿過黑暗進行的攻擊具有優勢。帷幕會持續到你施放另一個法術為止。</p>"
+        }
+      },
+      "effects": {
+        "eSfBBZ7IP8qirLu7": {
+          "name": "帷幕籠罩"
+        }
+      }
+    },
+    "wQ53ImDswEHv5SGQ": {
+      "name": "多面戰士",
+      "description": "<p class=\"Body-Foundation\">你可以讓已裝備武器使用不同的角色屬性，而不是使用該武器要求的屬性。</p><p class=\"Body-Foundation\">當你造成傷害時，你可以<strong>標記 1 點壓力</strong>，不擲其中一顆傷害骰，改用其最大結果。</p>",
+      "actions": {
+        "XAaygVE635axvBX7": {
+          "name": "標記 1 點壓力",
+          "description": "<p class=\"Body-Foundation\">你可以讓已裝備武器使用不同的角色屬性，而不是使用該武器要求的屬性。</p><p class=\"Body-Foundation\">當你造成傷害時，你可以<strong>標記 1 點壓力</strong>，不擲其中一顆傷害骰，改用其最大結果。</p>"
+        }
+      }
+    },
+    "qvpvTnkAoRn9vYO4": {
+      "name": "惡毒纏繞",
+      "description": "<p class=\"Body-Foundation\">對遙遠距離內一個目標進行<strong>施法擲骰</strong>。成功時，根鬚與藤蔓從地面伸出，造成 <strong>1d8+1</strong> 物理傷害，並使目標暫時<em>被縛</em>。</p><p class=\"Body-Foundation\">此外，成功時，你可以<strong>消耗 1 點希望</strong>，使你目標非常靠近距離內的另一名敵手暫時<em>被縛</em>。</p>",
+      "actions": {
+        "lrA95PnD2vOwwmgN": {
+          "name": "施放",
+          "description": "<p>對遙遠距離內一個目標進行<strong>施法擲骰</strong>。成功時，根鬚與藤蔓從地面伸出，造成 <strong>1d8+1</strong> 物理傷害，並使目標暫時<em>被縛</em>。</p>"
+        },
+        "vh1IKRvsU4w57lBt": {
+          "name": "束縛另一名敵手",
+          "description": "<p class=\"Body-Foundation\">此外，成功時，你可以<strong>消耗 1 點希望</strong>，使你目標非常靠近距離內的另一名敵手暫時<em>被縛</em>。</p>"
+        }
+      },
+      "effects": {
+        "2xzOqTaPJQzGqFJv": {
+          "name": "被縛"
+        },
+        "Xh0wrgRUuYpwChBU": {
+          "name": "被縛"
+        }
+      }
+    },
+    "sWUlSPOJEaXyQLCj": {
+      "name": "活力",
+      "description": "<p class=\"Body-Foundation\">當你選擇此卡牌時，永久獲得下列兩項益處：</p><ul><li class=\"vertical-card-list-found\"><p>一個壓力格</p></li><li class=\"vertical-card-list-found\"><p>一個 HP 格</p></li><li class=\"vertical-card-list-found\">你的傷害門檻獲得 +2 加值</li></ul><p class=\"Body-Foundation\">然後將此卡牌永久放入你的寶庫。</p>",
+      "actions": {
+        "W8nmboZ41sij2ybT": {
+          "name": "套用效果",
+          "description": "<p>從下列選擇：</p><ul class=\"\"><li class=\"vertical-card-list-found\"><p>一個壓力格</p></li><li class=\"vertical-card-list-found\"><p>一個 HP 格</p></li><li class=\"vertical-card-list-found\">你的傷害門檻獲得 +2 加值</li></ul><p>這些效果會以停用狀態套用。目前你必須在角色卡中手動啟用其中兩個。</p><p></p>"
+        }
+      },
+      "effects": {
+        "1jtgIyFvDpTb0asZ": {
+          "name": "活力（HP）",
+          "description": "<p>永久增加一個 HP 格。</p>"
+        },
+        "BcqCG9yF6l1LRYqm": {
+          "name": "活力（門檻）",
+          "description": "<p>你的傷害門檻永久獲得 +2 加值。</p>"
+        },
+        "vj9rm1tLqqsSFOXF": {
+          "name": "活力（壓力）",
+          "description": "<p>永久增加一個壓力格。</p>"
+        }
+      }
+    },
+    "t3RRGH6mMYYJJCcF": {
+      "name": "理性之聲",
+      "description": "<p class=\"Body-Foundation\">你的言語帶有無可匹敵的力量與權威。你在用來緩和暴力情勢，或說服某人跟隨你領導的行動擲骰上具有優勢。</p><p class=\"Body-Foundation\">此外，你在壓迫時刻會受到激勵。當你所有壓力格都已標記時，你用於傷害擲骰的熟練獲得 +1 加值。</p>",
+      "effects": {
+        "i5dnpOxTtWV1J46k": {
+          "name": "鼓舞（手動啟用）",
+          "description": "<p>當你所有壓力格都已標記時，你用於傷害擲骰的熟練獲得 +1 加值。</p>"
+        },
+        "qWDojebJXMPIP629": {
+          "name": "優勢",
+          "description": "<p>你在用來緩和暴力情勢，或說服某人跟隨你領導的行動擲骰上具有優勢。</p>"
+        }
+      }
+    },
+    "1ROT08E1UVBwHLAS": {
+      "name": "壁行",
+      "description": "<p class=\"Body-Foundation\"><strong>消耗 1 點希望</strong>，讓你能觸碰的一個生物能像在地面行走一樣輕鬆攀爬牆壁與天花板。此效果持續到場景結束，或你再次施放壁行為止。</p>",
+      "actions": {
+        "iqFrWFRVPnR1fYf4": {
+          "name": "施放",
+          "description": "<p><strong>消耗 1 點希望</strong>，讓你能觸碰的一個生物能像在地面行走一樣輕鬆攀爬牆壁與天花板。此效果持續到場景結束，或你再次施放壁行為止。</p>"
+        }
+      },
+      "effects": {
+        "s1q4O65vtoEDvvUF": {
+          "name": "壁行",
+          "description": "<p>可以像在地面行走一樣輕鬆攀爬牆壁與天花板。此效果持續到場景結束，或你再次施放壁行為止。</p>"
+        }
+      }
+    },
+    "anO0arioUy7I5zBg": {
+      "name": "旋風",
+      "description": "<p class=\"Body-Foundation\">當你對非常靠近距離內一個目標成功攻擊時，你可以<strong>消耗 1 點希望</strong>，將該攻擊用於非常靠近距離內所有其他目標。你以此能力成功對抗的所有額外敵手受到一半傷害。</p>",
+      "actions": {
+        "g9X0wRuCtAYzF576": {
+          "name": "消耗 1 點希望"
+        }
+      }
+    },
+    "9dFvcM1i3bxG3BSA": {
+      "name": "荒野堡壘",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (13)</strong>。成功時，<strong>消耗 2 點希望</strong>，生長出一座圓頂形天然路障，讓你與一名盟友能在其中取得掩護。位於圓頂內時，生物不能成為攻擊目標，也不能進行攻擊。對圓頂進行的攻擊自動成功。圓頂的重傷門檻為 15、致命門檻為 30，並持續到它標記 3 點 HP 為止。在此卡牌上放置指示物來表示標記 HP。</p>",
+      "actions": {
+        "WlcAj8f6THUudbWp": {
+          "name": "施放",
+          "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (13)</strong>。成功時，<strong>消耗 2 點希望</strong>，生長出一座圓頂形天然路障，讓你與一名盟友能在其中取得掩護。位於圓頂內時，生物不能成為攻擊目標，也不能進行攻擊。對圓頂進行的攻擊自動成功。圓頂的重傷門檻為 15、致命門檻為 30，並持續到它標記 3 點 HP 為止。在此卡牌上放置指示物來表示標記 HP。</p>"
+        }
+      }
+    },
+    "DjnKlZQYaWdQGKcK": {
+      "name": "荒野湧動",
+      "description": "<p class=\"Body-Foundation\">每長休一次，<strong>標記 1 點壓力</strong>，引導周遭自然世界並強化自己。描述你的外貌如何改變，然後將一顆 <strong>d6</strong> 放在此卡牌上，並將 1 朝上。</p><p class=\"Body-Foundation\">荒野湧動骰啟用期間，你將其數值加入你進行的每次行動擲骰。在你將其數值加入一次擲骰後，將荒野湧動骰的數值提高 1。當該骰數值將超過 6，或你進行休息時，此形態解除，且你必須<strong>額外標記 1 點壓力</strong>。</p>",
+      "actions": {
+        "nYu6LRNVDKfWUJhx": {
+          "name": "引導自然",
+          "description": "<p class=\"Body-Foundation\">每長休一次，<strong>標記 1 點壓力</strong>，引導周遭自然世界並強化自己。描述你的外貌如何改變，然後將一顆 <strong>d6</strong> 放在此卡牌上，並將 1 朝上。</p><p class=\"Body-Foundation\">荒野湧動骰啟用期間，你將其數值加入你進行的每次行動擲骰。在你將其數值加入一次擲骰後，將荒野湧動骰的數值提高 1。當該骰數值將超過 6，或你進行休息時，此形態解除，且你必須<strong>額外標記 1 點壓力</strong>。</p>"
+        }
+      }
+    },
+    "ZjAdi1FSNCDDHI3X": {
+      "name": "失和之語",
+      "description": "<p class=\"Body-Foundation\">向近接距離內一名敵手低語失和之語，並進行<strong>施法擲骰 (13)</strong>。成功時，目標必須標記 1 點壓力，並攻擊另一名敵手，而不是攻擊你或你的盟友。</p><p class=\"Body-Foundation\">此攻擊結束後，目標會意識到發生了什麼。下次你對其施放失和之語時，該施法擲骰受到 -5 懲罰。</p>",
+      "actions": {
+        "8BKvS2s0IPMA8wF9": {
+          "name": "施放",
+          "description": "<p>向近接距離內一名敵手低語失和之語，並進行<strong>施法擲骰 (13)</strong>。成功時，目標必須標記 1 點壓力，並攻擊另一名敵手，而不是攻擊你或你的盟友。</p><p class=\"Body-Foundation\">此攻擊結束後，目標會意識到發生了什麼。下次你對其施放失和之語時，該施法擲骰受到 -5 懲罰。</p>"
+        }
+      },
+      "effects": {
+        "DGp7TSriFWotAvP6": {
+          "name": "失和之語",
+          "description": "<p>目標必須攻擊另一名敵手，而不是攻擊你或你的盟友。此攻擊結束後，目標會意識到發生了什麼。下次你對其施放失和之語時，該施法擲骰受到 -5 懲罰。</p>"
+        }
+      }
+    },
+    "9DwSxHoUwl8Kxj3n": {
+      "name": "驅趕",
+      "description": "<p class=\"Body-Foundation\">對靠近距離內所有目標進行敏捷擲骰。<strong>消耗 1 點希望</strong>，將你成功對抗的目標，以及靠近距離內任意自願盟友，移動到靠近距離內另一點。</p>",
+      "actions": {
+        "XKY0LJYmvuILmNNU": {
+          "name": "敏捷擲骰",
+          "description": "<p class=\"Body-Foundation\">對靠近距離內所有目標進行敏捷擲骰。<strong>消耗 1 點希望</strong>，將你成功對抗的目標，以及靠近距離內任意自願盟友，移動到靠近距離內另一點。</p><p>@Template[type:emanation|range:c]</p>"
+        }
+      }
+    },
+    "lOZaRb4fCVgQsWB5": {
+      "name": "防護區域",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (16)</strong>。每長休一次，成功時，選擇遙遠距離內一點，並在該處為該點非常靠近距離內的所有盟友創造一個可見的防護區域。這麼做時，將一顆 <strong>d6</strong> 放在此卡牌上，並將 1 朝上。當此區域內一名盟友受到傷害時，其傷害減少該骰的數值。然後將該骰數值提高 1。當該骰數值將超過 6 時，此效果結束。</p>",
+      "actions": {
+        "U4faKrfbdN797zJm": {
+          "name": "施放",
+          "description": "<p>進行<strong>施法擲骰 (16)</strong>。每長休一次，成功時，選擇遙遠距離內一點，並在該處為該點非常靠近距離內的所有盟友創造一個可見的防護區域。這麼做時，將一顆 <strong>d6</strong> 放在此卡牌上，並將 1 朝上。當此區域內一名盟友受到傷害時，其傷害減少該骰的數值。然後將該骰數值提高 1。當該骰數值將超過 6 時，此效果結束。</p>"
+        }
+      }
+    },
+    "BFWN2cObMdlk9uVz": {
+      "name": "重新站起",
+      "description": "<p class=\"Body-Foundation\">當你受到致命傷時，你可以<strong>標記 1 點壓力</strong>，使嚴重度降低一個門檻。</p>",
+      "effects": {
+        "aV3KUHtXXR86PRMh": {
+          "name": "重新站起",
+          "description": "<p class=\"Body-Foundation\">當你受到致命傷時，你可以<strong>標記 1 點壓力</strong>，使嚴重度降低一個門檻。</p>"
+        }
+      }
+    },
+    "faU0XkJCbar69PiN": {
+      "name": "轉向",
+      "description": "<p class=\"Body-Foundation\">當近接距離以外對你進行的一次攻擊失敗時，擲數量等同於你熟練的 <strong>d6</strong>。若任一骰擲出 6，你可以<strong>標記 1 點壓力</strong>，將該攻擊轉向，改為傷害非常靠近距離內一名敵手。</p>",
+      "actions": {
+        "DRluINMGyhCR84ok": {
+          "name": "標記壓力",
+          "description": "<p class=\"Body-Foundation\">當近接距離以外對你進行的一次攻擊失敗時，擲數量等同於你熟練的 <strong>d6</strong>。若任一骰擲出 6，你可以<strong>標記 1 點壓力</strong>，將該攻擊轉向，改為傷害非常靠近距離內一名敵手。</p>"
+        }
+      }
+    },
+    "4uAFGp3LxiC07woC": {
+      "name": "救贖光束",
+      "description": "<p class=\"Body-Foundation\">進行<strong>施法擲骰 (16)</strong>。成功時，<strong>標記任意點壓力</strong>，以遙遠距離內一條直線上的盟友為目標。你可以在目標之間任意分配清除 HP，總數等同於所標記的壓力點數。</p>",
+      "actions": {
+        "dmnB4ZMSk8lsB8Lg": {
+          "name": "施放"
+        }
+      }
+    }
+  },
+  "folders": {
+    "Arcana": "奧秘",
+    "Level 1": "等級 1",
+    "Level 2": "等級 2",
+    "Level 3": "等級 3",
+    "Level 4": "等級 4",
+    "Level 5": "等級 5",
+    "Level 6": "等級 6",
+    "Level 7": "等級 7",
+    "Level 8": "等級 8",
+    "Blade": "利刃",
+    "Level 9": "等級 9",
+    "Bone": "骸骨",
+    "Codex": "典籍",
+    "Grace": "優雅",
+    "Midnight": "午夜",
+    "Level 10": "等級 10",
+    "Sage": "賢者",
+    "Valor": "勇武",
+    "Splendor": "光輝"
+  }
+}
