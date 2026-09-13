@@ -78,6 +78,11 @@
         "horderHp": "集群/HP",
         "adversaryReactionRoll": {
           "headerTitle": "敵手反應擲骰"
+        },
+        "confirmDeleteAttack": "確定要刪除此敵手的攻擊嗎？",
+        "Embed": {
+          "attack": "攻擊",
+          "thresholds": "門檻"
         }
       },
       "Base": {
@@ -155,7 +160,11 @@
         "InvalidOldCharacterImportText": "系統版本 1.1 之前匯出的角色資料無法產生完整角色。要繼續嗎？",
         "cancelBeastform": "取消荒野型態",
         "resetCharacterConfirmationTitle": "重設角色",
-        "resetCharacterConfirmationContent": "這會重設所有角色資料，但保留名稱與肖像。確定嗎？"
+        "resetCharacterConfirmationContent": "這會重設所有角色資料，但保留名稱與肖像。確定嗎？",
+        "comboDieIndex": {
+          "label": "連擊骰級數",
+          "hint": "連擊骰從 1d4 提升的骰面級數。增加 1 即提升一級。"
+        }
       },
       "Companion": {
         "FIELDS": {
@@ -206,7 +215,12 @@
             "label": "類型"
           }
         },
-        "newAdversary": "新增敵手"
+        "newAdversary": "新增敵手",
+        "Embed": {
+          "potentialAdversaries": "潛在敵手",
+          "any": "任意",
+          "special": "特殊"
+        }
       },
       "NPC": {
         "FIELDS": {
@@ -273,6 +287,13 @@
         },
         "identifier": {
           "label": "識別碼"
+        },
+        "gmNotes": {
+          "label": "GM 筆記"
+        },
+        "loreReference": {
+          "label": "背景資料參照",
+          "hint": "完整敘述所在日誌頁面的路徑或 ID"
         }
       },
       "Ancestry": {
@@ -333,6 +354,15 @@
             },
             "mainTraitBonus": {
               "label": "主要屬性加值"
+            },
+            "damageBonus": {
+              "label": "傷害加值"
+            },
+            "evasionBonus": {
+              "label": "閃避加值"
+            },
+            "increaseDamageDice": {
+              "label": "傷害骰提升級數"
             }
           },
           "hybrid": {
@@ -414,7 +444,30 @@
         "secondaryWeapon": {
           "full": "副武器",
           "short": "副"
+        },
+        "configureAttack": "設定攻擊"
+      },
+      "Base": {
+        "addGMNote": "新增 GM 筆記",
+        "viewReference": "檢視完整資訊",
+        "Refresh": {
+          "Title": "從設定集更新",
+          "AreYouSure": "確定要以新內容更新此物品嗎？",
+          "Error": {
+            "doesNotExist": "設定集中沒有此文件的副本。",
+            "invalidTier": "此文件的位階與來源不同，可能曾調整過位階。",
+            "invalidType": "來源文件的類型不正確。"
+          }
         }
+      },
+      "Feature": {
+        "activeWhenEvolved": "進化時生效",
+        "evolutionFeature": "進化特性",
+        "evolutionLocked": "含有進化動作的特性必須設為進化類型。",
+        "actorResources": "角色資源"
+      },
+      "Transformation": {
+        "featuresLabel": "蛻變特性"
       }
     }
   }

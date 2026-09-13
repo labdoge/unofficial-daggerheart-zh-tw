@@ -57,3 +57,11 @@
 - 傷害門檻（Damage Thresholds）等長詞需測試 sheet 寬度。
 - 若標籤過長，優先使用簡短詞，並在 tooltip 或文件中補英文。
 - 不把玩家面 UI 寫成規則教科書。
+
+## 2026-09-13 審稿補充
+
+- 新術語與特性名依本次 glossary 核定表。
+- 倒數可見性的 Hidden 用「隱藏」，角色狀態仍用「隱匿」；倒數 Long 用「長期」。
+- Grouped Actions 的 Selected 用「手動選擇」，選取狀態用「已選取」。
+- 裝填 Reload 與介面「重新載入」依語境區分。
+- 上游空字串維持空白，placeholder 與 @Lookup 原樣保留。

@@ -53,12 +53,25 @@
           },
           "useResourcePips": {
             "label": "以點格顯示資源"
+          },
+          "fearPosition": {
+            "label": "恐懼顯示位置"
+          },
+          "tooltipCardTheme": {
+            "label": "提示卡片主題"
           }
         },
         "fearDisplay": {
           "token": "指示物",
           "bar": "資源條",
           "hide": "潛藏"
+        },
+        "fearPosition": {
+          "free": "自由放置",
+          "topCenter": "上方置中",
+          "bottomCenter": "下方置中",
+          "rightTop": "右上方",
+          "leftBottom": "左下方"
         }
       },
       "Automation": {
@@ -173,6 +186,10 @@
           },
           "summaryMessages": {
             "label": "摘要訊息"
+          },
+          "reload": {
+            "label": "裝填檢定",
+            "hint": "設定系統自動擲裝填檢定，或等待手動按下聊天訊息中的按鈕。"
           }
         },
         "defeated": {
@@ -248,6 +265,17 @@
           "maxDomains": {
             "label": "職業領域上限",
             "hint": "可在職業上設定的領域上限"
+          },
+          "domains": {
+            "color": {
+              "label": "旗幟顏色"
+            },
+            "invertText": {
+              "label": "反轉文字顏色"
+            }
+          },
+          "tokenSizes": {
+            "label": "指示物尺寸"
           }
         },
         "currency": {
@@ -259,7 +287,9 @@
           "iconName": "圖示名稱",
           "iconNameHint": "圖示來自 Font Awesome",
           "bagName": "「一袋」名稱",
-          "chestName": "「一箱」名稱"
+          "chestName": "「一箱」名稱",
+          "denomination": "面額",
+          "initialAmount": "起始數量"
         },
         "domains": {
           "domainsTitle": "基礎領域",
@@ -368,6 +398,10 @@
             },
             "tokens": {
               "label": "指示物"
+            },
+            "automation": {
+              "label": "自動化",
+              "hint": "在戰鬥參與者進行回合時，自動給予或扣除行動點。"
             }
           },
           "massiveDamage": {

@@ -1,5 +1,8 @@
 # 匕首心繁體中文化 / Daggerheart Traditional Chinese Localization
 
+> 0.1.2 更新（2026-09-13）：補齊 Daggerheart 2.9.4 的 403 個 UI 翻譯鍵，修正錯誤訊息中的物品 placeholder；新版 2250 個 UI 鍵均有對應翻譯，保留 24 個舊鍵。同步分卷及已核定術語。設定集新增內容尚未追版，實機相容性 verified 維持先前驗證值。
+
+
 Unofficial Traditional Chinese localization module for the Foundryborne `daggerheart` system on Foundry VTT.
 
 這是一個非官方 Foundry VTT 中文化模組，目標是提供 Foundryborne `daggerheart` system 的繁體中文 UI 與設定集（Compendium）翻譯。

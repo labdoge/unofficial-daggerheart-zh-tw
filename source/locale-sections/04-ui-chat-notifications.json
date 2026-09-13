@@ -18,7 +18,8 @@
         "clearResource": "清除 {quantity} {resource}",
         "damageSummary": {
           "title": "已套用傷害",
-          "healingTitle": "已套用治療"
+          "healingTitle": "已套用治療",
+          "undoDamage": "復原{type}"
         },
         "damageRoll": {
           "title": "傷害 - {damage}",
@@ -27,7 +28,12 @@
           "rollDamage": "擲傷害",
           "hitTarget": "命中",
           "selectedTarget": "已選取",
-          "currentTarget": "目前"
+          "currentTarget": "目前",
+          "targetingInitial": "目標",
+          "targetingSelected": "已選取",
+          "totalTargetedTokens": "已選取 {total} 個",
+          "noTokensSelected": "未選取指示物",
+          "setSelectedAsTargets": "將選取項目設為目標"
         },
         "deathMove": {
           "title": "死亡行動",
@@ -78,7 +84,10 @@
         "tagTeam": {
           "title": "聯手",
           "membersTitle": "成員"
-        }
+        },
+        "clearResourceFully": "完全清除{resource}",
+        "reloadWeapon": "裝填{weapon}",
+        "restoreWeaponResource": "為{weapon}恢復 {quantity}"
       },
       "ChatLog": {
         "rerollActionRoll": "重新擲行動",
@@ -94,7 +103,12 @@
         "noPlayerAccess": "此倒數未對任何玩家可見",
         "loop": "循環",
         "decreasingLoop": "遞減循環",
-        "increasingLoop": "遞增循環"
+        "increasingLoop": "遞增循環",
+        "hidden": "此倒數對所有玩家隱藏。",
+        "hiddenPartial": "此倒數僅對 {players} 顯示，對其他玩家隱藏。",
+        "reveal": "顯示倒數",
+        "hide": "隱藏倒數",
+        "inherit": "基礎"
       },
       "EffectsDisplay": {
         "removeThing": "[右鍵] 移除 {thing}",
@@ -142,7 +156,8 @@
           "weapons": "武器",
           "armors": "護甲",
           "consumables": "消耗品",
-          "loots": "戰利品"
+          "loots": "戰利品",
+          "transformations": "蛻變"
         }
       },
       "Notifications": {
@@ -225,7 +240,11 @@
         "knowTheTide": "「知曉浪潮」獲得一個指示物",
         "lackingItemTransferPermission": "使用者 {user} 缺少將物品轉移至 {target} 所需的擁有者權限",
         "noTokenTargeted": "沒有目標指示物",
-        "behaviorRegionRequiresGM": "建立附加行為的區域需要線上 GM"
+        "behaviorRegionRequiresGM": "建立附加行為的區域需要線上 GM",
+        "noTargetsHit": "未命中任何目標。",
+        "comboDiceOnlyTwoDiceError": "連擊骰功能僅適用於單一組兩顆骰子。",
+        "reloadRequired": "必須先裝填{weapon}才能使用！",
+        "partnerRequired": "必須先指定搭檔才能使用此動作。"
       },
       "Progress": {
         "migrationLabel": "正在執行系統遷移。請稍候並不要關閉 Foundry。"
@@ -280,7 +299,8 @@
         "immune": "免疫",
         "middleClick": "[中鍵] 保持工具提示檢視",
         "tokenSize": "畫布上使用的指示物尺寸",
-        "previewTokenHelp": "左鍵放置，右鍵取消"
+        "previewTokenHelp": "左鍵放置，右鍵取消",
+        "configureLevelupOptions": "設定升級選項"
       }
     }
   }

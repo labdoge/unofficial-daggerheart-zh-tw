@@ -56,3 +56,75 @@
 | Adversary type set | 鬥士、集群、領袖、嘍囉、射手、潛伏者、社交、獨行者、標準、支援者 | ACCEPTED | 10 審稿通過的敵手類型。 |
 | Environment type set | 探索、社交、涉險、事件 | ACCEPTED | 10 審稿通過的環境分類。 |
 | minion HP transfer phrasing | 使其攻擊距離內額外一個嘍囉標記 1 HP | ACCEPTED | Minion trait wording；HP loss/marking should stay as「標記 1 HP」。 |
+
+## 2026-09-13 已核定 UI 更新術語
+
+使用者同意本次審稿並授權套用。既有 Transform「變形」、Evolution「進化」及遊俠 Focus「專注目標」維持各自語境。
+
+| English | 繁中 | 狀態 |
+|---|---|---|
+| Transformation | 蛻變 | ACCEPTED |
+| Dread | 駭懼 | ACCEPTED |
+| Combo Die | 連擊骰 | ACCEPTED |
+| Favor | 恩寵 | ACCEPTED |
+| Focus（可累積資源） | 專注 | ACCEPTED |
+| Grouped Actions | 組合動作 | ACCEPTED |
+| Extended Downtime | 長期休整 | ACCEPTED |
+
+### 本次新增護甲／武器特性名稱
+
+| English | 繁中 |
+|---|---|
+| Absorbing | 吸能 |
+| Accursed | 咒怨 |
+| Aquatic | 水棲 |
+| Attuned | 調諧 |
+| Blessed | 蒙福 |
+| Bloodthirsty | 嗜血 |
+| Bulky | 厚重 |
+| Cumbersome | 笨重 |
+| Divine | 神聖 |
+| Enchanted | 附魔 |
+| Fortune-Favored | 幸運眷顧 |
+| Ghostwalker | 穿幽 |
+| Gliding | 滑翔 |
+| Lined | 襯墊 |
+| Magnificent | 華美 |
+| Mnemonic | 銘記 |
+| Quick-Striding | 疾行 |
+| Resplendent | 璀璨 |
+| Self-Healing | 自我修復 |
+| Stellar | 星輝 |
+| Vigilant | 警戒 |
+| Vitreous | 琉璃 |
+| Wall-Crawling | 攀壁 |
+| Accelerator | 加速 |
+| Aimed | 瞄準 |
+| Braced | 架穩 |
+| Bolstering | 振奮 |
+| Catalytic | 催化 |
+| Disturbing | 駭人 |
+| Draining | 汲取 |
+| Entangling | 纏縛 |
+| Ethereal | 靈體 |
+| Extending | 延展 |
+| Focused | 凝聚 |
+| Follow-Up | 追擊 |
+| Freezing | 冰凍 |
+| Incendiary | 燃燒 |
+| Inverted | 逆轉 |
+| Magnetic | 磁吸 |
+| Nonlethal | 非致命 |
+| Omnipresent | 無遠弗屆 |
+| Otherwordly | 異界 |
+| Padded | 軟墊 |
+| Piercing | 穿刺 |
+| Poisonous | 帶毒 |
+| Rebounding | 回返 |
+| Recursive | 連鎖 |
+| Ricochet | 彈射 |
+| Stockpiled | 備足 |
+| Targeted | 鎖定 |
+| Trusty | 可靠 |
+| Venomous | 劇毒 |
+| Volleyed | 齊射 |

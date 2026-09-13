@@ -118,6 +118,9 @@
               },
               "type": {
                 "label": "推進類型"
+              },
+              "hidden": {
+                "label": "隱藏"
               }
             }
           }
@@ -131,7 +134,8 @@
         "types": {
           "narrative": "敘事",
           "encounter": "遭遇"
-        }
+        },
+        "hiddenNullLabel": "使用倒數介面預設值"
       },
       "CountdownEdit": {
         "title": "倒數編輯",
@@ -159,7 +163,16 @@
       "DaggerheartMenu": {
         "title": "GM 工具",
         "refreshFeatures": "重新整理特性",
-        "fallingAndCollision": "墜落與碰撞傷害"
+        "fallingAndCollision": "墜落與碰撞傷害",
+        "gmRestMenu": "休整恐懼",
+        "partSizePrompt": {
+          "inputLabel": "隊伍人數",
+          "title": "設定隊伍人數",
+          "text": "世界中沒有啟用中的隊伍角色資料，或該隊伍尚無成員。請手動輸入玩家角色人數。"
+        },
+        "chatMessageTitle": "GM 後果",
+        "chatMessageText": "GM 獲得恐懼",
+        "activeEffectPathViewer": "主動效果路徑檢視器"
       },
       "DeleteConfirmation": {
         "title": "刪除 {type} - {name}",
@@ -237,7 +250,10 @@
         "refreshable": {
           "title": "重新整理資源"
         },
-        "takeDowntime": "進行休整"
+        "takeDowntime": "進行休整",
+        "extendedDowntime": {
+          "title": "長期休整"
+        }
       },
       "HUD": {
         "tokenHUD": {
@@ -446,6 +462,38 @@
         "actorSizeUsed": "已設定角色尺寸，會用來決定尺寸",
         "tokenSize": "指示物尺寸",
         "sizeCategory": "尺寸分類"
+      },
+      "ActiveEffectPathViewer": {
+        "title": "主動效果路徑檢視器",
+        "searchLabel": "搜尋路徑",
+        "copyPathNotification": "已將 {name} 的主動效果路徑複製到剪貼簿。",
+        "macroButtonLabel": "開啟巨集",
+        "macroCopyNotification": "已將開啟路徑檢視器的巨集複製到剪貼簿。請貼到快捷列的巨集中。"
+      },
+      "FolderConfig": {
+        "defaultEntity": "預設{entity}"
+      },
+      "LevelupOptionsDialog": {
+        "title": "升級選項：{name}"
+      },
+      "CountdownPermissions": {
+        "HiddenOptions": {
+          "true": "隱藏",
+          "false": "顯示"
+        },
+        "title": "倒數權限－{name}",
+        "noPlayers": "沒有可指派擁有權的玩家。",
+        "defaultPermission": "基礎可見性",
+        "inheritLabeled": "基礎（{base}）"
+      },
+      "MultiActionSelect": {
+        "instructionText": "選擇要使用的動作"
+      },
+      "SettingsSidebar": {
+        "systemLabel": "遊戲系統",
+        "versionLabel": "版本 {version}",
+        "wikiLink": "Wiki",
+        "discordLink": "Discord"
       }
     }
   }

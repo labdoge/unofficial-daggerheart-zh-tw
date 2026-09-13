@@ -175,6 +175,10 @@
         "valor": {
           "label": "英勇",
           "description": "這是守護的領域。無論攻擊或防禦，選擇此道者都能引導強大的力量，在戰鬥中保護盟友。英勇賜予那些舉盾守護他人的人強大的力量。"
+        },
+        "dread": {
+          "label": "駭懼",
+          "description": "駭懼是惡夢與恐懼的領域。選擇這條道路的人能召來駭人的怪物、削弱對手，並引導恐怖的魔法摧毀敵人。駭懼讓追隨者得以掌控多數人畏懼使用的力量。"
         }
       },
       "Effect": {
@@ -209,7 +213,9 @@
       },
       "Resource": {
         "single": "資源",
-        "plural": "資源"
+        "plural": "資源",
+        "unloaded": "武器尚未裝填",
+        "loaded": "武器已裝填"
       },
       "Roll": {
         "attack": "攻擊擲骰",
@@ -364,7 +370,8 @@
         "2": "位階 2",
         "3": "位階 3",
         "4": "位階 4",
-        "singular": "位階"
+        "singular": "位階",
+        "typed": "位階 {tier} {type}"
       },
       "Trait": {
         "single": "屬性",
@@ -525,7 +532,16 @@
       "value": "數值",
       "weaponFeatures": "武器特性",
       "weapons": "武器",
-      "withThing": "帶有 {thing}"
+      "withThing": "帶有 {thing}",
+      "Transformation": {
+        "single": "蛻變",
+        "plural": "蛻變"
+      },
+      "immune": "免疫",
+      "missingItemDescription": "引用的物品已不存在。",
+      "opacity": "不透明度",
+      "resistant": "抗性",
+      "subType": "子類型"
     },
     "MACROS": {
       "Spotlight": {

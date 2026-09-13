@@ -85,7 +85,19 @@
         "characterSpotlight": "角色聚焦",
         "custom": "自訂",
         "fear": "恐懼",
-        "spotlight": "聚焦"
+        "spotlight": "聚焦",
+        "encounter": {
+          "label": "短期",
+          "shortLabel": "短期"
+        },
+        "narrative": {
+          "label": "長期",
+          "shortLabel": "長期"
+        },
+        "misc": {
+          "label": "其他",
+          "shortLabel": "其他"
+        }
       },
       "DaggerheartDiceAnimationEvents": {
         "critical": {
@@ -151,7 +163,8 @@
         "label": "特性形式",
         "passive": "被動",
         "action": "行動",
-        "reaction": "反應"
+        "reaction": "反應",
+        "evolution": "進化"
       },
       "HealingType": {
         "hitPoints": {
@@ -178,6 +191,11 @@
           "name": "恐懼",
           "abbreviation": "懼",
           "inChatRoll": "恐懼"
+        },
+        "resource": {
+          "name": "物品資源",
+          "abbreviation": "IR",
+          "inChatRoll": "物品資源"
         }
       },
       "ItemResourceProgression": {
@@ -351,7 +369,78 @@
         },
         "triggerType": "觸發器類型",
         "triggeringActorType": "觸發角色資料類型",
-        "triggerError": "{trigger} 觸發器在 {actor} 上失敗。它可能設定錯誤。"
+        "triggerError": "{item}（{itemUuid}）的 {trigger} 觸發器在 {actor} 上執行失敗，可能是設定有誤。"
+      },
+      "ActiveEffectExtraPaths": {
+        "allCategory": "所有角色資料",
+        "cast": {
+          "label": "施法調整值"
+        },
+        "fear": {
+          "label": "恐懼數量"
+        },
+        "partySize": {
+          "label": "隊伍人數"
+        }
+      },
+      "AreaTypes": {
+        "attached": {
+          "label": "附隨指示物"
+        },
+        "placed": {
+          "label": "放置於場景"
+        }
+      },
+      "CountdownProgressType": {
+        "actionRoll": "行動擲骰",
+        "characterAttack": "角色攻擊",
+        "characterSpotlight": "角色聚焦",
+        "custom": "自訂",
+        "fear": "恐懼",
+        "spotlight": "聚焦"
+      },
+      "DamageOnSave": {
+        "none": {
+          "name": "反應成功時無傷害"
+        },
+        "half": {
+          "name": "反應成功時半額傷害"
+        },
+        "full": {
+          "name": "反應成功時全額傷害"
+        },
+        "doubleOnFail": {
+          "name": "反應失敗時雙倍傷害"
+        }
+      },
+      "EvolutionState": {
+        "unevolved": "未進化",
+        "evolved": "已進化"
+      },
+      "LevelupData": {
+        "checkboxSelections": "勾選框",
+        "minCost": "至少勾選格數"
+      },
+      "ReloadChoices": {
+        "off": {
+          "label": "不使用"
+        },
+        "manual": {
+          "label": "手動"
+        },
+        "auto": {
+          "label": "自動"
+        }
+      },
+      "Resources": {
+        "optionalResources": {
+          "favor": "恩寵",
+          "focus": "專注"
+        }
+      },
+      "GroupActionSelectionType": {
+        "selected": "手動選擇",
+        "randomized": "隨機決定"
       }
     }
   }

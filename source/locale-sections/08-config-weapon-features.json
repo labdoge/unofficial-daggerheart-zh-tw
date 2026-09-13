@@ -420,6 +420,9 @@
               "name": "裝填",
               "description": "攻擊後，擲 1d6。若結果為 1，你必須標記 1 壓力重新裝填此武器，才能再次開火。"
             }
+          },
+          "errors": {
+            "missingResource": "裝填需要武器設有資源，且該資源的上限至少為 1。"
           }
         },
         "retractable": {
@@ -511,6 +514,306 @@
               "description": "你可以在進行攻擊擲骰後，才選擇攻擊目標。"
             }
           }
+        },
+        "accelerator": {
+          "name": "加速",
+          "description": "每個場景一次，標記 1 壓力，移動至遙遠距離後發動一次攻擊。此次攻擊的熟練獲得 +1 加值。",
+          "actions": {
+            "accelerator": {
+              "name": "加速",
+              "description": "每個場景一次，標記 1 壓力，移動至遙遠距離後發動一次攻擊。此次攻擊的熟練獲得 +1 加值。"
+            }
+          },
+          "effects": {
+            "accelerator": {
+              "name": "加速",
+              "description": "此次攻擊的熟練獲得 +1 加值。"
+            }
+          }
+        },
+        "aimed": {
+          "name": "瞄準",
+          "description": "若目標位於你的非常靠近距離內，或任一盟友的近接距離內，你的攻擊具有劣勢。你可以標記 1 壓力以忽略此懲罰。",
+          "actions": {
+            "aimed": {
+              "name": "瞄準",
+              "description": "若目標位於你的非常靠近距離內，或任一盟友的近接距離內，你的攻擊具有劣勢。你可以標記 1 壓力以忽略此懲罰。"
+            }
+          }
+        },
+        "braced": {
+          "name": "架穩",
+          "description": "當此武器攻擊距離內的敵手對你造成傷害時，你可以標記 2 壓力，迫使對方標記 1 生命點。",
+          "actions": {
+            "braced": {
+              "name": "架穩",
+              "description": "當此武器攻擊距離內的敵手對你造成傷害時，你可以標記 2 壓力，迫使對方標記 1 生命點。"
+            }
+          }
+        },
+        "bolstering": {
+          "name": "振奮",
+          "description": "當你的攻擊獲得大成功時，靠近距離內的所有 PC 獲得 1 希望。",
+          "actions": {
+            "bolstering": {
+              "name": "振奮",
+              "description": "當你的攻擊獲得大成功時，靠近距離內的所有 PC 獲得 1 希望。"
+            }
+          }
+        },
+        "catalytic": {
+          "name": "催化",
+          "description": "攻擊成功時，你可以標記 1 壓力，使靠近距離內一位盟友的下次攻擊擲骰獲得 +3 加值。",
+          "actions": {
+            "catalytic": {
+              "name": "催化",
+              "description": "攻擊成功時，你可以標記 1 壓力，使靠近距離內一位盟友的下次攻擊擲骰獲得 +3 加值。"
+            }
+          },
+          "effects": {
+            "catalytic": {
+              "name": "催化",
+              "description": "你的下次攻擊擲骰獲得 +3 加值。"
+            }
+          }
+        },
+        "disturbing": {
+          "name": "駭人",
+          "description": "當你以此武器擊敗一個生物時，靠近距離內的所有敵手必須標記 1 壓力。",
+          "actions": {
+            "disturbing": {
+              "name": "駭人",
+              "description": "當你以此武器擊敗一個生物時，靠近距離內的所有敵手必須標記 1 壓力。"
+            }
+          }
+        },
+        "draining": {
+          "name": "汲取",
+          "description": "攻擊成功時，你可以花費 1 希望，迫使目標標記 1 壓力。若目標如此做，你清除 1 壓力。",
+          "actions": {
+            "draining": {
+              "name": "汲取",
+              "description": "攻擊成功時，你可以花費 1 希望，迫使目標標記 1 壓力。若目標如此做，你清除 1 壓力。"
+            }
+          }
+        },
+        "entangling": {
+          "name": "纏縛",
+          "description": "當你以主要武器成功攻擊非常靠近距離內的目標時，可以花費 1 希望，使目標暫時陷入脆弱狀態。",
+          "actions": {
+            "entangling": {
+              "name": "纏縛",
+              "description": "當你以主要武器成功攻擊非常靠近距離內的目標時，可以花費 1 希望，使目標暫時陷入脆弱狀態。"
+            }
+          },
+          "effects": {
+            "entangling": {
+              "name": "纏縛",
+              "description": ""
+            }
+          }
+        },
+        "ethereal": {
+          "name": "靈體",
+          "description": "你必須標記 1 壓力才能召現此武器。武器持續存在至場景結束。",
+          "actions": {
+            "ethereal": {
+              "name": "靈體",
+              "description": "你必須標記 1 壓力才能召現此武器。武器持續存在至場景結束。"
+            }
+          },
+          "effects": {
+            "ethereal": {
+              "name": "靈體",
+              "description": "此武器持續存在至場景結束。"
+            }
+          }
+        },
+        "extending": {
+          "name": "延展",
+          "description": "你可以將此武器的攻擊距離延伸至最遠非常遙遠。每延伸一級距離（如近接至非常靠近、非常靠近至靠近，或靠近至遙遠），攻擊擲骰受到 -1 懲罰。"
+        },
+        "focused": {
+          "name": "凝聚",
+          "description": "以主要武器攻擊非常靠近距離內的目標時，傷害 +1。",
+          "effects": {
+            "focused": {
+              "name": "凝聚",
+              "description": "以主要武器攻擊非常靠近距離內的目標時，傷害 +1。"
+            }
+          }
+        },
+        "followUp": {
+          "name": "追擊",
+          "description": "當你以主要武器成功攻擊近接距離內的目標時，可以標記 1 壓力，使此次攻擊的熟練獲得 +1 加值。",
+          "actions": {
+            "followUp": {
+              "name": "追擊",
+              "description": "當你以主要武器成功攻擊近接距離內的目標時，可以標記 1 壓力，使此次攻擊的熟練獲得 +1 加值。"
+            }
+          },
+          "effects": {
+            "followUp": {
+              "name": "追擊",
+              "description": "此次攻擊的熟練獲得 +1 加值。"
+            }
+          }
+        },
+        "freezing": {
+          "name": "冰凍",
+          "description": "當此武器的一次攻擊使目標標記至少 2 HP 時，目標暫時陷入被縛狀態。",
+          "actions": {
+            "freezing": {
+              "name": "冰凍",
+              "description": "當此武器的一次攻擊使目標標記至少 2 HP 時，目標暫時陷入被縛狀態。"
+            }
+          },
+          "effects": {
+            "freezing": {
+              "name": "冰凍",
+              "description": ""
+            }
+          }
+        },
+        "incendiary": {
+          "name": "燃燒",
+          "description": "敏捷 -1；攻擊成功時，目標非常靠近距離內的所有生物必須標記 1 生命點。",
+          "actions": {
+            "incendiary": {
+              "name": "燃燒",
+              "description": "攻擊成功時，目標非常靠近距離內的所有生物必須標記 1 生命點。"
+            }
+          },
+          "effects": {
+            "incendiary": {
+              "name": "燃燒",
+              "description": "敏捷 -1。"
+            }
+          }
+        },
+        "inverted": {
+          "name": "逆轉",
+          "description": "當你的武器攻擊擲出恐懼時，獲得 1 希望。",
+          "effects": {
+            "inverted": {
+              "name": "逆轉",
+              "description": "當你的武器攻擊擲出恐懼時，獲得 1 希望。"
+            }
+          }
+        },
+        "magnetic": {
+          "name": "磁吸",
+          "description": "以此武器攻擊時，你可以花費 1 希望，迫使目標非常靠近距離內的所有敵手進行反應擲骰（16）。失敗的生物必須標記 1 壓力，並被拉至目標的近接距離內。",
+          "actions": {
+            "magnetic": {
+              "name": "磁吸",
+              "description": "以此武器攻擊時，你可以花費 1 希望，迫使目標非常靠近距離內的所有敵手進行反應擲骰（16）。失敗的生物必須標記 1 壓力，並被拉至目標的近接距離內。"
+            }
+          }
+        },
+        "nonlethal": {
+          "name": "非致命",
+          "description": "當目標即將因此武器的一次攻擊標記任意數量的生命點時，改為標記等量的壓力。"
+        },
+        "omnipresent": {
+          "name": "無遠弗屆",
+          "description": "你可以攻擊非常遙遠距離內的目標，但攻擊必須具有劣勢。"
+        },
+        "otherwordly": {
+          "name": "異界",
+          "description": "攻擊成功時，你可以造成物理或魔法傷害。"
+        },
+        "padded": {
+          "name": "軟墊",
+          "description": "你的傷害門檻獲得等同於此武器位階 +1 的加值。",
+          "effects": {
+            "padded": {
+              "name": "軟墊",
+              "description": "你的傷害門檻獲得等同於此武器位階 +1 的加值。"
+            }
+          }
+        },
+        "piercing": {
+          "name": "穿刺",
+          "description": "以此武器造成傷害時，將目標的重傷門檻視為受到 -2 懲罰。",
+          "effects": {
+            "piercing": {
+              "name": "穿刺",
+              "description": "以此武器造成傷害時，將目標的重傷門檻視為受到 -2 懲罰。"
+            }
+          }
+        },
+        "poisonous": {
+          "name": "帶毒",
+          "description": "當目標因你擲出恐懼的一次攻擊標記任意數量的生命點時，還須標記等量的壓力。"
+        },
+        "rebounding": {
+          "name": "回返",
+          "description": "投擲此武器後，它會回到你手中。攻擊失敗時，你可以帶著劣勢重擲該次攻擊。"
+        },
+        "recursive": {
+          "name": "連鎖",
+          "description": "當傷害骰擲出最大點數時，額外擲一顆傷害骰，並將結果加入傷害總和。此特性可以重複觸發。",
+          "effects": {
+            "recursive": {
+              "name": "連鎖",
+              "description": "當傷害骰擲出最大點數時，額外擲一顆傷害骰，並將結果加入傷害總和。此特性可以重複觸發。"
+            }
+          }
+        },
+        "ricochet": {
+          "name": "彈射",
+          "description": "投擲此武器後，它會回到你手中。攻擊時，你可以標記 1 壓力，使該次攻擊額外指定第一個目標非常靠近距離內的另一個生物為目標。",
+          "actions": {
+            "ricochet": {
+              "name": "彈射",
+              "description": "攻擊時，你可以標記 1 壓力，使該次攻擊額外指定第一個目標非常靠近距離內的另一個生物為目標。"
+            }
+          }
+        },
+        "stockpiled": {
+          "name": "備足",
+          "description": "你可以將此武器投擲至 @Lookup[@item.attack.range|type:range|adjustment:2] 距離內。你無須取回它，因為手邊總有另一把。"
+        },
+        "targeted": {
+          "name": "鎖定",
+          "description": "武器攻擊失敗時，你可以花費 1 希望，使你的下次武器攻擊成功。",
+          "actions": {
+            "targeted": {
+              "name": "鎖定",
+              "description": "武器攻擊失敗時，你可以花費 1 希望，使你的下次武器攻擊成功。"
+            }
+          }
+        },
+        "trusty": {
+          "name": "可靠",
+          "description": "主要武器的攻擊擲骰 +1。",
+          "effects": {
+            "trusty": {
+              "name": "可靠",
+              "description": "主要武器的攻擊擲骰 +1。"
+            }
+          }
+        },
+        "venomous": {
+          "name": "劇毒",
+          "description": "當你以此武器造成重傷或更高程度的傷害時，目標暫時陷入脆弱狀態。",
+          "actions": {
+            "venomous": {
+              "name": "劇毒",
+              "description": "當你以此武器造成重傷或更高程度的傷害時，目標暫時陷入脆弱狀態。"
+            }
+          },
+          "effects": {
+            "venomous": {
+              "name": "劇毒",
+              "description": ""
+            }
+          }
+        },
+        "volleyed": {
+          "name": "齊射",
+          "description": "花費 1 希望，以攻擊距離內的一群生物為目標。攻擊成功命中的目標受到半額傷害。"
         }
       }
     }

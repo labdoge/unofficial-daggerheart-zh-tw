@@ -359,3 +359,17 @@ npm run refresh:locale
 ```
 
 會保留這些 accepted revisions，並把舊譯名如「血脈」、「聚光燈」、「階層」、「野獸形態」自動遷移到新版。
+
+## 2026-09-13 已核定 UI 更新術語
+
+使用者同意本次審稿並授權套用。既有 Transform「變形」、Evolution「進化」及遊俠 Focus「專注目標」維持各自語境。
+
+| English | 繁中 | 狀態 |
+|---|---|---|
+| Transformation | 蛻變 | ACCEPTED |
+| Dread | 駭懼 | ACCEPTED |
+| Combo Die | 連擊骰 | ACCEPTED |
+| Favor | 恩寵 | ACCEPTED |
+| Focus（可累積資源） | 專注 | ACCEPTED |
+| Grouped Actions | 組合動作 | ACCEPTED |
+| Extended Downtime | 長期休整 | ACCEPTED |

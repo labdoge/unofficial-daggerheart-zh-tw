@@ -44,7 +44,35 @@
           "transformActorMissing": "指定要變形成的角色資料不存在。它可能已被刪除，或被移入/移出設定集",
           "canvasError": "目前沒有啟用場景。",
           "prototypeError": "只能從指示物使用變形行動",
-          "actorLinkError": "不能變形角色連結設為 true 的指示物"
+          "actorLinkError": "不能變形角色連結設為 true 的指示物",
+          "invalidDrop": "只能拖入角色資料，作為變形目標。",
+          "linkedSelectedError": "若要讓連結的角色資料變形，畫布上必須只有一個對應指示物，或先以滑鼠左鍵僅選取其中一個。"
+        },
+        "evolution": {
+          "name": "進化",
+          "tooltip": "使角色進化，獲得新的能力",
+          "tokenImage": "指示物圖像",
+          "tokenScale": "縮放比例",
+          "dynamicToken": "動態指示物",
+          "dynamicTokenImage": "動態指示物圖像",
+          "dynamicTokenRing": "動態指示物環顏色",
+          "dynamicTokenBackground": "動態指示物背景",
+          "dynamicEffects": "動態效果",
+          "tokenError": "只能從指示物使用進化動作。",
+          "actorError": "找不到指示物對應的角色資料，無法還原為未進化狀態。",
+          "deevolveConfirmationTitle": "解除進化",
+          "deevolveConfirmationText": "確定要解除進化嗎？"
+        },
+        "grouped": {
+          "name": "組合",
+          "tooltip": "將多個動作整合至同一個按鈕，個別動作可手動選擇或隨機決定。",
+          "selectionType": {
+            "label": "動作選擇方式"
+          },
+          "groupedActions": {
+            "label": "組合動作"
+          },
+          "missingGroupedActions": "此動作尚未加入任何組合動作。"
         }
       },
       "Config": {
@@ -70,7 +98,9 @@
         },
         "damage": {
           "multiplier": "倍率",
-          "flatMultiplier": "固定倍率"
+          "flatMultiplier": "固定倍率",
+          "addResource": "新增資源",
+          "markResources": "標記資源"
         },
         "general": {
           "customFormula": "自訂公式",
@@ -79,7 +109,8 @@
         "area": {
           "sectionTitle": "區域",
           "shape": "形狀",
-          "size": "尺寸"
+          "size": "尺寸",
+          "hasHole": "範圍中空"
         },
         "displayInChat": "在聊天中顯示",
         "deleteTriggerTitle": "刪除觸發器",
@@ -130,7 +161,27 @@
           "actorIsMissing": "連結的角色資料遺失。你應刪除此連結。",
           "clearHitPoints": "清除生命點",
           "clearStress": "清除壓力"
+        },
+        "fullRestore": {
+          "label": "完全恢復資源。",
+          "inChatRoll": "全部",
+          "inFormula": "完全恢復"
+        },
+        "evolution": {
+          "featureName": "特性名稱",
+          "evolutionState": "進化狀態",
+          "clearHitPoints": "清除生命點",
+          "clearStress": "清除壓力"
         }
+      },
+      "Reload": {
+        "checkReload": "進行裝填檢定",
+        "reloadRequired": "需要裝填！",
+        "notRolled": "尚未擲骰",
+        "checkFailed": "檢定失敗",
+        "checkPassed": "檢定成功",
+        "rerollConfirmationTitle": "重擲裝填檢定",
+        "rerollConfirmationText": "確定要重擲裝填檢定嗎？"
       }
     },
     "ACTIVEEFFECT": {
@@ -168,7 +219,26 @@
             "interaction": {
               "label": "護甲互動",
               "hint": "穿戴護甲的角色是否會抑制此效果？"
+            },
+            "value": {
+              "current": {
+                "label": "已標記護甲格"
+              },
+              "max": {
+                "label": "護甲值"
+              }
             }
+          }
+        },
+        "standardAttack": {
+          "name": "標準攻擊",
+          "FIELDS": {
+            "damageFormula": "傷害公式",
+            "damageTypes": "傷害類型",
+            "attackRange": "攻擊距離",
+            "img": "攻擊圖片",
+            "name": "攻擊名稱",
+            "trait": "攻擊屬性"
           }
         }
       },
@@ -193,7 +263,8 @@
       "Attachments": {
         "attachHint": "將物品拖放至此以附加",
         "transferHint": "若勾選，此效果會套用到擁有此效果父物品的任何角色。若此物品附加在另一個物品上，此效果一律會套用。"
-      }
+      },
+      "OriginTag": "來源：{name}"
     }
   }
 }

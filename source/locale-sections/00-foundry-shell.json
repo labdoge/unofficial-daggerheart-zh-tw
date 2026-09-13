@@ -11,7 +11,8 @@
       "loot": "戰利品",
       "weapon": "武器",
       "armor": "護甲",
-      "beastform": "荒野型態"
+      "beastform": "荒野型態",
+      "transformation": "蛻變"
     },
     "ActiveEffect": {
       "base": "標準",

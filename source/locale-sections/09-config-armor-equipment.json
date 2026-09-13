@@ -228,6 +228,242 @@
               "description": "在將承受的魔法傷害套用到傷害門檻前，先以你的護甲值降低該傷害。"
             }
           }
+        },
+        "absorbing": {
+          "name": "吸能",
+          "description": "每個場景一次，當你受到魔法傷害時，可以清除 1 護甲格。",
+          "actions": {
+            "heal": {
+              "name": "清除護甲格",
+              "description": "每個場景一次，當你受到魔法傷害時，可以清除 1 護甲格。"
+            }
+          }
+        },
+        "accursed": {
+          "name": "咒怨",
+          "description": "當你因一次攻擊標記任意數量的生命點時，擲一顆 d4。若結果為 4，攻擊者必須標記等量的壓力。",
+          "actions": {
+            "accursed": {
+              "name": "咒怨",
+              "description": "當你因一次攻擊標記任意數量的生命點時，擲一顆 d4。若結果為 4，攻擊者必須標記等量的壓力。"
+            }
+          }
+        },
+        "aquatic": {
+          "name": "水棲",
+          "description": "你可以在水下呼吸，且在水中時進行敏捷擲骰具有優勢。",
+          "effects": {
+            "aquatic": {
+              "name": "水棲",
+              "description": "你可以在水下呼吸，且在水中時進行敏捷擲骰具有優勢。"
+            }
+          }
+        },
+        "attuned": {
+          "name": "調諧",
+          "description": "你的配置可容納的領域卡上限減少一張，但你的傷害門檻獲得等同於你位階的加值。",
+          "effects": {
+            "attuned": {
+              "name": "調諧",
+              "description": "你的配置可容納的領域卡上限減少一張，但你的傷害門檻獲得等同於你位階的加值。"
+            }
+          }
+        },
+        "blessed": {
+          "name": "蒙福",
+          "description": "每次長休一次，在進行孤注一擲死亡行動前，你可以花費任意數量的希望。你的希望骰結果獲得等同於所花費希望數量的加值。",
+          "actions": {
+            "blessed": {
+              "name": "蒙福",
+              "description": "每次長休一次，在進行孤注一擲死亡行動前，你可以花費任意數量的希望。你的希望骰結果獲得等同於所花費希望數量的加值。"
+            }
+          }
+        },
+        "bloodthirsty": {
+          "name": "嗜血",
+          "description": "當你對近接距離內的目標進行武器攻擊並獲得大成功時，清除 1 生命點。",
+          "actions": {
+            "heal": {
+              "name": "清除生命點",
+              "description": "當你對近接距離內的目標進行武器攻擊並獲得大成功時，清除 1 生命點。"
+            }
+          }
+        },
+        "bulky": {
+          "name": "厚重",
+          "description": "閃避 -1；當你受到致命傷害時，必須標記 1 壓力。",
+          "effects": {
+            "bulky": {
+              "name": "厚重",
+              "description": "閃避 -1；當你受到致命傷害時，必須標記 1 壓力。"
+            }
+          }
+        },
+        "cumbersome": {
+          "name": "笨重",
+          "description": "靈巧 -1",
+          "effects": {
+            "cumbersome": {
+              "name": "笨重",
+              "description": "靈巧 -1"
+            }
+          }
+        },
+        "divine": {
+          "name": "神聖",
+          "description": "當你標記 1 護甲格時，獲得 1 希望。",
+          "actions": {
+            "heal": {
+              "name": "獲得希望",
+              "description": "當你標記 1 護甲格時，獲得 1 希望。"
+            }
+          }
+        },
+        "enchanted": {
+          "name": "附魔",
+          "description": "你的傷害門檻獲得等同於你施法屬性值的加值。",
+          "effects": {
+            "enchanted": {
+              "name": "附魔",
+              "description": "你的傷害門檻獲得等同於你施法屬性值的加值。"
+            }
+          }
+        },
+        "fortuneFavored": {
+          "name": "幸運眷顧",
+          "description": "每個場景一次，你可以將希望失敗改為恐懼成功。",
+          "actions": {
+            "fortuneFavored": {
+              "name": "幸運眷顧",
+              "description": "每個場景一次，你可以將希望失敗改為恐懼成功。"
+            }
+          }
+        },
+        "ghostwalker": {
+          "name": "穿幽",
+          "description": "每次休息一次，標記 1 壓力，即可穿越實體物體，移動最遠至靠近距離。",
+          "actions": {
+            "ghostwalker": {
+              "name": "穿幽",
+              "description": "每次休息一次，標記 1 壓力，即可穿越實體物體，移動最遠至靠近距離。"
+            }
+          }
+        },
+        "gliding": {
+          "name": "滑翔",
+          "description": "你可以滑翔最遠至遙遠距離，且免疫墜落傷害。",
+          "actions": {
+            "gliding": {
+              "name": "滑翔",
+              "description": "你可以滑翔最遠至遙遠距離，且免疫墜落傷害。"
+            }
+          }
+        },
+        "lined": {
+          "name": "襯墊",
+          "description": "標記 1 壓力，以抵銷輕傷。",
+          "effects": {
+            "lined": {
+              "name": "襯墊",
+              "description": "標記 1 壓力，以抵銷輕傷。"
+            }
+          }
+        },
+        "magnificent": {
+          "name": "華美",
+          "description": "你的護甲值獲得等同於你風度值的加值。",
+          "effects": {
+            "magnificent": {
+              "name": "華美",
+              "description": "你的護甲值獲得等同於你風度值的加值。"
+            }
+          }
+        },
+        "mnemonic": {
+          "name": "銘記",
+          "description": "每個場景一次，你可以從寶庫召回一張領域卡，無須支付召回花費。",
+          "actions": {
+            "mnemonic": {
+              "name": "銘記",
+              "description": "每個場景一次，你可以從寶庫召回一張領域卡，無須支付召回花費。"
+            }
+          }
+        },
+        "quickStriding": {
+          "name": "疾行",
+          "description": "你不會陷入被縛狀態，且可在行動擲骰時一併移動最遠至遙遠距離。",
+          "actions": {
+            "quickStriding": {
+              "name": "疾行",
+              "description": "你不會陷入被縛狀態，且可在行動擲骰時一併移動最遠至遙遠距離。"
+            }
+          }
+        },
+        "resplendent": {
+          "name": "璀璨",
+          "description": "每個場景一次，當你花費希望時，可以清除 1 護甲格。",
+          "actions": {
+            "heal": {
+              "name": "璀璨",
+              "description": "每個場景一次，當你花費希望時，可以清除 1 護甲格。"
+            }
+          }
+        },
+        "selfHealing": {
+          "name": "自我修復",
+          "description": "當你休息時，清除 1 護甲格。",
+          "actions": {
+            "heal": {
+              "name": "自我修復",
+              "description": "當你休息時，清除 1 護甲格。"
+            }
+          }
+        },
+        "stellar": {
+          "name": "星輝",
+          "description": "標記 1 壓力，使一次施法擲骰具有優勢。",
+          "actions": {
+            "stellar": {
+              "name": "星輝",
+              "description": "標記 1 壓力，使一次施法擲骰具有優勢。"
+            }
+          }
+        },
+        "vigilant": {
+          "name": "警戒",
+          "description": "閃避 +2。",
+          "effects": {
+            "vigilant": {
+              "name": "警戒",
+              "description": "閃避 +2。"
+            }
+          }
+        },
+        "vitreous": {
+          "name": "琉璃",
+          "description": "當你即將受到致命或更高程度的傷害時，可以標記 2 護甲格以抵銷該次傷害。若如此做，你的傷害門檻受到 -5 懲罰，直到你選擇以休整行動修理護甲為止。",
+          "actions": {
+            "vitreous": {
+              "name": "琉璃",
+              "description": "當你即將受到致命或更高程度的傷害時，可以標記 2 護甲格以抵銷該次傷害。若如此做，你的傷害門檻受到 -5 懲罰，直到你選擇以休整行動修理護甲為止。"
+            }
+          },
+          "effects": {
+            "vitreous": {
+              "name": "琉璃",
+              "description": "你的傷害門檻受到 -5 懲罰，直到你選擇以休整行動修理護甲為止。"
+            }
+          }
+        },
+        "wallCrawling": {
+          "name": "攀壁",
+          "description": "閃避 +1；你在牆上行走如履平地。",
+          "effects": {
+            "wallCrawling": {
+              "name": "攀壁",
+              "description": "閃避 +1；你在牆上行走如履平地。"
+            }
+          }
         }
       },
       "Burden": {
